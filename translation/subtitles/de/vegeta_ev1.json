@@ -1,0 +1,64 @@
+{
+  "scene": "vegeta_ev1",
+  "abs_sec": 10315,
+  "n_sec": 51,
+  "adpcm_sec": 27953,
+  "title": "Saiyan: Vegeta Event 1",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Das ist wohl deine Grenze.",
+      "line2": "",
+      "jp": "そこまでが限界らしいな。"
+    },
+    {
+      "id": "c01",
+      "line1": "Dann zeige ich dir vor",
+      "line2": "deinem Tod noch etwas...",
+      "jp": "ではこの俺が貴様の死に土産に見せてやろう。"
+    },
+    {
+      "id": "c02",
+      "line1": "die gewaltige Kraft eines",
+      "line2": "Elite-Kriegers der Saiyajin!",
+      "jp": "超エリートサイヤ人の圧倒的パワーを!"
+    },
+    {
+      "id": "c03",
+      "line1": "W-Was für ein Ki!",
+      "line2": "",
+      "jp": "な、なんて気だ!"
+    },
+    {
+      "id": "c04",
+      "line1": "Als würde die ganze",
+      "line2": "Erde beben!",
+      "jp": "ま、まるで地球全体が揺れてるみてえだ!"
+    },
+    {
+      "id": "c05",
+      "line1": "Schrecklich! Wie ein",
+      "line2": "Taifun...",
+      "jp": "大変だ、まるで台風… [?]"
+    },
+    {
+      "id": "c06",
+      "line1": "Die Luft bebt nicht mehr!",
+      "line2": "",
+      "jp": "大気の震えが止まった。"
+    },
+    {
+      "id": "c07",
+      "line1": "Alle Wolken sind weg!",
+      "line2": "",
+      "jp": "雲も全部吹き飛んだ。"
+    },
+    {
+      "id": "c08",
+      "line1": "Es ist vorbei.",
+      "line2": "",
+      "jp": "終わりだ。"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "scene": "daimao2_intro_p1",
+  "abs_sec": 14219,
+  "adpcm_sec": 36083,
+  "title": "Daimao: Fight 2 Intro (Part 1)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "¡¡Ka... me... ha... me... HAA!!",
+      "line2": "",
+      "jp": "か…め…は…め…波ーッ!!"
+    },
+    {
+      "id": "c01",
+      "line1": "¿Acabas de hacer algo?",
+      "line2": "",
+      "jp": "今何かしたのか。"
+    },
+    {
+      "id": "c02",
+      "line1": "Eh... ¡ah!",
+      "line2": "",
+      "jp": "う…あ…! [?]"
+    },
+    {
+      "id": "c03",
+      "line1": "Bueno... ya sería hora",
+      "line2": "de que mueras, ¿no?",
+      "jp": "さてと、そろそろ死ぬか。"
+    },
+    {
+      "id": "c04",
+      "line1": "¡¡Aaaargh!!",
+      "line2": "",
+      "jp": "ぐあああっ!! [?]"
+    }
+  ]
+}

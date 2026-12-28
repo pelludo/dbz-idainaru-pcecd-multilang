@@ -1,0 +1,47 @@
+{
+  "scene": "vegeta_vic_p1",
+  "abs_sec": 20395,
+  "n_sec": 47,
+  "adpcm_sec": 28283,
+  "title": "Saiyan: Victory Ending (Part 1)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 1.3,
+      "end_sec": 2.8,
+      "line1": "W-what?!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "な、なに?"
+    },
+    {
+      "id": "c01",
+      "start_sec": 3.3,
+      "end_sec": 5.6,
+      "line1": "It's just like my Gyarikku Ho!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "俺のギャリック砲とそっくりだー!"
+    },
+    {
+      "id": "c02",
+      "start_sec": 17.5,
+      "end_sec": 20.7,
+      "line1": "Times four!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "4倍だー!!"
+    },
+    {
+      "id": "c03",
+      "start_sec": 24.2,
+      "end_sec": 27.6,
+      "line1": "I-I'm being pushed back!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "お、押されるー!!"
+    }
+  ]
+}

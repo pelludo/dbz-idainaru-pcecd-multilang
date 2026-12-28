@@ -1,0 +1,21 @@
+{
+  "scene": "tao_vic_p2",
+  "abs_sec": 13195,
+  "adpcm_sec": 34905,
+  "title": "RR Army: Victory Ending (Part 2)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Nach dem Sieg über Tao Pai Pai",
+      "line2": "stürmte Goku ihr Hauptquartier...",
+      "jp": "タオパイパイを倒した孫悟空は一気に"
+    },
+    {
+      "id": "c01",
+      "line1": "...und zerschlug die ganze",
+      "line2": "Red-Ribbon-Armee ganz allein!",
+      "jp": "レッドリボン軍の総本部に突撃、レッドリボン軍を全滅させたの。"
+    }
+  ]
+}

@@ -1,0 +1,686 @@
+{
+  "description": "Complete chronological catalog of all 64 animated cutscene sequences (covering 100% of all 101 cutscene modules on Track 02) for DBZ PCE-CD Theater Mode, grouped by Story Mode sagas with Romaji character names.",
+  "sequences": [
+    {
+      "id": 1,
+      "saga": "INTRO",
+      "title": "Intro: Vorspann",
+      "abs_sec": 19883,
+      "n_sec": 83,
+      "parts": [
+        19883,
+        20011,
+        20139
+      ]
+    },
+    {
+      "id": 2,
+      "saga": "INTRO",
+      "title": "Cha-La Head-Cha-La",
+      "abs_sec": 4598,
+      "n_sec": 124,
+      "parts": [
+        4598
+      ]
+    },
+    {
+      "id": 3,
+      "saga": "PROLOG",
+      "title": "Prolog",
+      "abs_sec": 12683,
+      "n_sec": 124,
+      "parts": [
+        12683
+      ]
+    },
+    {
+      "id": 4,
+      "saga": "RED RIBBON",
+      "title": "Red Ribbon: Intro Tao",
+      "abs_sec": 12811,
+      "n_sec": 72,
+      "parts": [
+        12811,
+        12939
+      ]
+    },
+    {
+      "id": 5,
+      "saga": "RED RIBBON",
+      "title": "Red Ribbon: Tao Ev 1",
+      "abs_sec": 8523,
+      "n_sec": 24,
+      "parts": [
+        8523
+      ]
+    },
+    {
+      "id": 6,
+      "saga": "RED RIBBON",
+      "title": "Red Ribbon: Tao Ev 2",
+      "abs_sec": 8651,
+      "n_sec": 24,
+      "parts": [
+        8651
+      ]
+    },
+    {
+      "id": 7,
+      "saga": "RED RIBBON",
+      "title": "Red Ribbon: Sieg",
+      "abs_sec": 13067,
+      "n_sec": 99,
+      "parts": [
+        13067,
+        13195,
+        13323
+      ]
+    },
+    {
+      "id": 8,
+      "saga": "22. BUDOKAI",
+      "title": "22. Budokai: Intro",
+      "abs_sec": 13451,
+      "n_sec": 74,
+      "parts": [
+        13451,
+        13579
+      ]
+    },
+    {
+      "id": 9,
+      "saga": "22. BUDOKAI",
+      "title": "22. Budokai: Tenshinhan",
+      "abs_sec": 8779,
+      "n_sec": 24,
+      "parts": [
+        8779
+      ]
+    },
+    {
+      "id": 10,
+      "saga": "22. BUDOKAI",
+      "title": "22. Budokai: Sieg",
+      "abs_sec": 8907,
+      "n_sec": 24,
+      "parts": [
+        8907,
+        9035,
+        13707,
+        13835
+      ]
+    },
+    {
+      "id": 11,
+      "saga": "PICC. DAIMAO",
+      "title": "Daimao: Intro Kampf 1",
+      "abs_sec": 13963,
+      "n_sec": 94,
+      "parts": [
+        13963,
+        14091
+      ]
+    },
+    {
+      "id": 12,
+      "saga": "PICC. DAIMAO",
+      "title": "Daimao: Event Kampf 1",
+      "abs_sec": 9163,
+      "n_sec": 23,
+      "parts": [
+        9163
+      ]
+    },
+    {
+      "id": 13,
+      "saga": "PICC. DAIMAO",
+      "title": "Daimao: Intro Kampf 2",
+      "abs_sec": 14219,
+      "n_sec": 90,
+      "parts": [
+        14219,
+        14347,
+        14475
+      ]
+    },
+    {
+      "id": 14,
+      "saga": "PICC. DAIMAO",
+      "title": "Daimao: Kampf 2 Ev 1",
+      "abs_sec": 9291,
+      "n_sec": 26,
+      "parts": [
+        9291
+      ]
+    },
+    {
+      "id": 15,
+      "saga": "PICC. DAIMAO",
+      "title": "Daimao: Kampf 2 Ev 2",
+      "abs_sec": 9419,
+      "n_sec": 25,
+      "parts": [
+        9419
+      ]
+    },
+    {
+      "id": 16,
+      "saga": "PICC. DAIMAO",
+      "title": "Daimao: Kampf 2 Ev 3",
+      "abs_sec": 9547,
+      "n_sec": 23,
+      "parts": [
+        9547
+      ]
+    },
+    {
+      "id": 17,
+      "saga": "PICC. DAIMAO",
+      "title": "Daimao: Sieg",
+      "abs_sec": 14603,
+      "n_sec": 112,
+      "parts": [
+        14603
+      ]
+    },
+    {
+      "id": 18,
+      "saga": "23. BUDOKAI",
+      "title": "23. Budokai: Intro",
+      "abs_sec": 14731,
+      "n_sec": 90,
+      "parts": [
+        14731,
+        14859,
+        14987,
+        15115
+      ]
+    },
+    {
+      "id": 19,
+      "saga": "23. BUDOKAI",
+      "title": "23. Budokai: Tenshin 1",
+      "abs_sec": 9675,
+      "n_sec": 23,
+      "parts": [
+        9675
+      ]
+    },
+    {
+      "id": 20,
+      "saga": "23. BUDOKAI",
+      "title": "23. Budokai: Tenshin 2",
+      "abs_sec": 9803,
+      "n_sec": 92,
+      "parts": [
+        9803
+      ]
+    },
+    {
+      "id": 21,
+      "saga": "23. BUDOKAI",
+      "title": "23.: Intro Piccolo Jr",
+      "abs_sec": 15243,
+      "n_sec": 26,
+      "parts": [
+        15243,
+        15371
+      ]
+    },
+    {
+      "id": 22,
+      "saga": "23. BUDOKAI",
+      "title": "23.: Piccolo Jr Ev 1",
+      "abs_sec": 9931,
+      "n_sec": 119,
+      "parts": [
+        9931
+      ]
+    },
+    {
+      "id": 23,
+      "saga": "23. BUDOKAI",
+      "title": "23.: Piccolo Jr Ev 2",
+      "abs_sec": 10059,
+      "n_sec": 25,
+      "parts": [
+        10059
+      ]
+    },
+    {
+      "id": 24,
+      "saga": "23. BUDOKAI",
+      "title": "23.: Piccolo Jr Ev 3",
+      "abs_sec": 10187,
+      "n_sec": 65,
+      "parts": [
+        10187
+      ]
+    },
+    {
+      "id": 25,
+      "saga": "23. BUDOKAI",
+      "title": "23. Budokai: Sieg",
+      "abs_sec": 15499,
+      "n_sec": 123,
+      "parts": [
+        15499
+      ]
+    },
+    {
+      "id": 26,
+      "saga": "SAIYAN-SAGA",
+      "title": "Saiyan: Intro Vegeta",
+      "abs_sec": 15627,
+      "n_sec": 61,
+      "parts": [
+        15627,
+        15755,
+        15883
+      ]
+    },
+    {
+      "id": 27,
+      "saga": "SAIYAN-SAGA",
+      "title": "Saiyan: Vegeta Ev 1",
+      "abs_sec": 10315,
+      "n_sec": 51,
+      "parts": [
+        10315
+      ]
+    },
+    {
+      "id": 28,
+      "saga": "SAIYAN-SAGA",
+      "title": "Saiyan: Vegeta Ev 2",
+      "abs_sec": 10443,
+      "n_sec": 23,
+      "parts": [
+        10443
+      ]
+    },
+    {
+      "id": 29,
+      "saga": "SAIYAN-SAGA",
+      "title": "Saiyan: Sieg",
+      "abs_sec": 20395,
+      "n_sec": 47,
+      "parts": [
+        20395,
+        10571,
+        16011,
+        16139,
+        16267
+      ]
+    },
+    {
+      "id": 30,
+      "saga": "NAMEK-SAGA",
+      "title": "Namek: Intro Freeza",
+      "abs_sec": 16811,
+      "n_sec": 74,
+      "parts": [
+        16811,
+        16939,
+        17067,
+        17195,
+        17323
+      ]
+    },
+    {
+      "id": 31,
+      "saga": "NAMEK-SAGA",
+      "title": "Namek: Freeza Luft Ev",
+      "abs_sec": 10699,
+      "n_sec": 22,
+      "parts": [
+        10699,
+        20523
+      ]
+    },
+    {
+      "id": 32,
+      "saga": "NAMEK-SAGA",
+      "title": "Namek: Freeza Boden Ev",
+      "abs_sec": 10827,
+      "n_sec": 22,
+      "parts": [
+        10827
+      ]
+    },
+    {
+      "id": 33,
+      "saga": "NAMEK-SAGA",
+      "title": "Namek: Super Saiyan!",
+      "abs_sec": 20651,
+      "n_sec": 55,
+      "parts": [
+        20651,
+        17451,
+        17579
+      ]
+    },
+    {
+      "id": 34,
+      "saga": "NAMEK-SAGA",
+      "title": "Namek: SS Goku/Freeza 1",
+      "abs_sec": 10955,
+      "n_sec": 24,
+      "parts": [
+        10955
+      ]
+    },
+    {
+      "id": 35,
+      "saga": "NAMEK-SAGA",
+      "title": "Namek: SS Goku/Freeza 2",
+      "abs_sec": 11083,
+      "n_sec": 23,
+      "parts": [
+        11083
+      ]
+    },
+    {
+      "id": 36,
+      "saga": "NAMEK-SAGA",
+      "title": "Namek: SS Goku/Freeza 3",
+      "abs_sec": 20779,
+      "n_sec": 59,
+      "parts": [
+        20779
+      ]
+    },
+    {
+      "id": 37,
+      "saga": "NAMEK-SAGA",
+      "title": "Namek: SS Goku/Freeza 4",
+      "abs_sec": 20907,
+      "n_sec": 24,
+      "parts": [
+        20907
+      ]
+    },
+    {
+      "id": 38,
+      "saga": "NAMEK-SAGA",
+      "title": "Namek: Sieg",
+      "abs_sec": 17707,
+      "n_sec": 84,
+      "parts": [
+        17707
+      ]
+    },
+    {
+      "id": 39,
+      "saga": "CELL GAMES",
+      "title": "Cell Games: Intro",
+      "abs_sec": 18091,
+      "n_sec": 66,
+      "parts": [
+        18091,
+        18219,
+        18347,
+        18475
+      ]
+    },
+    {
+      "id": 40,
+      "saga": "CELL GAMES",
+      "title": "Cell: Goku vs Cell 1",
+      "abs_sec": 21035,
+      "n_sec": 23,
+      "parts": [
+        21035
+      ]
+    },
+    {
+      "id": 41,
+      "saga": "CELL GAMES",
+      "title": "Cell: Goku vs Cell 2",
+      "abs_sec": 21163,
+      "n_sec": 33,
+      "parts": [
+        21163
+      ]
+    },
+    {
+      "id": 42,
+      "saga": "CELL GAMES",
+      "title": "Cell: Gohan tritt an",
+      "abs_sec": 18603,
+      "n_sec": 108,
+      "parts": [
+        18603
+      ]
+    },
+    {
+      "id": 43,
+      "saga": "CELL GAMES",
+      "title": "Cell: Gohan vs Cell 1",
+      "abs_sec": 21291,
+      "n_sec": 25,
+      "parts": [
+        21291
+      ]
+    },
+    {
+      "id": 44,
+      "saga": "CELL GAMES",
+      "title": "Cell: Gohan vs Cell 2",
+      "abs_sec": 21419,
+      "n_sec": 85,
+      "parts": [
+        21419,
+        21547
+      ]
+    },
+    {
+      "id": 45,
+      "saga": "CELL GAMES",
+      "title": "Cell: Gohan vs Cell 3",
+      "abs_sec": 21675,
+      "n_sec": 23,
+      "parts": [
+        21675
+      ]
+    },
+    {
+      "id": 46,
+      "saga": "CELL GAMES",
+      "title": "Cell: Gohan SS2!",
+      "abs_sec": 21803,
+      "n_sec": 93,
+      "parts": [
+        21803,
+        18731,
+        18859,
+        18987,
+        19115
+      ]
+    },
+    {
+      "id": 47,
+      "saga": "ENDE",
+      "title": "Ende des Spiels",
+      "abs_sec": 21931,
+      "n_sec": 19,
+      "parts": [
+        21931,
+        22059,
+        19243,
+        19371,
+        20267
+      ]
+    },
+    {
+      "id": 48,
+      "saga": "ABSPANN",
+      "title": "Abspann",
+      "abs_sec": 32085,
+      "n_sec": 122,
+      "parts": [
+        32085
+      ]
+    },
+    {
+      "id": 49,
+      "saga": "GAME OVER",
+      "title": "Niederlage: Tao Pai Pai",
+      "abs_sec": 11787,
+      "n_sec": 45,
+      "parts": [
+        11787
+      ]
+    },
+    {
+      "id": 50,
+      "saga": "GAME OVER",
+      "title": "Niederlage: Tenshinhan 1",
+      "abs_sec": 11915,
+      "n_sec": 26,
+      "parts": [
+        11915
+      ]
+    },
+    {
+      "id": 51,
+      "saga": "GAME OVER",
+      "title": "Niederlage: Daimao 1",
+      "abs_sec": 12043,
+      "n_sec": 69,
+      "parts": [
+        12043
+      ]
+    },
+    {
+      "id": 52,
+      "saga": "GAME OVER",
+      "title": "Niederlage: Daimao 2",
+      "abs_sec": 12171,
+      "n_sec": 56,
+      "parts": [
+        12171
+      ]
+    },
+    {
+      "id": 53,
+      "saga": "GAME OVER",
+      "title": "Niederlage: Tenshinhan 2",
+      "abs_sec": 12299,
+      "n_sec": 16,
+      "parts": [
+        12299
+      ]
+    },
+    {
+      "id": 54,
+      "saga": "GAME OVER",
+      "title": "Niederlage: Piccolo Jr",
+      "abs_sec": 12427,
+      "n_sec": 61,
+      "parts": [
+        12427
+      ]
+    },
+    {
+      "id": 55,
+      "saga": "GAME OVER",
+      "title": "Niederlage: Vegeta",
+      "abs_sec": 12555,
+      "n_sec": 81,
+      "parts": [
+        12555
+      ]
+    },
+    {
+      "id": 56,
+      "saga": "GAME OVER",
+      "title": "Niederlage: Freeza 1",
+      "abs_sec": 17835,
+      "n_sec": 43,
+      "parts": [
+        17835
+      ]
+    },
+    {
+      "id": 57,
+      "saga": "GAME OVER",
+      "title": "Niederlage: Freeza Final",
+      "abs_sec": 17963,
+      "n_sec": 45,
+      "parts": [
+        17963
+      ]
+    },
+    {
+      "id": 58,
+      "saga": "GAME OVER",
+      "title": "Niederlage: Goku vs Cell",
+      "abs_sec": 19499,
+      "n_sec": 53,
+      "parts": [
+        19499
+      ]
+    },
+    {
+      "id": 59,
+      "saga": "GAME OVER",
+      "title": "Niederlage: Gohan vs Cell 1",
+      "abs_sec": 19627,
+      "n_sec": 44,
+      "parts": [
+        19627
+      ]
+    },
+    {
+      "id": 60,
+      "saga": "GAME OVER",
+      "title": "Niederlage: Gohan vs Cell 2",
+      "abs_sec": 19755,
+      "n_sec": 34,
+      "parts": [
+        19755
+      ]
+    },
+    {
+      "id": 61,
+      "saga": "BONUS",
+      "title": "Easter Egg SysCard #1",
+      "abs_sec": 44260,
+      "n_sec": 16,
+      "parts": [
+        44260
+      ]
+    },
+    {
+      "id": 62,
+      "saga": "BONUS",
+      "title": "Easter Egg SysCard #2",
+      "abs_sec": 44260,
+      "n_sec": 16,
+      "parts": [
+        44260
+      ]
+    },
+    {
+      "id": 63,
+      "saga": "BONUS",
+      "title": "Easter Egg SysCard #3",
+      "abs_sec": 44260,
+      "n_sec": 16,
+      "parts": [
+        44260
+      ]
+    },
+    {
+      "id": 64,
+      "saga": "BONUS",
+      "title": "Easter Egg SysCard #4",
+      "abs_sec": 44260,
+      "n_sec": 16,
+      "parts": [
+        44260
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "scene": "cellgames_gohan_ss2_p4",
+  "abs_sec": 18987,
+  "n_sec": 97,
+  "adpcm_sec": 41627,
+  "title": "Cell Games: Gohan SS2! (Part 4)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.5,
+      "end_sec": 2.9,
+      "line1": "Dad used Shunkan Ido",
+      "line2": "with Cell,",
+      "vram_sub_spr": 31360,
+      "jp": "お父さんはセルごと瞬間移動して、"
+    },
+    {
+      "id": "c01",
+      "start_sec": 3.3,
+      "end_sec": 5.9,
+      "line1": "giving his life to save",
+      "line2": "the Earth.",
+      "vram_sub_spr": 31360,
+      "jp": "命を捨て、地球を救ってくれた。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 6.9,
+      "end_sec": 9.4,
+      "line1": "However, Cell wasn't dead yet.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "だけど、セルはまだ死んでいなかった。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 10.7,
+      "end_sec": 13.2,
+      "line1": "As long as the small core",
+      "line2": "inside his head",
+      "vram_sub_spr": 31360,
+      "jp": "セルの頭の中にある小さな塊。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 14.2,
+      "end_sec": 19.2,
+      "line1": "wasn't destroyed, his body",
+      "line2": "would keep regenerating.",
+      "vram_sub_spr": 31360,
+      "jp": "核が破壊されない限り、セルの体は再生され続ける仕組みだったんだ。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 20.1,
+      "end_sec": 24.4,
+      "line1": "When he blew up with Dad,",
+      "line2": "that core survived intact.",
+      "vram_sub_spr": 22528,
+      "jp": "お父さんと一緒に爆発した時、核は傷つかずに残ったわけだ。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 25.6,
+      "end_sec": 27.8,
+      "line1": "The true final battle",
+      "line2": "had begun!",
+      "vram_sub_spr": 31360,
+      "jp": "本当の決戦が幕を開けたんだ。"
+    }
+  ]
+}

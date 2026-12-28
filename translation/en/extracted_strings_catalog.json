@@ -1,0 +1,699 @@
+{
+  "boot_code": [
+    {
+      "offset": "0x0000",
+      "length": 32,
+      "original_jp": "このプログラムの著作権は株式会社"
+    },
+    {
+      "offset": "0x0021",
+      "length": 32,
+      "original_jp": "ハドソンが所有しております。この"
+    },
+    {
+      "offset": "0x0042",
+      "length": 32,
+      "original_jp": "プログラムの一部または全部を株式"
+    },
+    {
+      "offset": "0x0063",
+      "length": 32,
+      "original_jp": "会社ハドソンの書面による許可なく"
+    },
+    {
+      "offset": "0x0084",
+      "length": 32,
+      "original_jp": "複写・複製・転用することは著作権"
+    },
+    {
+      "offset": "0x00A5",
+      "length": 28,
+      "original_jp": "法により禁じられております。"
+    },
+    {
+      "offset": "0x00CC",
+      "length": 8,
+      "original_jp": "中本伸一"
+    },
+    {
+      "offset": "0x00DE",
+      "length": 8,
+      "original_jp": "野沢勝広"
+    },
+    {
+      "offset": "0x00F8",
+      "length": 8,
+      "original_jp": "本迫芳夫"
+    },
+    {
+      "offset": "0x011B",
+      "length": 8,
+      "original_jp": "小林敬樹"
+    },
+    {
+      "offset": "0x0145",
+      "length": 8,
+      "original_jp": "飛田雅宏"
+    },
+    {
+      "offset": "0x0168",
+      "length": 8,
+      "original_jp": "金田孝司"
+    },
+    {
+      "offset": "0x017F",
+      "length": 8,
+      "original_jp": "三上　哲"
+    },
+    {
+      "offset": "0x0193",
+      "length": 8,
+      "original_jp": "岩淵貴幸"
+    },
+    {
+      "offset": "0x01AB",
+      "length": 8,
+      "original_jp": "岩崎啓真"
+    },
+    {
+      "offset": "0x01C7",
+      "length": 8,
+      "original_jp": "及川克之"
+    },
+    {
+      "offset": "0x01DD",
+      "length": 8,
+      "original_jp": "松浦浩司"
+    },
+    {
+      "offset": "0x01F7",
+      "length": 8,
+      "original_jp": "伊藤真樹"
+    },
+    {
+      "offset": "0x020D",
+      "length": 8,
+      "original_jp": "武田真理"
+    },
+    {
+      "offset": "0x0227",
+      "length": 8,
+      "original_jp": "角谷　篤"
+    },
+    {
+      "offset": "0x0241",
+      "length": 8,
+      "original_jp": "山口もと"
+    },
+    {
+      "offset": "0x025B",
+      "length": 8,
+      "original_jp": "岡田寿夫"
+    },
+    {
+      "offset": "0x027A",
+      "length": 8,
+      "original_jp": "鈴木孝治"
+    },
+    {
+      "offset": "0x0299",
+      "length": 8,
+      "original_jp": "牧野　孝"
+    },
+    {
+      "offset": "0x02B8",
+      "length": 8,
+      "original_jp": "益子泰尚"
+    },
+    {
+      "offset": "0x02D7",
+      "length": 8,
+      "original_jp": "野坂和彦"
+    },
+    {
+      "offset": "0x02F6",
+      "length": 8,
+      "original_jp": "新井宏昭"
+    },
+    {
+      "offset": "0x6007",
+      "length": 32,
+      "original_jp": "タイトル"
+    },
+    {
+      "offset": "0x6028",
+      "length": 32,
+      "original_jp": "桃白白　ゲ−ムオ−バ−"
+    },
+    {
+      "offset": "0x6049",
+      "length": 32,
+      "original_jp": "人造人間　セルの顔"
+    },
+    {
+      "offset": "0x606A",
+      "length": 32,
+      "original_jp": "ゲ−ムクリア"
+    },
+    {
+      "offset": "0x60AC",
+      "length": 32,
+      "original_jp": "◎オ−プニング曲"
+    },
+    {
+      "offset": "0x60CD",
+      "length": 32,
+      "original_jp": "ビジュアル今あるだけ"
+    },
+    {
+      "offset": "0x653F",
+      "length": 32,
+      "original_jp": "オ−プニング"
+    },
+    {
+      "offset": "0x6560",
+      "length": 32,
+      "original_jp": "エンディング"
+    }
+  ],
+  "scene_00_アル_超サイヤ人悟空ｖｓ_セル_１_ゲ_ム_悟空ｖｓ桃白白.bin": [
+    {
+      "offset": "0xAA54",
+      "length": 21,
+      "original_jp": "f楽褐官桓看韓危揮瓦3ｱ"
+    }
+  ],
+  "scene_01_ゲ_ム_悟空ｖｓ天津飯_１.bin": [
+    {
+      "offset": "0x2A2F",
+      "length": 14,
+      "original_jp": "慶勧6砿勧ロ|刈"
+    },
+    {
+      "offset": "0xAE33",
+      "length": 13,
+      "original_jp": "?算市試次蒔璽"
+    },
+    {
+      "offset": "0xB242",
+      "length": 9,
+      "original_jp": "H痴中徴硫"
+    }
+  ],
+  "scene_02_ゲ_ム_悟空ｖｓピッコロ大魔王_１.bin": [
+    {
+      "offset": "0xAC1C",
+      "length": 21,
+      "original_jp": ".窟鍬契罫桁堅献鍵犬`ｳ"
+    },
+    {
+      "offset": "0xB144",
+      "length": 16,
+      "original_jp": "葬則詑怠退鷹造ｭｱ"
+    },
+    {
+      "offset": "0x23983",
+      "length": 12,
+      "original_jp": "隅譲壌嬢証準"
+    }
+  ],
+  "scene_03_ゲ_ム_悟空ｖｓピッコロ大魔王_２.bin": [
+    {
+      "offset": "0xA933",
+      "length": 15,
+      "original_jp": "?瓜盈園央襖殴ﾖｱ"
+    },
+    {
+      "offset": "0xAB29",
+      "length": 21,
+      "original_jp": ";疑客渠怯仰琴玖屑共9ｲ"
+    },
+    {
+      "offset": "0xACE7",
+      "length": 20,
+      "original_jp": "弘港砿鵠婚裟宰犀際困"
+    },
+    {
+      "offset": "0xAE1B",
+      "length": 15,
+      "original_jp": "'捌仔姿祉試痔羇"
+    },
+    {
+      "offset": "0xB129",
+      "length": 21,
+      "original_jp": ";鮮訴掃聡測多楕怠造ｿｰ"
+    },
+    {
+      "offset": "0x23983",
+      "length": 12,
+      "original_jp": "隅譲壌嬢証準"
+    }
+  ],
+  "scene_04_ゲ_ム_悟空ｖｓ天津飯_２.bin": [
+    {
+      "offset": "0xA915",
+      "length": 13,
+      "original_jp": "!鵜盈園演鉛翁"
+    },
+    {
+      "offset": "0xA99D",
+      "length": 7,
+      "original_jp": "｣伽禾殴"
+    },
+    {
+      "offset": "0xAA23",
+      "length": 15,
+      "original_jp": "/崖笠叶乾完侃ｸｮ"
+    },
+    {
+      "offset": "0xAC15",
+      "length": 21,
+      "original_jp": "'沓憩決憲幻袴御功献Fｯ"
+    },
+    {
+      "offset": "0xB13A",
+      "length": 13,
+      "original_jp": "F疎想装即続促"
+    },
+    {
+      "offset": "0xB444",
+      "length": 7,
+      "original_jp": "J芭楳筈"
+    }
+  ],
+  "scene_05_ゲ_ム_悟空_ｖｓ_マジュニア.bin": [
+    {
+      "offset": "0x2A5C",
+      "length": 8,
+      "original_jp": "た,茅-干"
+    },
+    {
+      "offset": "0x2AA0",
+      "length": 10,
+      "original_jp": "拷姦糾轟刈"
+    },
+    {
+      "offset": "0x2AB2",
+      "length": 8,
+      "original_jp": "た濠搦干"
+    },
+    {
+      "offset": "0x2B10",
+      "length": 7,
+      "original_jp": "酷姦所ﾉ"
+    },
+    {
+      "offset": "0xAA14",
+      "length": 12,
+      "original_jp": "械劃革鰹噛侃"
+    },
+    {
+      "offset": "0xAAB0",
+      "length": 16,
+      "original_jp": "起蟻逆窮禦強競ﾀｲ"
+    },
+    {
+      "offset": "0xACC5",
+      "length": 7,
+      "original_jp": "ﾋ梧勾献"
+    },
+    {
+      "offset": "0xB02B",
+      "length": 15,
+      "original_jp": "7浸水据正脆畝-ｴ"
+    },
+    {
+      "offset": "0x2EAD7",
+      "length": 8,
+      "original_jp": "避弓栄昔"
+    }
+  ],
+  "scene_06_ゲ_ム_悟空ｖｓベジ_タ.bin": [
+    {
+      "offset": "0xAA3C",
+      "length": 21,
+      "original_jp": "N格掛鰹瓦姦敢翰巌乾,ｲ"
+    },
+    {
+      "offset": "0xAC63",
+      "length": 13,
+      "original_jp": "o健遣限戸誇研"
+    },
+    {
+      "offset": "0xB038",
+      "length": 21,
+      "original_jp": "J親壬菅整醒赤千穿瀬峩"
+    }
+  ],
+  "scene_07_ゲ_ム_悟空ｖｓフリ_ザ_１_空.bin": [
+    {
+      "offset": "0xAAF1",
+      "length": 11,
+      "original_jp": "拠享卿共Yｲ\""
+    },
+    {
+      "offset": "0xABB8",
+      "length": 14,
+      "original_jp": "轡薫傾渓計欠硯"
+    },
+    {
+      "offset": "0xAE54",
+      "length": 13,
+      "original_jp": "`施飼次耳宍璽"
+    },
+    {
+      "offset": "0xB214",
+      "length": 15,
+      "original_jp": "狸地秩樗挑徴｣ｲ"
+    }
+  ],
+  "scene_08_ゲ_ム_悟空ｖｓフリ_ザ_１_地_手無.bin": [
+    {
+      "offset": "0xAAF1",
+      "length": 11,
+      "original_jp": "拠享卿共｡ｱ\""
+    },
+    {
+      "offset": "0xABB8",
+      "length": 14,
+      "original_jp": "轡薫傾渓計欠硯"
+    },
+    {
+      "offset": "0xAE54",
+      "length": 13,
+      "original_jp": "`施飼次耳宍璽"
+    }
+  ],
+  "scene_09_ゲ_ム_悟空ｖｓフリ_ザ_１.bin": [
+    {
+      "offset": "0xAAF1",
+      "length": 11,
+      "original_jp": "拠享卿共_ｲ\""
+    },
+    {
+      "offset": "0xABB8",
+      "length": 14,
+      "original_jp": "轡薫傾渓計欠硯"
+    },
+    {
+      "offset": "0xAE54",
+      "length": 13,
+      "original_jp": "`施飼次耳宍璽"
+    },
+    {
+      "offset": "0xB214",
+      "length": 15,
+      "original_jp": "狸地秩樗挑徴ｩｲ"
+    }
+  ],
+  "scene_10_ゲ_ム_超サイヤ人悟空ｖｓフリ_ザ.bin": [
+    {
+      "offset": "0x2B2E",
+      "length": 14,
+      "original_jp": "恵叫!鉱叫ロ{侠"
+    },
+    {
+      "offset": "0xA933",
+      "length": 7,
+      "original_jp": "9噂曳王"
+    },
+    {
+      "offset": "0xB049",
+      "length": 13,
+      "original_jp": "U壬翠数雀勢瀬"
+    },
+    {
+      "offset": "0xB40A",
+      "length": 14,
+      "original_jp": "如把牌秤莫櫨Ψ"
+    }
+  ],
+  "scene_11_ゲ_ム_超サイヤ人悟空ｖｓ_セル_１.bin": [
+    {
+      "offset": "0x2B7D",
+      "length": 14,
+      "original_jp": "験叫@宰叫ロﾊ侠"
+    },
+    {
+      "offset": "0x3FD1",
+      "length": 15,
+      "original_jp": "q衛衛衛衛衛繋繋"
+    },
+    {
+      "offset": "0xAA42",
+      "length": 7,
+      "original_jp": "H郭且冠"
+    },
+    {
+      "offset": "0xAF22",
+      "length": 15,
+      "original_jp": ".就楯緒宵梢召$ｵ"
+    },
+    {
+      "offset": "0xB114",
+      "length": 13,
+      "original_jp": "舛楚訴槍聡側"
+    },
+    {
+      "offset": "0xB519",
+      "length": 21,
+      "original_jp": "+彪敏部扮別鋪戊宝払捷"
+    },
+    {
+      "offset": "0x27460",
+      "length": 6,
+      "original_jp": "Y ァム"
+    },
+    {
+      "offset": "0x2B481",
+      "length": 6,
+      "original_jp": "樟鞄茨"
+    }
+  ],
+  "scene_12_ゲ_ム_超サイヤ人悟空ｖｓ_セル_２.bin": [
+    {
+      "offset": "0x27460",
+      "length": 6,
+      "original_jp": "Y ァム"
+    },
+    {
+      "offset": "0x2B481",
+      "length": 6,
+      "original_jp": "樟鞄茨"
+    }
+  ],
+  "scene_13_ゲ_ム_超サイヤ人悟飯ｖｓ_セル_１.bin": [
+    {
+      "offset": "0x2A5E",
+      "length": 14,
+      "original_jp": "健勧!根勧ｍｫ刈"
+    },
+    {
+      "offset": "0xAA4B",
+      "length": 16,
+      "original_jp": "W較轄勘患汗乾(ｵ2"
+    },
+    {
+      "offset": "0x27460",
+      "length": 6,
+      "original_jp": "Y ァム"
+    },
+    {
+      "offset": "0x2B481",
+      "length": 6,
+      "original_jp": "樟鞄茨"
+    }
+  ],
+  "scene_14_ゲ_ム_超サイヤ人悟飯ｖｓ_セル_２.bin": [
+    {
+      "offset": "0xA91F",
+      "length": 15,
+      "original_jp": "+丑堰鉛憶下王洞"
+    },
+    {
+      "offset": "0xAA4B",
+      "length": 13,
+      "original_jp": "W較轄勘患汗乾"
+    },
+    {
+      "offset": "0x27460",
+      "length": 6,
+      "original_jp": "Y ァム"
+    },
+    {
+      "offset": "0x2B481",
+      "length": 6,
+      "original_jp": "樟鞄茨"
+    }
+  ],
+  "scene_24_イベント_天津飯１_１.bin": [
+    {
+      "offset": "0x776D",
+      "length": 9,
+      "original_jp": "八｢曝ム安"
+    }
+  ],
+  "scene_26_イベント_天津飯１_３.bin": [
+    {
+      "offset": "0x18E55",
+      "length": 6,
+      "original_jp": "禰((ヱ"
+    },
+    {
+      "offset": "0x268B7",
+      "length": 6,
+      "original_jp": "?秀1沓"
+    }
+  ],
+  "scene_29_イベント_ピッコロ大魔王２_２.bin": [
+    {
+      "offset": "0x135E1",
+      "length": 6,
+      "original_jp": "!アモ"
+    }
+  ],
+  "scene_32_イベント_天津飯２_２.bin": [
+    {
+      "offset": "0x2D62",
+      "length": 13,
+      "original_jp": "~号獄込肱貢工"
+    }
+  ],
+  "scene_37_イベント_ベジ_タ_２.bin": [
+    {
+      "offset": "0x44AB",
+      "length": 8,
+      "original_jp": "医をもぢ"
+    },
+    {
+      "offset": "0xEC29",
+      "length": 7,
+      "original_jp": "Eヅ芋ヅ"
+    },
+    {
+      "offset": "0x153F7",
+      "length": 8,
+      "original_jp": "据囹渇ム"
+    },
+    {
+      "offset": "0x15957",
+      "length": 6,
+      "original_jp": "卵草荘"
+    },
+    {
+      "offset": "0x15E16",
+      "length": 6,
+      "original_jp": "卵草荘"
+    },
+    {
+      "offset": "0x1A83E",
+      "length": 6,
+      "original_jp": "ゑバタ"
+    },
+    {
+      "offset": "0x1D43B",
+      "length": 6,
+      "original_jp": "ぢもを"
+    },
+    {
+      "offset": "0x1FC18",
+      "length": 6,
+      "original_jp": "もぢム"
+    },
+    {
+      "offset": "0x21ACA",
+      "length": 9,
+      "original_jp": "ｽ柑戒戒戒"
+    },
+    {
+      "offset": "0x2E0FF",
+      "length": 8,
+      "original_jp": "Ｙをもぢ"
+    }
+  ],
+  "scene_38_イベント_ベジ_タ_３.bin": [
+    {
+      "offset": "0x27E93",
+      "length": 33,
+      "original_jp": "Q媛媛媛媛媛媛媛媛媛媛媛媛媛媛媛腹"
+    }
+  ],
+  "scene_39_オ_プニング.bin": [
+    {
+      "offset": "0x21BF2",
+      "length": 8,
+      "original_jp": "升述杖潁"
+    }
+  ],
+  "scene_40_エンディング.bin": [
+    {
+      "offset": "0x12F75",
+      "length": 6,
+      "original_jp": "鋳ヱヰ"
+    },
+    {
+      "offset": "0x1813C",
+      "length": 8,
+      "original_jp": "!ャ＜ム"
+    },
+    {
+      "offset": "0x2F7E1",
+      "length": 6,
+      "original_jp": "厨党配"
+    }
+  ],
+  "scene_43_scene_43.bin": [
+    {
+      "offset": "0xD61A",
+      "length": 6,
+      "original_jp": "!ァム"
+    }
+  ],
+  "scene_45_scene_45.bin": [
+    {
+      "offset": "0x270E3",
+      "length": 6,
+      "original_jp": "粧粧順"
+    }
+  ],
+  "scene_46_scene_46.bin": [
+    {
+      "offset": "0x1886A",
+      "length": 6,
+      "original_jp": "結痢ﾟ?"
+    }
+  ],
+  "scene_47_scene_47.bin": [
+    {
+      "offset": "0x513E",
+      "length": 6,
+      "original_jp": "緒ルョ"
+    }
+  ],
+  "scene_48_scene_48.bin": [
+    {
+      "offset": "0x2AD5",
+      "length": 12,
+      "original_jp": "粂兄畦鯨倹景"
+    },
+    {
+      "offset": "0x19B1D",
+      "length": 6,
+      "original_jp": "賦虚?;"
+    }
+  ],
+  "scene_49_scene_49.bin": [
+    {
+      "offset": "0x18428",
+      "length": 8,
+      "original_jp": "渚緒祉処"
+    }
+  ],
+  "scene_50_scene_50.bin": [
+    {
+      "offset": "0x1230C",
+      "length": 6,
+      "original_jp": "血劫ラ"
+    }
+  ]
+}

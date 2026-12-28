@@ -1,0 +1,33 @@
+{
+  "scene": "opening_intro_p3",
+  "abs_sec": 20139,
+  "adpcm_sec": 43475,
+  "title": "Opening: Intro (Part 3 - The Legend of Son Goku)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Débordant d'une énergie folle,",
+      "line2": "et d'une force prodigieuse.",
+      "jp": "ハチャメチャに元気で、めちゃくちゃに強いやつ。"
+    },
+    {
+      "id": "c01",
+      "line1": "Il a sauvé la Terre",
+      "line2": "de tant de périls mortels...",
+      "jp": "数々の大ピンチから地球を救った。"
+    },
+    {
+      "id": "c02",
+      "line1": "L'homme le plus extraordinaire",
+      "line2": "de ce monde...",
+      "jp": "この世で一番すごい男。"
+    },
+    {
+      "id": "c03",
+      "line1": "Son Goku !",
+      "line2": "",
+      "jp": "孫悟空"
+    }
+  ]
+}

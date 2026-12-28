@@ -1,0 +1,22 @@
+{
+  "scene": "ending_p4",
+  "abs_sec": 19371,
+  "n_sec": 87,
+  "adpcm_sec": 41982,
+  "title": "Final Ending (Part 4)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Addio!!",
+      "line2": "",
+      "jp": "さらばだー!"
+    },
+    {
+      "id": "c01",
+      "line1": "Ora!!",
+      "line2": "",
+      "jp": "今だー!"
+    }
+  ]
+}

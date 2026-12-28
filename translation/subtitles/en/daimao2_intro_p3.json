@@ -1,0 +1,46 @@
+{
+  "scene": "daimao2_intro_p3",
+  "abs_sec": 14475,
+  "adpcm_sec": 36500,
+  "title": "Daimao: Fight 2 Intro (Part 3)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 5.0,
+      "end_sec": 8.3,
+      "line1": "I'll end your life in",
+      "line2": "just five seconds!",
+      "vram_sub_spr": 31360,
+      "jp": "たったの5秒で貴様の息の根を止めてやる。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 9.4,
+      "end_sec": 13.2,
+      "line1": "I won't die until",
+      "line2": "I crush you!",
+      "vram_sub_spr": 31360,
+      "jp": "おめえをぶっ倒すまで、オラ死なねえぞ!"
+    },
+    {
+      "id": "c02",
+      "start_sec": 30.4,
+      "end_sec": 32.7,
+      "line1": "Five seconds are long gone!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "とっくに5秒は経ったぞ!"
+    },
+    {
+      "id": "c03",
+      "start_sec": 34.7,
+      "end_sec": 37.2,
+      "line1": "You'd better be ready!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "覚悟はできておるだろうな!"
+    }
+  ]
+}

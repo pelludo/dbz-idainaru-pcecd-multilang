@@ -1,0 +1,56 @@
+{
+  "scene": "defeat_tao",
+  "abs_sec": 11787,
+  "n_sec": 45,
+  "adpcm_sec": 42071,
+  "title": "Defeat: Tao Pai Pai",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 3.4,
+      "end_sec": 6.3,
+      "line1": "Kid, it's past your bedtime.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ガキが、お休みの時間だぞ。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 9.7,
+      "end_sec": 12.5,
+      "line1": "Dodonpa!!",
+      "line2": "",
+      "vram_sub_spr": 27648,
+      "jp": "どどん波ー!"
+    },
+    {
+      "id": "c02",
+      "start_sec": 15.5,
+      "end_sec": 19.0,
+      "line1": "Dad... We lost...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "お父さん、負けちゃったよ。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 21.2,
+      "end_sec": 23.0,
+      "line1": "The battle's just begun.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "でもまだ戦いはこれからだ。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 23.7,
+      "end_sec": 25.5,
+      "line1": "Keep at it and try again!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "頑張ってまた挑戦してくれよ。"
+    }
+  ]
+}

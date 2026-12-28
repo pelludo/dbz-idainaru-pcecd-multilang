@@ -1,0 +1,51 @@
+{
+  "scene": "tao_ev2",
+  "abs_sec": 8651,
+  "adpcm_sec": 26085,
+  "title": "RR Army: Tao Pai Pai Event 2",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Tu es enfin mort, hein ?",
+      "line2": "",
+      "jp": "やっと死におったか。"
+    },
+    {
+      "id": "c01",
+      "line1": "Quand tu as compris la terreur",
+      "line2": "d'un vrai pro du meurtre...",
+      "jp": "殺しのプロの恐ろしさに気づいた時には、"
+    },
+    {
+      "id": "c02",
+      "line1": "...il était déjà trop tard.",
+      "line2": "",
+      "jp": "もうすでに手遅れだったわけだ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Tu es fort, quand même...",
+      "line2": "J'ai bien senti le coup !",
+      "jp": "さすがにやるなぁ。結構効いたぞ。"
+    },
+    {
+      "id": "c04",
+      "line1": "Tu es un monstre ou quoi ?!",
+      "line2": "",
+      "jp": "バケモンか、貴様。"
+    },
+    {
+      "id": "c05",
+      "line1": "J'ai percé ton jeu !",
+      "line2": "",
+      "jp": "手の内は読んだ。"
+    },
+    {
+      "id": "c06",
+      "line1": "C'est l'heure de ma riposte !",
+      "line2": "",
+      "jp": "今度は俺の反撃開始だ!"
+    }
+  ]
+}

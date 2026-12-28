@@ -1,0 +1,52 @@
+{
+  "scene": "piccolojr_intro_p1",
+  "abs_sec": 15243,
+  "n_sec": 26,
+  "adpcm_sec": 37565,
+  "title": "23rd: Piccolo Jr Intro (Part 1)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "O papai é muito forte!",
+      "line2": "",
+      "jp": "お父さん、すごいやー。"
+    },
+    {
+      "id": "c01",
+      "line1": "O Senhor Tenshinhan treinou",
+      "line2": "tão duro,",
+      "jp": "天津飯さん、一生懸命修行したけど、"
+    },
+    {
+      "id": "c02",
+      "line1": "mas mesmo assim não conseguiu",
+      "line2": "vencer o papai.",
+      "jp": "やっぱりお父さんには勝てなかったですね。"
+    },
+    {
+      "id": "c03",
+      "line1": "Pois é! Goku venceu Tenshinhan",
+      "line2": "e deu o troco de 3 anos atrás.",
+      "jp": "そういうことだ。悟空さが天津飯に勝って3年前のお返しをしたわけだべ。"
+    },
+    {
+      "id": "c04",
+      "line1": "Mas a verdadeira luta só",
+      "line2": "está começando!",
+      "jp": "でも本当の戦いはこれから始まるだ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Ele vai enfrentar o Senhor",
+      "line2": "Piccolo agora, não é?",
+      "jp": "ピッコロさんと戦うんですね。"
+    },
+    {
+      "id": "c06",
+      "line1": "Exatamente!",
+      "line2": "",
+      "jp": "んだ!"
+    }
+  ]
+}

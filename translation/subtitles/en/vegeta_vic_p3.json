@@ -1,0 +1,56 @@
+{
+  "scene": "vegeta_vic_p3",
+  "abs_sec": 16011,
+  "n_sec": 43,
+  "adpcm_sec": 38745,
+  "title": "Saiyan: Victory Ending (Part 3)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.3,
+      "end_sec": 3.6,
+      "line1": "Cornered, Vegeta created an",
+      "line2": "artificial full moon and",
+      "vram_sub_spr": 31360,
+      "jp": "不利になったベジータは人工的に満月を作り出し、"
+    },
+    {
+      "id": "c01",
+      "start_sec": 3.7,
+      "end_sec": 6.6,
+      "line1": "turned into a Great Ape,",
+      "line2": "taking over the fight.",
+      "vram_sub_spr": 31360,
+      "jp": "大猿に変身し、一気に戦いを有利に展開していく。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 7.7,
+      "end_sec": 10.5,
+      "line1": "Just then, Yajirobe cut off",
+      "line2": "the Great Ape's tail.",
+      "vram_sub_spr": 31360,
+      "jp": "だがその時ヤジロベーが大猿の尻尾を切ってしまった。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 11.0,
+      "end_sec": 14.3,
+      "line1": "In the end, with Goku's",
+      "line2": "Genkidama and Great Ape Gohan,",
+      "vram_sub_spr": 31360,
+      "jp": "そのために最後は悟空の元気玉と大猿に変身した"
+    },
+    {
+      "id": "c04",
+      "start_sec": 14.4,
+      "end_sec": 17.5,
+      "line1": "they somehow managed to",
+      "line2": "force a draw.",
+      "vram_sub_spr": 31360,
+      "jp": "悟飯の攻撃でどうにか相打ちに持ち込んだんだ。"
+    }
+  ]
+}

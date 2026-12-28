@@ -1,0 +1,58 @@
+{
+  "scene": "namek_ss_goku_vs_freeza_3",
+  "abs_sec": 20779,
+  "n_sec": 59,
+  "adpcm_sec": 29618,
+  "title": "Namek: SS Goku vs Freeza 3",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Allora, ti sta bene!",
+      "line2": "",
+      "jp": "どうだ、ざまあみろ!"
+    },
+    {
+      "id": "c01",
+      "line1": "Uno come te non poteva mai",
+      "line2": "battere il grande Freeza!",
+      "jp": "貴様ごときがこのフリーザ様に勝てるわけがなかったんだ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Maledetto verme ostinato!",
+      "line2": "",
+      "jp": "このしつこいくたばりぞこないめ!"
+    },
+    {
+      "id": "c03",
+      "line1": "Bene, ti ridurrò",
+      "line2": "in mille pezzi!",
+      "jp": "いいだろう、木端微塵にしてやる。"
+    },
+    {
+      "id": "c04",
+      "line1": "Come quel Terrestre!",
+      "line2": "",
+      "jp": "あの地球人のようにだ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Come quel Terrestre...?",
+      "line2": "",
+      "jp": "あの地球人のように。"
+    },
+    {
+      "id": "c06",
+      "line1": "Stai parlando di Kuririn...",
+      "line2": "",
+      "jp": "クリリンのことか。"
+    },
+    {
+      "id": "c07",
+      "line1": "Stai parlando di Kuririn?!",
+      "line2": "",
+      "jp": "クリリンのことかー!!"
+    }
+  ]
+}

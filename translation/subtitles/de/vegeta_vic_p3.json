@@ -1,0 +1,40 @@
+{
+  "scene": "vegeta_vic_p3",
+  "abs_sec": 16011,
+  "n_sec": 43,
+  "adpcm_sec": 38745,
+  "title": "Saiyan: Victory Ending (Part 3)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "In die Enge getrieben, schuf",
+      "line2": "Vegeta einen Vollmond",
+      "jp": "不利になったベジータは人工的に満月を作り出し、"
+    },
+    {
+      "id": "c01",
+      "line1": "und wurde zum Riesenaffen,",
+      "line2": "womit er den Kampf drehte.",
+      "jp": "大猿に変身し、一気に戦いを有利に展開していく。"
+    },
+    {
+      "id": "c02",
+      "line1": "Doch da schnitt Yajirobe dem",
+      "line2": "Riesenaffen den Schwanz ab.",
+      "jp": "だがその時ヤジロベーが大猿の尻尾を切ってしまった。"
+    },
+    {
+      "id": "c03",
+      "line1": "Am Ende gelang es Gokus",
+      "line2": "Genkidama und Gohan als Affe,",
+      "jp": "そのために最後は悟空の元気玉と大猿に変身した"
+    },
+    {
+      "id": "c04",
+      "line1": "den Kampf gerade noch in ein",
+      "line2": "Unentschieden zu zwingen.",
+      "jp": "悟飯の攻撃でどうにか相打ちに持ち込んだんだ。"
+    }
+  ]
+}

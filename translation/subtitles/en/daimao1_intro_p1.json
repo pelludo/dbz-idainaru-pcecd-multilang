@@ -1,0 +1,91 @@
+{
+  "scene": "daimao1_intro_p1",
+  "abs_sec": 13963,
+  "adpcm_sec": 35729,
+  "title": "Daimao: Fight 1 Intro (Part 1)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 17.7,
+      "end_sec": 21.5,
+      "line1": "Next up is the one who plunged",
+      "line2": "the world into utter terror...",
+      "vram_sub_spr": 31360,
+      "jp": "今度は世界を恐怖のどん底に叩き落とした"
+    },
+    {
+      "id": "c01",
+      "start_sec": 21.5,
+      "end_sec": 24.1,
+      "line1": "Piccolo Daimao!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ピッコロ大魔王の登場だ。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 24.4,
+      "end_sec": 25.9,
+      "line1": "Piccolo Daimao?",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ピッコロ大魔王?"
+    },
+    {
+      "id": "c03",
+      "start_sec": 25.9,
+      "end_sec": 29.3,
+      "line1": "Think of him as",
+      "line2": "Piccolo's father.",
+      "vram_sub_spr": 31360,
+      "jp": "ピッコロさんのお父さんって言ったらわかるかな。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 30.2,
+      "end_sec": 33.8,
+      "line1": "Wait... Piccolo's dad",
+      "line2": "was a bad guy?!",
+      "vram_sub_spr": 31360,
+      "jp": "ピッコロさんのお父さんなのに悪い人だったの?"
+    },
+    {
+      "id": "c05",
+      "start_sec": 35.1,
+      "end_sec": 38.4,
+      "line1": "Yeah, completely different",
+      "line2": "from Piccolo today.",
+      "vram_sub_spr": 31360,
+      "jp": "ああ、今のピッコロとは全然違う。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 39.1,
+      "end_sec": 43.6,
+      "line1": "He was pure evil and greed,",
+      "line2": "an absolute monster.",
+      "vram_sub_spr": 31360,
+      "jp": "邪悪と欲望の塊みたいな、とんでもなく悪いやつだったぜ。"
+    },
+    {
+      "id": "c07",
+      "start_sec": 44.5,
+      "end_sec": 46.5,
+      "line1": "Dad told me about him.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "父さんに聞いたことがあります。"
+    },
+    {
+      "id": "c08",
+      "start_sec": 46.7,
+      "end_sec": 51.2,
+      "line1": "He said the reborn Piccolo",
+      "line2": "isn't wicked like before.",
+      "vram_sub_spr": 31360,
+      "jp": "生まれ変わったピッコロさんは前みたいにめちゃくちゃ悪い人じゃないって。"
+    }
+  ]
+}

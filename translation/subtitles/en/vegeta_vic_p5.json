@@ -1,0 +1,83 @@
+{
+  "scene": "vegeta_vic_p5",
+  "abs_sec": 16267,
+  "n_sec": 40,
+  "adpcm_sec": 38988,
+  "title": "Saiyan: Victory Ending (Part 5)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.2,
+      "end_sec": 3.9,
+      "line1": "Amazing! Both of them were",
+      "line2": "that strong!",
+      "vram_sub_spr": 31360,
+      "jp": "すごいなー!二人ともこんなに強かったんだー!"
+    },
+    {
+      "id": "c01",
+      "start_sec": 4.2,
+      "end_sec": 6.3,
+      "line1": "It truly was a fierce battle.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "本当に凄まじい戦いでしたね。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 7.2,
+      "end_sec": 10.6,
+      "line1": "Yeah... but we only won",
+      "line2": "thanks to you.",
+      "vram_sub_spr": 31360,
+      "jp": "ああ、だが勝てたのはお前のおかげだ。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 11.2,
+      "end_sec": 12.6,
+      "line1": "Oh, no, I...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "そんなこと。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 13.7,
+      "end_sec": 17.6,
+      "line1": "Hey, big bro! Who's Dad's",
+      "line2": "next opponent?",
+      "vram_sub_spr": 31360,
+      "jp": "ねえねえ兄ちゃん、次のお父さんの相手は誰かな?"
+    },
+    {
+      "id": "c05",
+      "start_sec": 17.9,
+      "end_sec": 20.5,
+      "line1": "Isn't it obvious?",
+      "line2": "Someone even stronger!",
+      "vram_sub_spr": 31360,
+      "jp": "決まってるよ。もっと強い相手さ。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 20.9,
+      "end_sec": 22.8,
+      "line1": "Come on, let's head to",
+      "line2": "the next story!",
+      "vram_sub_spr": 31360,
+      "jp": "さあ、次のステージへ行こうか。"
+    },
+    {
+      "id": "c07",
+      "start_sec": 23.4,
+      "end_sec": 24.8,
+      "line1": "Yay!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "わーい!"
+    }
+  ]
+}

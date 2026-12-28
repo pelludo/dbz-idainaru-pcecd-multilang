@@ -1,0 +1,94 @@
+{
+  "scene": "vegeta_intro_p3",
+  "abs_sec": 15883,
+  "adpcm_sec": 38493,
+  "title": "Saiyan: Vegeta Intro (Part 3)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Então Son, treinado com",
+      "line2": "Kaio-sama no Outro Mundo,",
+      "jp": "その時、あの世の界王様のもとで修行してきた孫が"
+    },
+    {
+      "id": "c01",
+      "line1": "voltou bem a tempo,",
+      "line2": "",
+      "jp": "間一髪で戻ってきて、"
+    },
+    {
+      "id": "c02",
+      "line1": "derrubou Nappa com sua",
+      "line2": "força esmagadora,",
+      "jp": "圧倒的パワーでナッパを破り、"
+    },
+    {
+      "id": "c03",
+      "line1": "e iniciou o combate contra",
+      "line2": "Vegeta, o príncipe dos Saiyans.",
+      "jp": "サイヤ人の王子であるベジータとの戦いが始まった。"
+    },
+    {
+      "id": "c04",
+      "line1": "Por aqui não há humanos",
+      "line2": "nem animais, certo?",
+      "jp": "この辺りなら、人も動物もいねえだろ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Entendo. Escolheu este",
+      "line2": "lugar para ser o seu túmulo.",
+      "jp": "なるほど。ここを貴様の墓場に選んだわけだ。"
+    },
+    {
+      "id": "c06",
+      "line1": "Alegre-se.",
+      "line2": "",
+      "jp": "喜ぶがいい。"
+    },
+    {
+      "id": "c07",
+      "line1": "Um guerreiro de classe baixa",
+      "line2": "vai divertir um super elite.",
+      "jp": "貴様のような下級戦士が超エリートに遊んでもらえるんだからな。"
+    },
+    {
+      "id": "c08",
+      "line1": "Ao nascer, avalia-se o",
+      "line2": "potencial de cada Saiyan.",
+      "jp": "サイヤ人は生まれてすぐ戦士の素質を検査される。"
+    },
+    {
+      "id": "c09",
+      "line1": "O lixo de índice baixo vai",
+      "line2": "para planetas fracos.",
+      "jp": "その時の数値が低いクズ野郎が、貴様のように大した敵のいない星へ送り込まれるのだ。"
+    },
+    {
+      "id": "c10",
+      "line1": "Foi graças a isso que",
+      "line2": "pude vir para a Terra.",
+      "jp": "そのおかげで、オラはこの地球に来れたんだ。"
+    },
+    {
+      "id": "c11",
+      "line1": "E até um fracassado pode",
+      "line2": "superar um elite com esforço!",
+      "jp": "それによ、落ちこぼれだって必死で努力すりゃ、エリートを超えることがあるかもよ。"
+    },
+    {
+      "id": "c12",
+      "line1": "Que ótima piada.",
+      "line2": "",
+      "jp": "面白い冗談だ。"
+    },
+    {
+      "id": "c13",
+      "line1": "Vou lhe mostrar o muro que",
+      "line2": "só o esforço não supera!",
+      "jp": "では努力だけではどうやっても越えられぬ壁を見せてやろう!"
+    }
+  ],
+  "n_sec": 88
+}

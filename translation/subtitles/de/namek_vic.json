@@ -1,0 +1,58 @@
+{
+  "scene": "namek_vic",
+  "abs_sec": 17707,
+  "n_sec": 84,
+  "adpcm_sec": 40345,
+  "title": "Namek: Victory Ending",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Unmöglich!!",
+      "line2": "",
+      "jp": "[?]"
+    },
+    {
+      "id": "c01",
+      "line1": "Selbst schuld, doch welch",
+      "line2": "erbärmliches Ende für dich.",
+      "jp": "自業自得とはいえ、貴様らしくない惨めな最後だったな。"
+    },
+    {
+      "id": "c02",
+      "line1": "Verdammt! Verdammt!!",
+      "line2": "",
+      "jp": "[?]"
+    },
+    {
+      "id": "c03",
+      "line1": "Toll, aber jetzt ist",
+      "line2": "mein Papa stärker!",
+      "jp": "すごいけど、でも今はパパの方が強いぞ。"
+    },
+    {
+      "id": "c04",
+      "line1": "Mein Papa ist stärker!",
+      "line2": "",
+      "jp": "お父さんの方が強いよ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Mein Papa!",
+      "line2": "",
+      "jp": "パパのほう。"
+    },
+    {
+      "id": "c06",
+      "line1": "Papa!",
+      "line2": "",
+      "jp": "お父さん!"
+    },
+    {
+      "id": "c07",
+      "line1": "Puh... Hört auf zu streiten.",
+      "line2": "Auf zur nächsten Geschichte!",
+      "jp": "ふぅー、口喧嘩はやめて次のステージだ。"
+    }
+  ]
+}

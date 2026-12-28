@@ -1,0 +1,128 @@
+{
+  "scene": "cellgames_ev5_p2",
+  "abs_sec": 21547,
+  "n_sec": 77,
+  "adpcm_sec": 31043,
+  "title": "Cell Games: Gohan vs Cell 2 (Part 2)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 1.5,
+      "end_sec": 5.9,
+      "line1": "Son Gohan... Fighting for a",
+      "line2": "just cause is no sin.",
+      "vram_sub_spr": 31360,
+      "jp": "孫悟飯、正しいことのために戦うのは罪ではない。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 7.3,
+      "end_sec": 9.8,
+      "line1": "There are foes who cannot",
+      "line2": "be reasoned with.",
+      "vram_sub_spr": 31360,
+      "jp": "話し合いなど通用しない相手もいるのだ。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 10.8,
+      "end_sec": 14.4,
+      "line1": "Let your spirit go free,",
+      "line2": "guided by your anger.",
+      "vram_sub_spr": 31360,
+      "jp": "精神を怒りのままに自由に解放してやれ。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 15.7,
+      "end_sec": 19.3,
+      "line1": "I understand how you feel,",
+      "line2": "but hold back no longer.",
+      "vram_sub_spr": 31360,
+      "jp": "気持ちはわかるが、もう我慢することはない。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 20.4,
+      "end_sec": 24.6,
+      "line1": "Protect the nature and",
+      "line2": "animals I loved so much.",
+      "vram_sub_spr": 31360,
+      "jp": "俺の好きだった自然や動物たちを守ってやってくれ。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 25.8,
+      "end_sec": 26.8,
+      "line1": "I'm counting on you...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "頼むぞ。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 32.9,
+      "end_sec": 36.3,
+      "line1": "Meddling fool... You defective",
+      "line2": "piece of junk!",
+      "vram_sub_spr": 31360,
+      "jp": "余計なお世話だ。出来損ないめ。"
+    },
+    {
+      "id": "c07",
+      "start_sec": 38.9,
+      "end_sec": 41.6,
+      "line1": "Uwaaaaah!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "うわぁぁぁー!!"
+    },
+    {
+      "id": "c08",
+      "start_sec": 43.7,
+      "end_sec": 45.2,
+      "line1": "H-he's changed!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "か、変わった!"
+    },
+    {
+      "id": "c09",
+      "start_sec": 47.0,
+      "end_sec": 50.0,
+      "line1": "I won't forgive you guys!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "もう許さないぞ、お前たち。"
+    },
+    {
+      "id": "c10",
+      "start_sec": 54.9,
+      "end_sec": 56.6,
+      "line1": "Don't get cocky, brat!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "いい気になるなよ、小僧。"
+    },
+    {
+      "id": "c11",
+      "start_sec": 57.2,
+      "end_sec": 61.7,
+      "line1": "You don't seriously think",
+      "line2": "you can beat me, do you?",
+      "vram_sub_spr": 31360,
+      "jp": "まさか本気でこの私を倒せると思っているんじゃないだろうな。"
+    },
+    {
+      "id": "c12",
+      "start_sec": 62.7,
+      "end_sec": 63.6,
+      "line1": "I can beat you.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "倒せるさ。"
+    }
+  ]
+}

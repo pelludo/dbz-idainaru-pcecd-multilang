@@ -1,0 +1,21 @@
+{
+  "scene": "tao_vic_p2",
+  "abs_sec": 13195,
+  "adpcm_sec": 34905,
+  "title": "RR Army: Victory Ending (Part 2)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Après avoir vaincu Tao Pai Pai,",
+      "line2": "Goku a foncé sur le QG du Ruban Rouge...",
+      "jp": "タオパイパイを倒した孫悟空は一気に"
+    },
+    {
+      "id": "c01",
+      "line1": "...et il a anéanti toute l'armée",
+      "line2": "du Ruban Rouge à lui seul !",
+      "jp": "レッドリボン軍の総本部に突撃、レッドリボン軍を全滅させたの。"
+    }
+  ]
+}

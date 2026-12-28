@@ -1,0 +1,58 @@
+{
+  "scene": "namek_freeza_air_ev_p2",
+  "abs_sec": 20523,
+  "n_sec": 72,
+  "adpcm_sec": 28578,
+  "title": "Namek: Freeza Air Event (Part 2)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Lotta in aria o a terra,",
+      "line2": "quale preferisce?",
+      "jp": "空中戦と地上戦、どっちがお得意だ?"
+    },
+    {
+      "id": "c01",
+      "line1": "Se devo scegliere... direi",
+      "line2": "piuttosto a terra.",
+      "jp": "どっちかっちゅうと、地上戦かな。"
+    },
+    {
+      "id": "c02",
+      "line1": "Oh, vuoi lottare a terra,",
+      "line2": "dove sono più bravo?",
+      "jp": "へぇ、オラの得意の地上戦で戦ってくれるっちゅうわけか。"
+    },
+    {
+      "id": "c03",
+      "line1": "Che bel gesto... o sei solo",
+      "line2": "sicuro di te?",
+      "jp": "サービスがいいな。それとも余裕ってやつか?"
+    },
+    {
+      "id": "c04",
+      "line1": "A dispetto delle apparenze,",
+      "line2": "sono una persona molto gentile.",
+      "jp": "こう見えても僕はとても優しいんだ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Bene... Permetti che",
+      "line2": "attacchi per primo?",
+      "jp": "さて、こっちから仕掛けてもいいか?"
+    },
+    {
+      "id": "c06",
+      "line1": "Ma certo.",
+      "line2": "",
+      "jp": "もちろんだよ。"
+    },
+    {
+      "id": "c07",
+      "line1": "Come preferisce.",
+      "line2": "",
+      "jp": "お好きなように。"
+    }
+  ]
+}

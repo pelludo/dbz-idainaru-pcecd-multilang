@@ -1,0 +1,16 @@
+{
+  "scene": "defeat_freeza1",
+  "abs_sec": 17835,
+  "n_sec": 43,
+  "adpcm_sec": 42680,
+  "title": "Defeat: Freeza 1",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Das war recht amüsant.",
+      "line2": "Leben Sie nun wohl.",
+      "jp": "まあ結構面白かったよ。じゃあさよならだね。"
+    }
+  ]
+}

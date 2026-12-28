@@ -1,0 +1,28 @@
+{
+  "scene": "cellgames_intro_p1",
+  "abs_sec": 18091,
+  "n_sec": 66,
+  "adpcm_sec": 40491,
+  "title": "Cell Games: Story Intro (Part 1)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Vous voilà enfin, Son Goku.",
+      "line2": "",
+      "jp": "ここまでよく来たな、孫悟空。"
+    },
+    {
+      "id": "c01",
+      "line1": "Vous êtes vraiment remarquable.",
+      "line2": "",
+      "jp": "やはり貴様は大したヤツだ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Haaaaah !!",
+      "line2": "",
+      "jp": "[?]"
+    }
+  ]
+}

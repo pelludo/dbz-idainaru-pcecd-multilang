@@ -1,0 +1,40 @@
+{
+  "scene": "cellgames_gohan_ss2_p2",
+  "abs_sec": 18731,
+  "n_sec": 53,
+  "adpcm_sec": 41425,
+  "title": "Cell Games: Gohan SS2! (Part 2)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Il mio colpo ha fatto sputare",
+      "line2": "C-18 a Cell,",
+      "jp": "僕の攻撃でセルは18号を吐き出し、"
+    },
+    {
+      "id": "c01",
+      "line1": "facendogli perdere la",
+      "line2": "forma perfetta.",
+      "jp": "完全体ではなくなってしまった。"
+    },
+    {
+      "id": "c02",
+      "line1": "Allora Cell ha tentato",
+      "line2": "la sua ultima risorsa.",
+      "jp": "そして、セルが最後の手段を取った。"
+    },
+    {
+      "id": "c03",
+      "line1": "Ha provato ad autodistruggersi",
+      "line2": "insieme alla Terra.",
+      "jp": "地球ごと自爆しようとしたんだ。"
+    },
+    {
+      "id": "c04",
+      "line1": "Non potevamo fare nulla.",
+      "line2": "E allora papà...",
+      "jp": "僕たちにはどうすることもできなかった。その時お父さんが、"
+    }
+  ]
+}

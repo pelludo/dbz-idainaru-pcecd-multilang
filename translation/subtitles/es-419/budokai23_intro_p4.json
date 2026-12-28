@@ -1,0 +1,40 @@
+{
+  "scene": "budokai23_intro_p4",
+  "abs_sec": 15115,
+  "n_sec": 45,
+  "adpcm_sec": 37477,
+  "title": "23rd Budokai: Intro (Part 4)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Piensas ir con todo",
+      "line2": "desde el inicio, ¿verdad,",
+      "jp": "はじめっから飛ばしていくつもりだろ?"
+    },
+    {
+      "id": "c01",
+      "line1": "Tenshinhan?",
+      "line2": "",
+      "jp": "天津飯!"
+    },
+    {
+      "id": "c02",
+      "line1": "¡Por supuesto!",
+      "line2": "",
+      "jp": "もちろんだ。"
+    },
+    {
+      "id": "c03",
+      "line1": "¡Muéstrame el fruto de tu",
+      "line2": "entrenamiento con Kami-sama!",
+      "jp": "見せてもらうぞ。神様の修行の成果ってやつを。"
+    },
+    {
+      "id": "c04",
+      "line1": "¡Bien, que comience el combate!",
+      "line2": "",
+      "jp": "それでは始めてください。"
+    }
+  ]
+}

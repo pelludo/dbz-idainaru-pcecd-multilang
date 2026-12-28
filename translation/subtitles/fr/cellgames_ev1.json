@@ -1,0 +1,94 @@
+{
+  "scene": "cellgames_ev1",
+  "abs_sec": 21035,
+  "n_sec": 23,
+  "adpcm_sec": 30010,
+  "title": "Cell Games: Goku vs Cell 1",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Pourquoi ? Ce Kamehameha aurait",
+      "line2": "dû vous toucher à coup sûr.",
+      "jp": "なぜだ?あのかめはめ波なら間違いなく当たっていた。"
+    },
+    {
+      "id": "c01",
+      "line1": "Vous aviez déjà disparu et",
+      "line2": "réapparu soudainement.",
+      "jp": "貴様以前にも突然現れ、消えたことがある。"
+    },
+    {
+      "id": "c02",
+      "line1": "Le Shunkan Ido.",
+      "line2": "Je maîtrise cette technique.",
+      "jp": "瞬間移動だ。オラ、そいつができる。"
+    },
+    {
+      "id": "c03",
+      "line1": "Le Shunkan Ido ? Je vois...",
+      "line2": "Une technique bien gênante.",
+      "jp": "瞬間移動?そうか、そいつは厄介な技だな。"
+    },
+    {
+      "id": "c04",
+      "line1": "J'ai une question aussi. Si je",
+      "line2": "n'avais pas sauté dans le ciel,",
+      "jp": "オラも聞きてえ。オラが空に飛び上がんなきゃ。"
+    },
+    {
+      "id": "c05",
+      "line1": "tu aurais tiré ton Kamehameha",
+      "line2": "et détruit la Terre ?",
+      "jp": "そのまんまかめはめ波を撃って地球を破壊していたか?"
+    },
+    {
+      "id": "c06",
+      "line1": "Qui sait ?",
+      "line2": "",
+      "jp": "さあ、どうかな。"
+    },
+    {
+      "id": "c07",
+      "line1": "Mais je savais que vous n'auriez",
+      "line2": "d'autre choix que de sauter.",
+      "jp": "だが貴様は飛び上がるしかないとわかっていた。"
+    },
+    {
+      "id": "c08",
+      "line1": "Je vois...",
+      "line2": "",
+      "jp": "なるほどな。"
+    },
+    {
+      "id": "c09",
+      "line1": "Tu as aussi de la cervelle.",
+      "line2": "",
+      "jp": "おめえは頭も良さそうだ。"
+    },
+    {
+      "id": "c10",
+      "line1": "Mais sachez une chose.",
+      "line2": "",
+      "jp": "だがこれだけは言っておく。"
+    },
+    {
+      "id": "c11",
+      "line1": "Détruire la Terre ne me fait",
+      "line2": "absolument ni chaud ni froid.",
+      "jp": "私は地球を破壊することなど何とも思っていない。"
+    },
+    {
+      "id": "c12",
+      "line1": "Mais ça gâcherait mon plaisir.",
+      "line2": "",
+      "jp": "ただ楽しみが減ってしまう。"
+    },
+    {
+      "id": "c13",
+      "line1": "C'est tout.",
+      "line2": "",
+      "jp": "それだけだ。"
+    }
+  ]
+}

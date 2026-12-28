@@ -1,0 +1,136 @@
+{
+  "scene": "ending_p2",
+  "abs_sec": 22059,
+  "n_sec": 57,
+  "adpcm_sec": 31671,
+  "title": "Final Ending (Part 2)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "P-Papà?! Dove sei?!",
+      "line2": "",
+      "jp": "お、お父さん、まさか、どこ?"
+    },
+    {
+      "id": "c01",
+      "line1": "Nell'aldilà.",
+      "line2": "",
+      "jp": "あの世さ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Kaio-sama mi sta aiutando",
+      "line2": "a parlarti solo per ora.",
+      "jp": "界王様に手伝ってもらって、今だけ特別に喋ってんだ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Lancia anche tu una Kamehameha",
+      "line2": "a tutta forza contro Cell!",
+      "jp": "おめえもセルみてえに、思いっきりかめはめ波をぶちかましてやれ。"
+    },
+    {
+      "id": "c04",
+      "line1": "Così vincerai di sicuro!",
+      "line2": "Ne sono certo!",
+      "jp": "そうすりゃ必ず勝てるさ。絶対に!"
+    },
+    {
+      "id": "c05",
+      "line1": "Ma posso usare solo",
+      "line2": "un braccio...",
+      "jp": "だけど今の僕は片腕しか使えないし。"
+    },
+    {
+      "id": "c06",
+      "line1": "e il mio ki è sotto la metà...",
+      "line2": "",
+      "jp": "気だって、もう半分以下に。"
+    },
+    {
+      "id": "c07",
+      "line1": "Tranquillo, puoi farcela!",
+      "line2": "",
+      "jp": "大丈夫だ、勝てる。"
+    },
+    {
+      "id": "c08",
+      "line1": "Credi nella tua forza!",
+      "line2": "",
+      "jp": "自分の力を信じろ。"
+    },
+    {
+      "id": "c09",
+      "line1": "Mostra loro la forza che",
+      "line2": "abbiamo forgiato insieme!",
+      "jp": "最後に見せてくれよ。俺たち二人で作った力を。"
+    },
+    {
+      "id": "c10",
+      "line1": "Capito!",
+      "line2": "",
+      "jp": "わかりました。"
+    },
+    {
+      "id": "c11",
+      "line1": "Darò tutto me stesso!",
+      "line2": "",
+      "jp": "やれるだけのことはやってみます。"
+    },
+    {
+      "id": "c12",
+      "line1": "Tieni duro! Se perdi ora,",
+      "line2": "",
+      "jp": "頑張れ、このまんまやられたんじゃ。"
+    },
+    {
+      "id": "c13",
+      "line1": "saremo morti per niente!",
+      "line2": "",
+      "jp": "オラたちはただの犬死にだ。"
+    },
+    {
+      "id": "c14",
+      "line1": "Vendicami!",
+      "line2": "",
+      "jp": "仇を討ってくれ。"
+    },
+    {
+      "id": "c15",
+      "line1": "Scusa, papà...",
+      "line2": "",
+      "jp": "ごめんなさい、お父さん。"
+    },
+    {
+      "id": "c16",
+      "line1": "È per colpa della mia arroganza",
+      "line2": "che sei morto...",
+      "jp": "僕が調子に乗ってしまったせいで、死なせてしまって。"
+    },
+    {
+      "id": "c17",
+      "line1": "Non preoccuparti!",
+      "line2": "",
+      "jp": "気にすんな。"
+    },
+    {
+      "id": "c18",
+      "line1": "Mi divertirò un sacco qui",
+      "line2": "con Kaio-sama e gli altri.",
+      "jp": "オラはこっちで界王様とかと楽しくやっからよ。"
+    },
+    {
+      "id": "c19",
+      "line1": "Tu vivi felice sulla Terra!",
+      "line2": "",
+      "jp": "おめえは地球で楽しく生きるんだ。"
+    },
+    {
+      "id": "c20",
+      "line1": "Sì!",
+      "line2": "",
+      "jp": "はい。"
+    }
+  ]
+}

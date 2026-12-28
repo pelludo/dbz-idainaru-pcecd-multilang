@@ -1,0 +1,69 @@
+{
+  "scene": "opening_intro_p2",
+  "abs_sec": 20011,
+  "adpcm_sec": 43206,
+  "title": "Opening: Intro (Part 2 - Calling Out to Goku)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Goku!!",
+      "line2": "",
+      "jp": "悟空!"
+    },
+    {
+      "id": "c01",
+      "line1": "Goku!!",
+      "line2": "",
+      "jp": "悟空!"
+    },
+    {
+      "id": "c02",
+      "line1": "Goku!!",
+      "line2": "",
+      "jp": "悟空!"
+    },
+    {
+      "id": "c03",
+      "line1": "Son...",
+      "line2": "",
+      "jp": "孫… [?]"
+    },
+    {
+      "id": "c04",
+      "line1": "Goku...",
+      "line2": "",
+      "jp": "悟空… [?]"
+    },
+    {
+      "id": "c05",
+      "line1": "Goku...",
+      "line2": "",
+      "jp": "悟空… [?]"
+    },
+    {
+      "id": "c06",
+      "line1": "Kakarot...",
+      "line2": "",
+      "jp": "カカロット…"
+    },
+    {
+      "id": "c07",
+      "line1": "Goku...",
+      "line2": "",
+      "jp": "悟空さん。"
+    },
+    {
+      "id": "c08",
+      "line1": "Papa!!",
+      "line2": "",
+      "jp": "お父さん。"
+    },
+    {
+      "id": "c09",
+      "line1": "Goku!!",
+      "line2": "",
+      "jp": "悟空さん!"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "scene": "cellgames_ev2",
+  "abs_sec": 21163,
+  "n_sec": 33,
+  "adpcm_sec": 30204,
+  "title": "Cell Games: Goku vs Cell 2",
+  "style": "dialogue",
+  "vram_sub_spr": 11264,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 1.9,
+      "end_sec": 7.3,
+      "line1": "Not bad! Honestly, I didn't",
+      "line2": "expect to enjoy this so much.",
+      "vram_sub_spr": 11264,
+      "jp": "やるじゃないか、本当に。ここまで楽しめるとは正直思わなかったぞ。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 7.9,
+      "end_sec": 11.1,
+      "line1": "It'd be a waste to end this",
+      "line2": "fight by ring-out.",
+      "vram_sub_spr": 11264,
+      "jp": "この戦いを場外負けなどで終わらせるのは惜しい。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 11.6,
+      "end_sec": 16.4,
+      "line1": "Let's remove the ring-out",
+      "line2": "rule from this match.",
+      "vram_sub_spr": 11264,
+      "jp": "え? 場外負けというのは、ルールから外そう。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 17.7,
+      "end_sec": 19.6,
+      "line1": "What?! What are you planning?",
+      "line2": "",
+      "vram_sub_spr": 11264,
+      "jp": "なんだ?何をする気だ?"
+    },
+    {
+      "id": "c04",
+      "start_sec": 21.9,
+      "end_sec": 24.0,
+      "line1": "Everyone! Get away from",
+      "line2": "the ring!!",
+      "vram_sub_spr": 11264,
+      "jp": "みんな、リングから離れろー!"
+    },
+    {
+      "id": "c05",
+      "start_sec": 37.2,
+      "end_sec": 39.5,
+      "line1": "Now the entire Earth is",
+      "line2": "our ring.",
+      "vram_sub_spr": 11264,
+      "jp": "これで大地全てがリングになった。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 39.9,
+      "end_sec": 43.2,
+      "line1": "Victory is decided only by",
+      "line2": "surrender or death.",
+      "vram_sub_spr": 11264,
+      "jp": "勝敗は降参するか、死ぬだけで決まる。"
+    },
+    {
+      "id": "c07",
+      "start_sec": 44.8,
+      "end_sec": 47.1,
+      "line1": "I see... So you want to fight",
+      "line2": "all-out to the end.",
+      "vram_sub_spr": 11264,
+      "jp": "なるほど、とことんやりてえってことか。"
+    },
+    {
+      "id": "c08",
+      "start_sec": 50.3,
+      "end_sec": 53.8,
+      "line1": "Now then, let's put all",
+      "line2": "this space to good use!",
+      "vram_sub_spr": 11264,
+      "jp": "さて、さっそく広さを存分に使わせてもらうか。"
+    }
+  ]
+}

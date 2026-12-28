@@ -1,0 +1,28 @@
+{
+  "scene": "defeat_tien1",
+  "abs_sec": 11915,
+  "n_sec": 26,
+  "adpcm_sec": 42176,
+  "title": "Defeat: Tenshinhan 1",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Aah... Perdimos...",
+      "line2": "",
+      "jp": "ああ、負けちゃった。"
+    },
+    {
+      "id": "c01",
+      "line1": "¡Pero esto aún no termina!",
+      "line2": "",
+      "jp": "でもまだまだこれからだ。"
+    },
+    {
+      "id": "c02",
+      "line1": "¡Esperamos su próximo",
+      "line2": "desafío!",
+      "jp": "君たちの新たなる挑戦を待っているぞ。"
+    }
+  ]
+}

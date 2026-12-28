@@ -1,0 +1,128 @@
+{
+  "scene": "budokai23_intro_p2",
+  "abs_sec": 14859,
+  "n_sec": 118,
+  "adpcm_sec": 37029,
+  "title": "23rd Budokai: Intro (Part 2)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 22.2,
+      "end_sec": 25.1,
+      "line1": "Whoa, Tenshinhan-san and",
+      "line2": "Piccolo-san are amazing!",
+      "vram_sub_spr": 31360,
+      "jp": "天津飯さんもピッコロさんもすごいなぁ。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 25.3,
+      "end_sec": 27.5,
+      "line1": "It's Dad's first fight",
+      "line2": "after growing up.",
+      "vram_sub_spr": 31360,
+      "jp": "成長したお父さんの初めての戦いだ。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 27.6,
+      "end_sec": 29.2,
+      "line1": "I can't wait!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "楽しみだな。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 29.4,
+      "end_sec": 32.5,
+      "line1": "Gohan! Goten!",
+      "line2": "What are you doing?!",
+      "vram_sub_spr": 31360,
+      "jp": "悟飯、悟天、何やってるだ?"
+    },
+    {
+      "id": "c04",
+      "start_sec": 35.6,
+      "end_sec": 38.2,
+      "line1": "What are you two doing",
+      "line2": "out in a place like this?!",
+      "vram_sub_spr": 31360,
+      "jp": "二人ともこんなところで何やってるだ?"
+    },
+    {
+      "id": "c05",
+      "start_sec": 38.6,
+      "end_sec": 41.4,
+      "line1": "Gohan, aren't your school",
+      "line2": "exams coming up soon?!",
+      "vram_sub_spr": 31360,
+      "jp": "悟飯、おめえ学校の試験も近いんでねえのか?"
+    },
+    {
+      "id": "c06",
+      "start_sec": 42.2,
+      "end_sec": 43.5,
+      "line1": "W-well, um, you see...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "いや、あのその"
+    },
+    {
+      "id": "c07",
+      "start_sec": 44.6,
+      "end_sec": 46.4,
+      "line1": "Or so I'd like to say, but...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "と、言いてえとこだが。"
+    },
+    {
+      "id": "c08",
+      "start_sec": 46.6,
+      "end_sec": 49.4,
+      "line1": "we finally get to see",
+      "line2": "Goku's face again!",
+      "vram_sub_spr": 31360,
+      "jp": "まあ久しぶりに悟空さんの顔が見れるんだ。"
+    },
+    {
+      "id": "c09",
+      "start_sec": 49.8,
+      "end_sec": 51.4,
+      "line1": "I'll let it slide this time!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "勘弁してやるべ。"
+    },
+    {
+      "id": "c10",
+      "start_sec": 52.0,
+      "end_sec": 54.0,
+      "line1": "Phew, thank goodness!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "よかったー。"
+    },
+    {
+      "id": "c11",
+      "start_sec": 55.5,
+      "end_sec": 58.3,
+      "line1": "The 23rd Tenkaichi Budokai",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "第23回天下一武道会は"
+    },
+    {
+      "id": "c12",
+      "start_sec": 58.7,
+      "end_sec": 61.4,
+      "line1": "was truly an amazing",
+      "line2": "tournament!",
+      "vram_sub_spr": 31360,
+      "jp": "そりゃあすげえ大会だったぞ。"
+    }
+  ]
+}

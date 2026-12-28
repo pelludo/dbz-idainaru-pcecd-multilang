@@ -1,0 +1,52 @@
+{
+  "scene": "cellgames_gohan_ss2_p4",
+  "abs_sec": 18987,
+  "n_sec": 97,
+  "adpcm_sec": 41627,
+  "title": "Cell Games: Gohan SS2! (Part 4)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Papa utilisa le Shunkan Ido",
+      "line2": "avec Cell,",
+      "jp": "お父さんはセルごと瞬間移動して、"
+    },
+    {
+      "id": "c01",
+      "line1": "donnant sa vie pour sauver",
+      "line2": "la Terre.",
+      "jp": "命を捨て、地球を救ってくれた。"
+    },
+    {
+      "id": "c02",
+      "line1": "Pourtant, Cell n'était pas mort.",
+      "line2": "",
+      "jp": "だけど、セルはまだ死んでいなかった。"
+    },
+    {
+      "id": "c03",
+      "line1": "Tant que le petit noyau",
+      "line2": "dans sa tête",
+      "jp": "セルの頭の中にある小さな塊。"
+    },
+    {
+      "id": "c04",
+      "line1": "n'était pas détruit, son corps",
+      "line2": "pouvait toujours se régénérer.",
+      "jp": "核が破壊されない限り、セルの体は再生され続ける仕組みだったんだ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Lors de l'explosion avec papa,",
+      "line2": "ce noyau resta intact.",
+      "jp": "お父さんと一緒に爆発した時、核は傷つかずに残ったわけだ。"
+    },
+    {
+      "id": "c06",
+      "line1": "Le véritable combat final",
+      "line2": "venait de commencer !",
+      "jp": "本当の決戦が幕を開けたんだ。"
+    }
+  ]
+}

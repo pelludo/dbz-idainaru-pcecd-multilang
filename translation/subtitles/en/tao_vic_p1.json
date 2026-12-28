@@ -1,0 +1,73 @@
+{
+  "scene": "tao_vic_p1",
+  "abs_sec": 13067,
+  "adpcm_sec": 34783,
+  "title": "RR Army: Victory Ending (Part 1)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.5,
+      "end_sec": 3.5,
+      "line1": "I-I'm sorry!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "す、すまん。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 4.9,
+      "end_sec": 7.5,
+      "line1": "I was wrong! Please forgive me!",
+      "line2": "I'm begging you!",
+      "vram_sub_spr": 23424,
+      "jp": "私が悪かった。許してくれ。頼む。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 7.6,
+      "end_sec": 9.9,
+      "line1": "I'll never do anything bad",
+      "line2": "ever again!",
+      "vram_sub_spr": 23424,
+      "jp": "この通りだ。もう二度と悪いことはしない。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 10.5,
+      "end_sec": 12.6,
+      "line1": "Wh-what do we do?",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ど、どうする?"
+    },
+    {
+      "id": "c04",
+      "start_sec": 13.5,
+      "end_sec": 16.5,
+      "line1": "Hahaha! You fell right for it!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ハッハッハ! 引っかかったな! [?]"
+    },
+    {
+      "id": "c05",
+      "start_sec": 17.9,
+      "end_sec": 20.3,
+      "line1": "It's a bomb!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "爆弾だー!"
+    },
+    {
+      "id": "c06",
+      "start_sec": 21.1,
+      "end_sec": 24.0,
+      "line1": "Farewell! Die!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "さらばだ、死ねー!"
+    }
+  ]
+}

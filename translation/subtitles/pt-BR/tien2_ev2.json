@@ -1,0 +1,118 @@
+{
+  "scene": "tien2_ev2",
+  "abs_sec": 9803,
+  "n_sec": 92,
+  "adpcm_sec": 27022,
+  "title": "23rd Budokai: Tenshinhan Event 2",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Que pena, Son.",
+      "line2": "",
+      "jp": "孫、残念だったな。"
+    },
+    {
+      "id": "c01",
+      "line1": "Esta luta é minha!",
+      "line2": "",
+      "jp": "この勝負、俺の勝ちだ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Seus olhos até acompanham",
+      "line2": "minha velocidade,",
+      "jp": "この俺のスピードに目はついてくるのだが、"
+    },
+    {
+      "id": "c03",
+      "line1": "mas seu corpo não acompanha.",
+      "line2": "",
+      "jp": "肝心の体が追いついて来ない。"
+    },
+    {
+      "id": "c04",
+      "line1": "Isso é uma falha fatal!",
+      "line2": "",
+      "jp": "これは致命的だぜ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Você é mesmo forte, hein!",
+      "line2": "",
+      "jp": "おめえ、やっぱすげえや。"
+    },
+    {
+      "id": "c06",
+      "line1": "Não achei que você tivesse",
+      "line2": "ficado tão rápido!",
+      "jp": "これほど速くなってるとは思ってなかったぞ。"
+    },
+    {
+      "id": "c07",
+      "line1": "Espere um segundo. Vou",
+      "line2": "tirar umas roupas.",
+      "jp": "ちょっとタンマな。ほら、服ちょっと脱ぐからさ。"
+    },
+    {
+      "id": "c08",
+      "line1": "Son, posso ver essa camisa",
+      "line2": "um instante?",
+      "jp": "孫、このシャツちょっと見せてもらっていいか?"
+    },
+    {
+      "id": "c09",
+      "line1": "Hein? Pode.",
+      "line2": "",
+      "jp": "ん?おう。"
+    },
+    {
+      "id": "c10",
+      "line1": "O-O quê?! Son...",
+      "line2": "",
+      "jp": "な、なに? 孫…"
+    },
+    {
+      "id": "c11",
+      "line1": "Você estava lutando usando",
+      "line2": "uma coisa dessas?!",
+      "jp": "お前、今までこんなのを着て戦っていたのか?"
+    },
+    {
+      "id": "c12",
+      "line1": "É, Kami-sama disse que isso",
+      "line2": "fazia parte do treino.",
+      "jp": "おう、神様がこれも修行だって。"
+    },
+    {
+      "id": "c13",
+      "line1": "Suas botas e munhequeiras",
+      "line2": "também?!",
+      "jp": "靴も、リストバンドもか。"
+    },
+    {
+      "id": "c14",
+      "line1": "Hahaha! Estou tão leve,",
+      "line2": "tão leve!",
+      "jp": "はっはっはっ!軽くなった軽くなったー!"
+    },
+    {
+      "id": "c15",
+      "line1": "Desculpe fazer você esperar!",
+      "line2": "",
+      "jp": "待たせたな。"
+    },
+    {
+      "id": "c16",
+      "line1": "Entendo... Então era",
+      "line2": "isso.",
+      "jp": "なるほど、そういうことだったか。"
+    },
+    {
+      "id": "c17",
+      "line1": "Muito bem! Isso está ficando",
+      "line2": "ainda mais interessante!",
+      "jp": "いいだろう。ますます面白くなってきたぜ。"
+    }
+  ]
+}

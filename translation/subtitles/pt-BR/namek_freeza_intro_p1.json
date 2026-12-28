@@ -1,0 +1,82 @@
+{
+  "scene": "namek_freeza_intro_p1",
+  "abs_sec": 16811,
+  "n_sec": 74,
+  "adpcm_sec": 39091,
+  "title": "Namek: Freeza Intro (Part 1)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Aquele é o Freeza?",
+      "line2": "",
+      "jp": "あれがフリーザなの?"
+    },
+    {
+      "id": "c01",
+      "line1": "Sim. O pior guerreiro do universo,",
+      "line2": "que ama o caos e o mal.",
+      "jp": "ああ、宇宙最強最悪。破壊と暴力を愛する悪の戦士だ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Cheguei!",
+      "line2": "",
+      "jp": "到着!"
+    },
+    {
+      "id": "c03",
+      "line1": "Hã?!",
+      "line2": "",
+      "jp": "うわっ!"
+    },
+    {
+      "id": "c04",
+      "line1": "Trunks!",
+      "line2": "",
+      "jp": "トランクス君!"
+    },
+    {
+      "id": "c05",
+      "line1": "Não vale, Goten!",
+      "line2": "Você me deixou de fora!",
+      "jp": "ずるいぞ、ゴテン。俺を仲間外れにして。"
+    },
+    {
+      "id": "c06",
+      "line1": "Trunks!",
+      "line2": "",
+      "jp": "トランクス!"
+    },
+    {
+      "id": "c07",
+      "line1": "Ah!",
+      "line2": "",
+      "jp": "あ!"
+    },
+    {
+      "id": "c08",
+      "line1": "Senhor Vegeta...",
+      "line2": "",
+      "jp": "ベジータさん。"
+    },
+    {
+      "id": "c09",
+      "line1": "Ei, pode contar para a gente",
+      "line2": "a sua luta contra o Freeza?",
+      "jp": "ねえねえフリーザってやつとの戦い話してくれない?"
+    },
+    {
+      "id": "c10",
+      "line1": "Moleque insolente... Com quem",
+      "line2": "acha que está falando?!",
+      "jp": "このガキ、誰に口を聞いているんだ?"
+    },
+    {
+      "id": "c11",
+      "line1": "Papai! Se não contar, vou",
+      "line2": "dizer para a mamãe!",
+      "jp": "パパ、話してくれないとママに言っちゃうよ。"
+    }
+  ]
+}

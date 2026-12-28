@@ -1,0 +1,74 @@
+{
+  "scene": "cellgames_intro_p3",
+  "abs_sec": 18347,
+  "n_sec": 111,
+  "adpcm_sec": 40888,
+  "title": "Cell Games: Story Intro (Part 3)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.0,
+      "end_sec": 1.6,
+      "line1": "A Red Ribbon Army remnant,",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "レッドリボン軍の生き残り。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 2.3,
+      "end_sec": 6.9,
+      "line1": "built by the mad scientist",
+      "line2": "Dr. Gero, the deadliest Android.",
+      "vram_sub_spr": 31360,
+      "jp": "狂気の科学者、ドクターゲロが作り上げた最強最悪の人造人間。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 7.3,
+      "end_sec": 8.3,
+      "line1": "That is Cell.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "それがセルなんだ。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 9.3,
+      "end_sec": 12.0,
+      "line1": "After absorbing Androids",
+      "line2": "17 and 18,",
+      "vram_sub_spr": 31360,
+      "jp": "人造人間17号と18号を吸収し、"
+    },
+    {
+      "id": "c04",
+      "start_sec": 12.6,
+      "end_sec": 16.6,
+      "line1": "Perfect Cell beat Vegeta,",
+      "line2": "who'd surpassed Super Saiyan.",
+      "vram_sub_spr": 31360,
+      "jp": "完全体となったセルはスーパーサイヤ人を超えたベジータさんや"
+    },
+    {
+      "id": "c05",
+      "start_sec": 17.2,
+      "end_sec": 21.8,
+      "line1": "Even Future Trunks was...",
+      "line2": "He declared the Cell Games,",
+      "vram_sub_spr": 31360,
+      "jp": "未来から来たトランクスさんを…セルゲームの開幕を宣言したんだ。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 22.7,
+      "end_sec": 26.8,
+      "line1": "vowing to wipe out humanity",
+      "line2": "if our fighters lost.",
+      "vram_sub_spr": 31360,
+      "jp": "代表戦士が負けたら、全人類を皆殺しにすると言ってね。"
+    }
+  ]
+}

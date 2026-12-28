@@ -1,0 +1,52 @@
+{
+  "scene": "cellgames_gohan_ss2_p1",
+  "abs_sec": 21803,
+  "n_sec": 93,
+  "adpcm_sec": 31428,
+  "title": "Cell Games: Gohan SS2! (Part 1)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "È C-18...",
+      "line2": "",
+      "jp": "十、十八号だ。"
+    },
+    {
+      "id": "c01",
+      "line1": "Ha sputato fuori C-18!",
+      "line2": "",
+      "jp": "18号吐き出した!"
+    },
+    {
+      "id": "c02",
+      "line1": "È regredito!",
+      "line2": "",
+      "jp": "も、戻った!"
+    },
+    {
+      "id": "c03",
+      "line1": "Non è più nella sua",
+      "line2": "forma perfetta!",
+      "jp": "完全体じゃなくなった!"
+    },
+    {
+      "id": "c04",
+      "line1": "Tch, che noia.",
+      "line2": "",
+      "jp": "ちっ、つまらない。"
+    },
+    {
+      "id": "c05",
+      "line1": "Allora per te è finita!",
+      "line2": "",
+      "jp": "それじゃお前ももう終わりだな。"
+    },
+    {
+      "id": "c06",
+      "line1": "Non te lo perdonerò!",
+      "line2": "Mai!!",
+      "jp": "ゆ、ゆ、ゆるさーん! ゆるさなーい!"
+    }
+  ]
+}

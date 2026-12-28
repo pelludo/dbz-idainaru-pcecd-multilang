@@ -1,0 +1,88 @@
+{
+  "scene": "budokai23_intro_p2",
+  "abs_sec": 14859,
+  "n_sec": 118,
+  "adpcm_sec": 37029,
+  "title": "23rd Budokai: Intro (Part 2)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Wow, il Signor Tenshinhan e",
+      "line2": "il Signor Piccolo sono incredibili!",
+      "jp": "天津飯さんもピッコロさんもすごいなぁ。"
+    },
+    {
+      "id": "c01",
+      "line1": "È il primo incontro di papà",
+      "line2": "una volta diventato grande.",
+      "jp": "成長したお父さんの初めての戦いだ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Non vedo l'ora!",
+      "line2": "",
+      "jp": "楽しみだな。"
+    },
+    {
+      "id": "c03",
+      "line1": "Gohan! Goten!",
+      "line2": "Che cosa state facendo?!",
+      "jp": "悟飯、悟天、何やってるだ?"
+    },
+    {
+      "id": "c04",
+      "line1": "Che ci fate voi due",
+      "line2": "in un posto come questo?!",
+      "jp": "二人ともこんなところで何やってるだ?"
+    },
+    {
+      "id": "c05",
+      "line1": "Gohan, non hai gli esami",
+      "line2": "a scuola tra poco?!",
+      "jp": "悟飯、おめえ学校の試験も近いんでねえのか?"
+    },
+    {
+      "id": "c06",
+      "line1": "Ehm, beh, ecco...",
+      "line2": "",
+      "jp": "いや、あのその"
+    },
+    {
+      "id": "c07",
+      "line1": "È quello che vorrei dire,",
+      "line2": "ma...",
+      "jp": "と、言いてえとこだが。"
+    },
+    {
+      "id": "c08",
+      "line1": "possiamo finalmente rivedere",
+      "line2": "Goku dopo tanto tempo!",
+      "jp": "まあ久しぶりに悟空さんの顔が見れるんだ。"
+    },
+    {
+      "id": "c09",
+      "line1": "Per stavolta chiudo un occhio!",
+      "line2": "",
+      "jp": "勘弁してやるべ。"
+    },
+    {
+      "id": "c10",
+      "line1": "Meno male!",
+      "line2": "",
+      "jp": "よかったー。"
+    },
+    {
+      "id": "c11",
+      "line1": "Il 23esimo Tenkaichi Budokai...",
+      "line2": "",
+      "jp": "第23回天下一武道会は"
+    },
+    {
+      "id": "c12",
+      "line1": "è stato davvero un torneo",
+      "line2": "incredibile!",
+      "jp": "そりゃあすげえ大会だったぞ。"
+    }
+  ]
+}

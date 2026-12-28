@@ -1,0 +1,34 @@
+{
+  "scene": "defeat_daimao2",
+  "abs_sec": 12171,
+  "n_sec": 56,
+  "adpcm_sec": 42427,
+  "title": "Defeat: Piccolo Daimao 2",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Tu as beau réessayer, ce qui est",
+      "line2": "inutile reste inutile !",
+      "jp": "何度やっても無駄なものは無駄だ。"
+    },
+    {
+      "id": "c01",
+      "line1": "Crève !!",
+      "line2": "",
+      "jp": "死ねえ!"
+    },
+    {
+      "id": "c02",
+      "line1": "On a perdu...",
+      "line2": "",
+      "jp": "負けちゃったー。"
+    },
+    {
+      "id": "c03",
+      "line1": "Tu ne vas pas abandonner",
+      "line2": "pour si peu, hein ?",
+      "jp": "君はこのくらいで諦めたりしないよな。"
+    }
+  ]
+}

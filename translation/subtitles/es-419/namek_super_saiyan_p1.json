@@ -1,0 +1,76 @@
+{
+  "scene": "namek_super_saiyan_p1",
+  "abs_sec": 20651,
+  "n_sec": 55,
+  "adpcm_sec": 29215,
+  "title": "Namek: Super Saiyan! (Part 1)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "¿Qué? ¿Qué está tramando?",
+      "line2": "",
+      "jp": "何だ?何のつもりだ?"
+    },
+    {
+      "id": "c01",
+      "line1": "No quería usar",
+      "line2": "esta Genkidama.",
+      "jp": "この元気玉だけは使いたくなかった。"
+    },
+    {
+      "id": "c02",
+      "line1": "Su poder podría destruir",
+      "line2": "este mismo planeta.",
+      "jp": "多分威力がありすぎて、この星そのものを潰しかねない。"
+    },
+    {
+      "id": "c03",
+      "line1": "¡Pero si no detengo a Freeza aquí,",
+      "line2": "el universo entero será destruido!",
+      "jp": "だから今フリーザを倒しておかねえと、宇宙そのもんがめちゃめちゃになっちまう!"
+    },
+    {
+      "id": "c04",
+      "line1": "Planeta Namek, y todas las",
+      "line2": "estrellas de alrededor...",
+      "jp": "このナメック星とその近くにあるたくさんの星よ!"
+    },
+    {
+      "id": "c05",
+      "line1": "Solo un poco cada uno...",
+      "line2": "¡¡Denme su energía!!",
+      "jp": "ほんの少しずつでいい、元気を分けてくれー!"
+    },
+    {
+      "id": "c06",
+      "line1": "¿Qué es eso? ¿Otro",
+      "line2": "plan ridículo?",
+      "jp": "なんだそれは。また何かつまらんことを考えているな。"
+    },
+    {
+      "id": "c07",
+      "line1": "¿Qué piensa hacer si",
+      "line2": "apenas se tiene en pie?",
+      "jp": "そんなフラフラで何ができるというのだ。"
+    },
+    {
+      "id": "c08",
+      "line1": "Aún no... Un poco más...",
+      "line2": "",
+      "jp": "まだだ、もう少し。"
+    },
+    {
+      "id": "c09",
+      "line1": "¿Y bien? ¡Intente hacer",
+      "line2": "lo que está preparando!",
+      "jp": "どうした?何かをしようとするつもりなんだろう?してみろよ。"
+    },
+    {
+      "id": "c10",
+      "line1": "¿O es esa su manera",
+      "line2": "de rendirse?",
+      "jp": "それともそいつはお手上げの降参っていうことなのか。"
+    }
+  ]
+}

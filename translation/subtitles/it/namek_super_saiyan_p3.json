@@ -1,0 +1,52 @@
+{
+  "scene": "namek_super_saiyan_p3",
+  "abs_sec": 17579,
+  "n_sec": 96,
+  "adpcm_sec": 40177,
+  "title": "Namek: Super Saiyan! (Part 3)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Non te lo perdonerò mai!",
+      "line2": "Come osi... Come osi!",
+      "jp": "よ、許さんぞ! よ、よくも、よ、よくも!"
+    },
+    {
+      "id": "c01",
+      "line1": "C-cosa?!",
+      "line2": "",
+      "jp": "[?]"
+    },
+    {
+      "id": "c02",
+      "line1": "Basta, feccia! Uccidere",
+      "line2": "innocenti uno dopo l'altro...",
+      "jp": "いい加減にしろ、このクズ野郎。罪もねえものを次から次へと殺しやがって。"
+    },
+    {
+      "id": "c03",
+      "line1": "Perfino Kuririn...",
+      "line2": "",
+      "jp": "ク、クリリンまで…"
+    },
+    {
+      "id": "c04",
+      "line1": "Da dove tiri fuori questa forza?!",
+      "line2": "Non dirmi che tu sei...",
+      "jp": "なぜ貴様にそんな力がまさか貴様。"
+    },
+    {
+      "id": "c05",
+      "line1": "Sono furioso!!",
+      "line2": "",
+      "jp": "俺は怒ったぞー!"
+    },
+    {
+      "id": "c06",
+      "line1": "Freeza!!",
+      "line2": "",
+      "jp": "フリーザ!"
+    }
+  ]
+}

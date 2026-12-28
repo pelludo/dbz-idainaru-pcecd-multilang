@@ -1,0 +1,74 @@
+{
+  "scene": "piccolojr_intro_p2",
+  "abs_sec": 15371,
+  "n_sec": 74,
+  "adpcm_sec": 37658,
+  "title": "23rd: Piccolo Jr Intro (Part 2)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.5,
+      "end_sec": 6.0,
+      "line1": "In Match 2, Kami-sama in",
+      "line2": "Shen's body used the Mafuba,",
+      "vram_sub_spr": 31360,
+      "jp": "第2試合はシェンの体を借りた神様が最後の必殺技、魔封波を放ったんだけど"
+    },
+    {
+      "id": "c01",
+      "start_sec": 6.2,
+      "end_sec": 10.0,
+      "line1": "but Piccolo countered it",
+      "line2": "and sealed him away instead.",
+      "vram_sub_spr": 31360,
+      "jp": "ピッコロの魔封波返しにやられ、逆に閉じ込められてしまっただ。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 10.3,
+      "end_sec": 15.5,
+      "line1": "At last, the finals between",
+      "line2": "Goku and Piccolo began!",
+      "vram_sub_spr": 31360,
+      "jp": "そしてついに世界の運命を決める悟空さとピッコロの決勝戦が始まっただ。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 32.3,
+      "end_sec": 33.8,
+      "line1": "Are you ready?",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "覚悟はできたか。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 34.0,
+      "end_sec": 35.2,
+      "line1": "Ready for what?",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "何の覚悟だ。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 37.0,
+      "end_sec": 38.3,
+      "line1": "Of course...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "もちろん"
+    },
+    {
+      "id": "c06",
+      "start_sec": 38.9,
+      "end_sec": 40.4,
+      "line1": "Ready to die!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "死ぬ覚悟だ。"
+    }
+  ]
+}

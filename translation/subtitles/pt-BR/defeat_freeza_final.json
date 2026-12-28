@@ -1,0 +1,40 @@
+{
+  "scene": "defeat_freeza_final",
+  "abs_sec": 17963,
+  "n_sec": 45,
+  "adpcm_sec": 42750,
+  "title": "Defeat: Final Freeza",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Bem feito!",
+      "line2": "",
+      "jp": "ざまあ!"
+    },
+    {
+      "id": "c01",
+      "line1": "Nada vence meus 100 por cento!",
+      "line2": "Sou o mais forte do universo!",
+      "jp": "100%の俺に勝てるわけがないんだ。俺が宇宙最強だ!"
+    },
+    {
+      "id": "c02",
+      "line1": "Papai, nós perdemos...",
+      "line2": "",
+      "jp": "お父さん、負けちゃった。"
+    },
+    {
+      "id": "c03",
+      "line1": "A luta ainda não acabou!",
+      "line2": "",
+      "jp": "まだ戦いは終わってないぞ。"
+    },
+    {
+      "id": "c04",
+      "line1": "Não desanime, coragem!",
+      "line2": "",
+      "jp": "めげずに頑張ってくれよ。"
+    }
+  ]
+}

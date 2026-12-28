@@ -1,0 +1,99 @@
+{
+  "scene": "tien1_vic_p4",
+  "abs_sec": 13835,
+  "adpcm_sec": 35527,
+  "title": "22nd Budokai: Victory (Part 4)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Mais papa et M. Tenshinhan ont",
+      "line2": "tous deux été admirables !",
+      "jp": "でも、父さんも天津飯さんも立派です。"
+    },
+    {
+      "id": "c01",
+      "line1": "Trop la classe !",
+      "line2": "",
+      "jp": "かっこいいー!"
+    },
+    {
+      "id": "c02",
+      "line1": "Après cela, ils ont reconnu",
+      "line2": "leur valeur mutuelle,",
+      "jp": "この後お二人はお互いに実力を認め合って"
+    },
+    {
+      "id": "c03",
+      "line1": "et sont devenus des alliés.",
+      "line2": "",
+      "jp": "共に戦う仲間となったのじゃ。"
+    },
+    {
+      "id": "c04",
+      "line1": "Je me demande où peut bien être",
+      "line2": "M. Tenshinhan en ce moment...",
+      "jp": "今頃どこにいるんだろうな、天津飯さん。"
+    },
+    {
+      "id": "c05",
+      "line1": "Ne t'en fais pas. En suivant tous",
+      "line2": "la voie des arts martiaux,",
+      "jp": "なあに、共に武道の道を歩んでいれば"
+    },
+    {
+      "id": "c06",
+      "line1": "vous vous reverrez forcément un jour.",
+      "line2": "",
+      "jp": "また会える時も来るじゃろって。"
+    },
+    {
+      "id": "c07",
+      "line1": "Oui, vous avez raison !",
+      "line2": "",
+      "jp": "そうですね。"
+    },
+    {
+      "id": "c08",
+      "line1": "Oh là là, il est déjà cette heure-là !",
+      "line2": "",
+      "jp": "おーっとっとっと、もうこんな時間か。"
+    },
+    {
+      "id": "c09",
+      "line1": "Vite, je dois rentrer regarder",
+      "line2": "ma cassette de jolies filles !",
+      "jp": "早く帰ってピチピチギャルのビデオを見ねばのう。"
+    },
+    {
+      "id": "c10",
+      "line1": "Les jolies filles ! Je vous attends",
+      "line2": "à Kame House !",
+      "jp": "ピチピチギャルのみんな! わしゃカメハウスにおるでのう。"
+    },
+    {
+      "id": "c11",
+      "line1": "Vous êtes toujours les bienvenues !!",
+      "line2": "",
+      "jp": "いつでも大歓迎じゃぞー!"
+    },
+    {
+      "id": "c12",
+      "line1": "Il est toujours aussi en forme...",
+      "line2": "",
+      "jp": "相変わらず、元気だなあ。"
+    },
+    {
+      "id": "c13",
+      "line1": "Dis, dis ! On passe à la suite,",
+      "line2": "allez !",
+      "jp": "ねえねえ、次に行こうよ、次に。"
+    },
+    {
+      "id": "c14",
+      "line1": "En route pour la suite ! Un combat",
+      "line2": "encore plus brûlant t'attend !",
+      "jp": "さあ、次のステージだ。さらに熱い戦いが君を待ってるぞ。"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "scene": "syscard_egg_1",
+  "abs_sec": 44260,
+  "n_sec": 16,
+  "adpcm_sec": 44115,
+  "title": "Wrong SysCard Egg #4 (Piccolo)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Dragon Ball Z :",
+      "line2": "",
+      "jp": "ドラゴンボールZ。"
+    },
+    {
+      "id": "c01",
+      "line1": "La Légende de Son Goku",
+      "line2": "commence !",
+      "jp": "偉大なる孫悟空伝説の始まり。"
+    },
+    {
+      "id": "c02",
+      "line1": "Je plaisante.",
+      "line2": "",
+      "jp": "なんちゃって。"
+    },
+    {
+      "id": "c03",
+      "line1": "Il ne démarre pas !",
+      "line2": "",
+      "jp": "動かん!"
+    }
+  ]
+}

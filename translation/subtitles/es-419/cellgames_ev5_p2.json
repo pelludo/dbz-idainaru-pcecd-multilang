@@ -1,0 +1,88 @@
+{
+  "scene": "cellgames_ev5_p2",
+  "abs_sec": 21547,
+  "n_sec": 77,
+  "adpcm_sec": 31043,
+  "title": "Cell Games: Gohan vs Cell 2 (Part 2)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Son Gohan, pelear por una",
+      "line2": "causa justa no es un crimen.",
+      "jp": "孫悟飯、正しいことのために戦うのは罪ではない。"
+    },
+    {
+      "id": "c01",
+      "line1": "Hay enemigos con los que",
+      "line2": "no se puede razonar.",
+      "jp": "話し合いなど通用しない相手もいるのだ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Libera tu espíritu al",
+      "line2": "ritmo de tu ira.",
+      "jp": "精神を怒りのままに自由に解放してやれ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Entiendo lo que sientes,",
+      "line2": "pero no te contengas más.",
+      "jp": "気持ちはわかるが、もう我慢することはない。"
+    },
+    {
+      "id": "c04",
+      "line1": "Protege la naturaleza y los",
+      "line2": "animales que tanto amaba.",
+      "jp": "俺の好きだった自然や動物たちを守ってやってくれ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Cuento contigo...",
+      "line2": "",
+      "jp": "頼むぞ。"
+    },
+    {
+      "id": "c06",
+      "line1": "Métete en tus asuntos,",
+      "line2": "¡montón de chatarra fallido!",
+      "jp": "余計なお世話だ。出来損ないめ。"
+    },
+    {
+      "id": "c07",
+      "line1": "¡¡Guaaah!!",
+      "line2": "",
+      "jp": "うわぁぁぁー!!"
+    },
+    {
+      "id": "c08",
+      "line1": "¡C-Cambió!",
+      "line2": "",
+      "jp": "か、変わった!"
+    },
+    {
+      "id": "c09",
+      "line1": "¡No se lo perdonaré!",
+      "line2": "",
+      "jp": "もう許さないぞ、お前たち。"
+    },
+    {
+      "id": "c10",
+      "line1": "No te creas tanto,",
+      "line2": "mocoso.",
+      "jp": "いい気になるなよ、小僧。"
+    },
+    {
+      "id": "c11",
+      "line1": "¿No creerás de verdad",
+      "line2": "que puedes vencerme?",
+      "jp": "まさか本気でこの私を倒せると思っているんじゃないだろうな。"
+    },
+    {
+      "id": "c12",
+      "line1": "Puedo vencerlo.",
+      "line2": "",
+      "jp": "倒せるさ。"
+    }
+  ]
+}

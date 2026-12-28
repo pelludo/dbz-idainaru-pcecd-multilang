@@ -1,0 +1,64 @@
+{
+  "scene": "piccolojr_ev3",
+  "abs_sec": 10187,
+  "n_sec": 65,
+  "adpcm_sec": 27771,
+  "title": "23rd: Piccolo Jr Event 3",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "C-C'est fini...",
+      "line2": "",
+      "jp": "お、終わった。"
+    },
+    {
+      "id": "c01",
+      "line1": "Ouah... G-Goku ?!",
+      "line2": "",
+      "jp": "うわー、ご、悟空?!"
+    },
+    {
+      "id": "c02",
+      "line1": "Ah ! Goku !!",
+      "line2": "",
+      "jp": "あっ、悟空!!"
+    },
+    {
+      "id": "c03",
+      "line1": "Quoi ?!",
+      "line2": "",
+      "jp": "なにっ!?"
+    },
+    {
+      "id": "c04",
+      "line1": "Alors ?!",
+      "line2": "",
+      "jp": "どうだ?!"
+    },
+    {
+      "id": "c05",
+      "line1": "J'ai réussi à tenir bon",
+      "line2": "tant bien que mal !",
+      "jp": "なんとかこらえちゃったもんね。"
+    },
+    {
+      "id": "c06",
+      "line1": "I-Impossible !!",
+      "line2": "",
+      "jp": "ば、ばかなー! [?]"
+    },
+    {
+      "id": "c07",
+      "line1": "Non, pas possible !!",
+      "line2": "",
+      "jp": "くっ、そんな!"
+    },
+    {
+      "id": "c08",
+      "line1": "Le titre est à moi !",
+      "line2": "",
+      "jp": "優勝いただき!"
+    }
+  ]
+}

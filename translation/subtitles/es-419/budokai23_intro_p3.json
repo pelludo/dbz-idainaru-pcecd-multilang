@@ -1,0 +1,88 @@
+{
+  "scene": "budokai23_intro_p3",
+  "abs_sec": 14987,
+  "n_sec": 115,
+  "adpcm_sec": 37276,
+  "title": "23rd Budokai: Intro (Part 3)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "¡Oigan!",
+      "line2": "",
+      "jp": "おーい! [?]"
+    },
+    {
+      "id": "c01",
+      "line1": "¡Hola a todos, se ven",
+      "line2": "en plena forma!",
+      "jp": "よーみんな、元気そうだなぁ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Listo, ya estamos todos.",
+      "line2": "",
+      "jp": "これでみんな揃ったな。"
+    },
+    {
+      "id": "c03",
+      "line1": "Goku y los demás pasaron",
+      "line2": "fácil las preliminares",
+      "jp": "悟空さたちは軽く予選を勝ち抜いて"
+    },
+    {
+      "id": "c04",
+      "line1": "para entrar al torneo final",
+      "line2": "del Tenkaichi Budokai.",
+      "jp": "天下一武道会本選に突入しただ。"
+    },
+    {
+      "id": "c05",
+      "line1": "En el 1er duelo, Tenshinhan",
+      "line2": "enfrentó a su eterno rival",
+      "jp": "第1試合は天津飯が因縁の相手。"
+    },
+    {
+      "id": "c06",
+      "line1": "y venció a Tao Pai Pai",
+      "line2": "de un solo golpe.",
+      "jp": "タオパイパイを一撃で倒しただ。"
+    },
+    {
+      "id": "c07",
+      "line1": "¡Es mamá!",
+      "line2": "",
+      "jp": "お母さんだ!"
+    },
+    {
+      "id": "c08",
+      "line1": "¡En ese combate Goku y yo",
+      "line2": "nos prometimos casarnos!",
+      "jp": "悟空さんとオラが結婚したのもこの試合だった。"
+    },
+    {
+      "id": "c09",
+      "line1": "¡Solo de recordarlo, mi corazón",
+      "line2": "late con fuerza!",
+      "jp": "今思い出しても胸がときめくべ。"
+    },
+    {
+      "id": "c10",
+      "line1": "¡Muy propio de papá y mamá!",
+      "line2": "",
+      "jp": "お父さんとお母さんらしいや。"
+    },
+    {
+      "id": "c11",
+      "line1": "Ma Junior ganó el 3er duelo,",
+      "line2": "y Shen - Kami-sama - el 4to.",
+      "jp": "第3試合はマジュニアが、第4試合は神様が乗り移ったシェンが勝って。"
+    },
+    {
+      "id": "c12",
+      "line1": "¡Y al fin comenzó el combate",
+      "line2": "entre Goku y Tenshinhan!",
+      "jp": "いよいよ悟空さと天津飯の戦いが始まったんだ。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "scene": "piccolojr_ev2",
+  "abs_sec": 10059,
+  "n_sec": 25,
+  "adpcm_sec": 27675,
+  "title": "23rd: Piccolo Jr Event 2",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "I-Imperdonabile!",
+      "line2": "",
+      "jp": "ゆ、許せんぞ。"
+    },
+    {
+      "id": "c01",
+      "line1": "Mettermi con le spalle",
+      "line2": "al muro fino a questo punto!",
+      "jp": "この俺をここまで追い詰めるとは!"
+    },
+    {
+      "id": "c02",
+      "line1": "Beccati l'ultima scommessa",
+      "line2": "del grande Piccolo Daimao!",
+      "jp": "ピッコロ大魔王様の最後の賭けを受けてみるがいい!"
+    }
+  ]
+}

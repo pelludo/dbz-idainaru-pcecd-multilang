@@ -1,0 +1,7 @@
+1
+00:00:01,200 --> 00:00:03,100
+I'm done playing around.
+
+2
+00:00:04,000 --> 00:00:05,600
+I'll finish this right now!

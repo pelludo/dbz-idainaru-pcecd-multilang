@@ -1,0 +1,64 @@
+{
+  "scene": "tao_vic_p3",
+  "abs_sec": 13323,
+  "adpcm_sec": 34993,
+  "title": "RR Army: Victory Ending (Part 3)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.0,
+      "end_sec": 3.3,
+      "line1": "Yay!! Dad won!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "勝ったー!お父さんが勝ったー!"
+    },
+    {
+      "id": "c01",
+      "start_sec": 3.4,
+      "end_sec": 5.8,
+      "line1": "Taking out an entire army",
+      "line2": "all by himself...",
+      "vram_sub_spr": 31360,
+      "jp": "たった一人で軍隊を全滅させるなんて"
+    },
+    {
+      "id": "c02",
+      "start_sec": 5.9,
+      "end_sec": 7.9,
+      "line1": "...Just as expected of Dad!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "さすが父さんだ。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 8.0,
+      "end_sec": 10.7,
+      "line1": "Goten, I can't wait for",
+      "line2": "the next story!",
+      "vram_sub_spr": 31360,
+      "jp": "悟天、次のステージが楽しみだな。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 10.9,
+      "end_sec": 12.2,
+      "line1": "Yeah!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "うん!"
+    },
+    {
+      "id": "c05",
+      "start_sec": 12.5,
+      "end_sec": 14.5,
+      "line1": "It's so exciting!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ワクワクするね。"
+    }
+  ]
+}

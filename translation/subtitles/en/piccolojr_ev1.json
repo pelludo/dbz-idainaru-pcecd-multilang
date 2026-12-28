@@ -1,0 +1,164 @@
+{
+  "scene": "piccolojr_ev1",
+  "abs_sec": 9931,
+  "n_sec": 119,
+  "adpcm_sec": 27332,
+  "title": "23rd: Piccolo Jr Event 1",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 1.2,
+      "end_sec": 3.3,
+      "line1": "C-curse you!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "お、おのれい!"
+    },
+    {
+      "id": "c01",
+      "start_sec": 4.0,
+      "end_sec": 8.1,
+      "line1": "How dare you make me feel",
+      "line2": "fear, even for an instant!",
+      "vram_sub_spr": 31360,
+      "jp": "この俺様に一瞬とはいえ、恐怖を与えおったら!"
+    },
+    {
+      "id": "c02",
+      "start_sec": 9.4,
+      "end_sec": 14.3,
+      "line1": "Impressive! And that was",
+      "line2": "my trump-card Super Kamehameha!",
+      "vram_sub_spr": 31360,
+      "jp": "さすがだな。とっておきの超かめはめ波だったのによ!"
+    },
+    {
+      "id": "c03",
+      "start_sec": 19.3,
+      "end_sec": 23.1,
+      "line1": "Unforgivable! I'll tear",
+      "line2": "you to pieces!",
+      "vram_sub_spr": 31360,
+      "jp": "許せんぞ!バラバラにしてやる!"
+    },
+    {
+      "id": "c04",
+      "start_sec": 23.9,
+      "end_sec": 26.1,
+      "line1": "What an incredible attack",
+      "line2": "from Son!",
+      "vram_sub_spr": 31360,
+      "jp": "ものすごい孫選手の攻撃でした。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 26.4,
+      "end_sec": 30.0,
+      "line1": "Yet Ma Junior somehow",
+      "line2": "withstood it!",
+      "vram_sub_spr": 31360,
+      "jp": "しかしマジュニア選手、信じられないことにこれをこらえました。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 30.6,
+      "end_sec": 33.7,
+      "line1": "Only his clothes were",
+      "line2": "shredded... Huh?!",
+      "vram_sub_spr": 31360,
+      "jp": "服がボロボロになっただけで、あ、あれ?"
+    },
+    {
+      "id": "c07",
+      "start_sec": 34.3,
+      "end_sec": 39.5,
+      "line1": "Wait... I've seen that",
+      "line2": "face somewhere before!",
+      "vram_sub_spr": 31360,
+      "jp": "はて、どこかで…"
+    },
+    {
+      "id": "c08",
+      "start_sec": 43.8,
+      "end_sec": 46.3,
+      "line1": "He looks just like",
+      "line2": "Piccolo Daimao!",
+      "vram_sub_spr": 31360,
+      "jp": "似てるわ、ピッコロ大魔王に。"
+    },
+    {
+      "id": "c09",
+      "start_sec": 47.0,
+      "end_sec": 51.8,
+      "line1": "Piccolo Daimao?! Now that",
+      "line2": "you mention it, he really does!",
+      "vram_sub_spr": 31360,
+      "jp": "ピッコロ大魔王、そっくりだ。"
+    },
+    {
+      "id": "c10",
+      "start_sec": 53.5,
+      "end_sec": 55.2,
+      "line1": "Of course I do!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "似てて当たり前だ!"
+    },
+    {
+      "id": "c11",
+      "start_sec": 55.9,
+      "end_sec": 59.5,
+      "line1": "I am the reincarnation",
+      "line2": "of Piccolo Daimao!",
+      "vram_sub_spr": 31360,
+      "jp": "この俺はピッコロ大魔王の生まれ変わりだ!"
+    },
+    {
+      "id": "c12",
+      "start_sec": 65.5,
+      "end_sec": 68.2,
+      "line1": "Piccolo grew giant and",
+      "line2": "attacked Goku,",
+      "vram_sub_spr": 31360,
+      "jp": "ピッコロは巨大化して悟空さに襲いかかっただ。"
+    },
+    {
+      "id": "c13",
+      "start_sec": 68.5,
+      "end_sec": 71.2,
+      "line1": "but that trick didn't",
+      "line2": "work on Goku at all!",
+      "vram_sub_spr": 31360,
+      "jp": "けどそんなもん悟空さんには通用しなかっただ。"
+    },
+    {
+      "id": "c14",
+      "start_sec": 71.4,
+      "end_sec": 75.5,
+      "line1": "Goku provoked him into",
+      "line2": "growing even bigger,",
+      "vram_sub_spr": 31360,
+      "jp": "それどころか悟空さはピッコロを挑発してさらに巨大化させて"
+    },
+    {
+      "id": "c15",
+      "start_sec": 75.8,
+      "end_sec": 80.0,
+      "line1": "jumped inside his mouth,",
+      "line2": "and rescued Kami-sama!",
+      "vram_sub_spr": 31360,
+      "jp": "ピッコロの口から体の中に飛び込んだんだ。そんで神様を助け出しただ。"
+    },
+    {
+      "id": "c16",
+      "start_sec": 80.1,
+      "end_sec": 85.5,
+      "line1": "With Kami-sama safe, Goku",
+      "line2": "faced Piccolo with no worries!",
+      "vram_sub_spr": 31360,
+      "jp": "神様を助けて憂いのなくなった悟空さはピッコロに勝負を挑んだ。"
+    }
+  ]
+}

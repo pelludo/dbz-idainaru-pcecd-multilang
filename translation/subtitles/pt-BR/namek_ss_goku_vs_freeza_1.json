@@ -1,0 +1,34 @@
+{
+  "scene": "namek_ss_goku_vs_freeza_1",
+  "abs_sec": 10955,
+  "n_sec": 24,
+  "adpcm_sec": 29421,
+  "title": "Namek: SS Goku vs Freeza 1",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Q-quem é você?!",
+      "line2": "",
+      "jp": "な、な、何者だ!"
+    },
+    {
+      "id": "c01",
+      "line1": "Você já sabe! O Saiyan vindo",
+      "line2": "da Terra para te derrotar.",
+      "jp": "とっくにご存知なんだろう?俺は地球から貴様を倒すためにやってきたサイヤ人。"
+    },
+    {
+      "id": "c02",
+      "line1": "De coração calmo, desperto pela",
+      "line2": "fúria, o guerreiro lendário...",
+      "jp": "穏やかな心を持ちながら、激しい怒りによって目覚めた伝説の戦士。"
+    },
+    {
+      "id": "c03",
+      "line1": "o Super Saiyan, Son Goku!",
+      "line2": "",
+      "jp": "スーパーサイヤ人、孫悟空だ。"
+    }
+  ]
+}

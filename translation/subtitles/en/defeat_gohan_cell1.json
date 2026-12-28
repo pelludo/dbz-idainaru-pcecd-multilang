@@ -1,0 +1,29 @@
+{
+  "scene": "defeat_gohan_cell1",
+  "abs_sec": 19627,
+  "n_sec": 44,
+  "adpcm_sec": 42936,
+  "title": "Defeat: Gohan vs Cell 1",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 5.1,
+      "end_sec": 8.8,
+      "line1": "Hahahaha! You miscalculated",
+      "line2": "terribly, Son Goku!",
+      "vram_sub_spr": 31360,
+      "jp": "ハッハッハッハ、とんだ見当違いだったな、孫悟空。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 10.2,
+      "end_sec": 12.6,
+      "line1": "Father and son, go to Hell!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "親子揃って地獄へ行け!"
+    }
+  ]
+}

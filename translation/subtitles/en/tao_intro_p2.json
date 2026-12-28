@@ -1,0 +1,145 @@
+{
+  "scene": "tao_intro_p2",
+  "abs_sec": 12939,
+  "adpcm_sec": 34513,
+  "title": "RR Army: Tao Pai Pai Intro (Part 2 - The Assassin)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.4,
+      "end_sec": 4.9,
+      "line1": "On his quest for his grandpa's",
+      "line2": "Four-Star Dragon Ball, Goku met",
+      "vram_sub_spr": 31360,
+      "jp": "じいちゃんの形見の四星球を探して旅に出た孫くんが出会ったのが"
+    },
+    {
+      "id": "c01",
+      "start_sec": 5.1,
+      "end_sec": 9.0,
+      "line1": "the world's worst, deadliest",
+      "line2": "army: the Red Ribbon Army!",
+      "vram_sub_spr": 31360,
+      "jp": "世界最強、最悪の軍隊、レッドリボン軍だったのよ。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 10.1,
+      "end_sec": 15.6,
+      "line1": "In his fight against them,",
+      "line2": "Goku easily had the upper hand.",
+      "vram_sub_spr": 31360,
+      "jp": "ドラゴンボールを狙うレッドリボン軍と孫くんの戦いは断然孫くんが優勢だったわ。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 16.1,
+      "end_sec": 19.9,
+      "line1": "So as their final trump card,",
+      "line2": "the Red Ribbon Army sent",
+      "vram_sub_spr": 31360,
+      "jp": "それでレッドリボン軍が最後の切り札として差し向けてきたのが"
+    },
+    {
+      "id": "c04",
+      "start_sec": 20.1,
+      "end_sec": 23.2,
+      "line1": "the world's greatest assassin:",
+      "line2": "Tao Pai Pai!",
+      "vram_sub_spr": 31360,
+      "jp": "世界一の殺し屋、タオパイパイだったのよ。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 26.1,
+      "end_sec": 29.2,
+      "line1": "Dodonpa!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "どどん波ーッ!!!"
+    },
+    {
+      "id": "c06",
+      "start_sec": 31.3,
+      "end_sec": 35.1,
+      "line1": "Even Goku was defeated",
+      "line2": "by Tao Pai Pai's sheer power.",
+      "vram_sub_spr": 31360,
+      "jp": "タオパイパイの強さの前に、流石の孫君も負けてしまったの。"
+    },
+    {
+      "id": "c07",
+      "start_sec": 35.6,
+      "end_sec": 39.8,
+      "line1": "Barely surviving, Goku trained",
+      "line2": "hard with Karin at Karin Tower,",
+      "vram_sub_spr": 31360,
+      "jp": "でも、なんとか命が助かった孫くんは、カリン塔でカリン様から"
+    },
+    {
+      "id": "c08",
+      "start_sec": 39.9,
+      "end_sec": 43.7,
+      "line1": "then challenged Tao Pai Pai",
+      "line2": "to a rematch!",
+      "vram_sub_spr": 31360,
+      "jp": "猛特訓を受け、再びタオパイパイに戦いを挑んだのよ。"
+    },
+    {
+      "id": "c09",
+      "start_sec": 44.3,
+      "end_sec": 46.8,
+      "line1": "Whoa... Tao Pai Pai was",
+      "line2": "really that strong?!",
+      "vram_sub_spr": 31360,
+      "jp": "タオパイパイってそんなに強いやつだったのか。"
+    },
+    {
+      "id": "c10",
+      "start_sec": 48.0,
+      "end_sec": 50.0,
+      "line1": "You can do it, Dad!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "お父さん、がんばれー!"
+    },
+    {
+      "id": "c11",
+      "start_sec": 55.1,
+      "end_sec": 57.7,
+      "line1": "Hand over the Dragon Balls.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "おとなしくドラゴンボールを渡せ。"
+    },
+    {
+      "id": "c12",
+      "start_sec": 58.0,
+      "end_sec": 61.2,
+      "line1": "Or would you rather die",
+      "line2": "for real this time?",
+      "vram_sub_spr": 31360,
+      "jp": "それとも今度こそ本当に死にたいか?"
+    },
+    {
+      "id": "c13",
+      "start_sec": 62.3,
+      "end_sec": 64.9,
+      "line1": "I'm not giving them to you!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "オラは渡さねえぞ! おめえなんかに"
+    },
+    {
+      "id": "c14",
+      "start_sec": 65.2,
+      "end_sec": 67.6,
+      "line1": "I'll never lose to a guy",
+      "line2": "like you again!",
+      "vram_sub_spr": 31360,
+      "jp": "もうやらねえかんな。"
+    }
+  ]
+}

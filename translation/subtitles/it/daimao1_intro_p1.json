@@ -1,0 +1,63 @@
+{
+  "scene": "daimao1_intro_p1",
+  "abs_sec": 13963,
+  "adpcm_sec": 35729,
+  "title": "Daimao: Fight 1 Intro (Part 1)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Ecco colui che ha gettato il mondo",
+      "line2": "nell'abisso del terrore...",
+      "jp": "今度は世界を恐怖のどん底に叩き落とした"
+    },
+    {
+      "id": "c01",
+      "line1": "Entra in scena Piccolo Daimao!",
+      "line2": "",
+      "jp": "ピッコロ大魔王の登場だ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Piccolo Daimao?",
+      "line2": "",
+      "jp": "ピッコロ大魔王?"
+    },
+    {
+      "id": "c03",
+      "line1": "Diciamo che è come il papà",
+      "line2": "del Signor Piccolo, capisci?",
+      "jp": "ピッコロさんのお父さんって言ったらわかるかな。"
+    },
+    {
+      "id": "c04",
+      "line1": "Era il papà del Signor Piccolo",
+      "line2": "ed era un cattivo?!",
+      "jp": "ピッコロさんのお父さんなのに悪い人だったの?"
+    },
+    {
+      "id": "c05",
+      "line1": "Sì, niente a che vedere con",
+      "line2": "il Piccolo di oggi.",
+      "jp": "ああ、今のピッコロとは全然違う。"
+    },
+    {
+      "id": "c06",
+      "line1": "Era un mostro spaventoso,",
+      "line2": "pieno di malvagità e avidità.",
+      "jp": "邪悪と欲望の塊みたいな、とんでもなく悪いやつだったぜ。"
+    },
+    {
+      "id": "c07",
+      "line1": "Papà me ne ha già parlato.",
+      "line2": "",
+      "jp": "父さんに聞いたことがあります。"
+    },
+    {
+      "id": "c08",
+      "line1": "Ha detto che il nuovo Signor Piccolo",
+      "line2": "non è più cattivo come un tempo.",
+      "jp": "生まれ変わったピッコロさんは前みたいにめちゃくちゃ悪い人じゃないって。"
+    }
+  ]
+}

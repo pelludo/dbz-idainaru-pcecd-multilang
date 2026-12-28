@@ -1,0 +1,55 @@
+{
+  "scene": "tien1_vic_p1",
+  "abs_sec": 8907,
+  "adpcm_sec": 26290,
+  "title": "22nd Budokai: Victory (Part 1)",
+  "style": "dialogue",
+  "vram_sub_spr": 27840,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 2.2,
+      "end_sec": 3.9,
+      "line1": "Let me warn you.",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "忠告しておく。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 4.2,
+      "end_sec": 7.9,
+      "line1": "Take this move head-on, and",
+      "line2": "even you will die for sure.",
+      "vram_sub_spr": 27840,
+      "jp": "この技をまともに喰らえば、さすがの貴様も間違いなく死ぬ。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 8.1,
+      "end_sec": 9.6,
+      "line1": "I don't want to kill you.",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "貴様は殺したくない。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 9.9,
+      "end_sec": 11.8,
+      "line1": "So dodge it! Got that?!",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "だからよけろ!いいな!"
+    },
+    {
+      "id": "c04",
+      "start_sec": 12.1,
+      "end_sec": 13.6,
+      "line1": "You better dodge!!",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "避けるんだぞ!"
+    }
+  ]
+}

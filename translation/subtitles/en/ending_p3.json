@@ -1,0 +1,74 @@
+{
+  "scene": "ending_p3",
+  "abs_sec": 19243,
+  "n_sec": 123,
+  "adpcm_sec": 41817,
+  "title": "Final Ending (Part 3)",
+  "style": "dialogue",
+  "vram_sub_spr": 27840,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.0,
+      "end_sec": 7.7,
+      "line1": "Ka-me-ha-me-ha!!",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "かーめーはーめー波ー!"
+    },
+    {
+      "id": "c01",
+      "start_sec": 26.1,
+      "end_sec": 29.1,
+      "line1": "It's over! I'm ending you!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "さあ、終わりだ。終わりにしてやる!"
+    },
+    {
+      "id": "c02",
+      "start_sec": 30.5,
+      "end_sec": 31.8,
+      "line1": "Hang in there, Gohan!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "こらえるんだ、悟飯!"
+    },
+    {
+      "id": "c03",
+      "start_sec": 32.0,
+      "end_sec": 34.0,
+      "line1": "You haven't let out all your",
+      "line2": "strength yet!",
+      "vram_sub_spr": 31360,
+      "jp": "まだおめえは力を出し切ってねえぞ!"
+    },
+    {
+      "id": "c04",
+      "start_sec": 34.3,
+      "end_sec": 35.7,
+      "line1": "Let it all explode!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "力を爆発させろ!"
+    },
+    {
+      "id": "c05",
+      "start_sec": 36.0,
+      "end_sec": 36.9,
+      "line1": "Don't worry!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "気にすんな!"
+    },
+    {
+      "id": "c06",
+      "start_sec": 37.2,
+      "end_sec": 40.4,
+      "line1": "Any damage to Earth can be",
+      "line2": "undone with the Dragon Balls!",
+      "vram_sub_spr": 31360,
+      "jp": "地球へのダメージはドラゴンボールで元に戻る!"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "scene": "vegeta_vic_p2",
+  "abs_sec": 10571,
+  "n_sec": 24,
+  "adpcm_sec": 28400,
+  "title": "Saiyan: Victory Ending (Part 2)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Merde !!",
+      "line2": "",
+      "jp": "くそっ!!"
+    },
+    {
+      "id": "c01",
+      "line1": "P-pourquoi ?! Pourquoi ?!",
+      "line2": "",
+      "jp": "な、なぜだ!?なぜなんだ!?"
+    },
+    {
+      "id": "c02",
+      "line1": "Pourquoi la force de Kakarot",
+      "line2": "",
+      "jp": "なぜカカロットの戦闘力の方が"
+    },
+    {
+      "id": "c03",
+      "line1": "dépasse-t-elle la mienne ?!",
+      "line2": "",
+      "jp": "この俺様を上回るんだ!"
+    },
+    {
+      "id": "c04",
+      "line1": "Bon sang !!",
+      "line2": "",
+      "jp": "ちくしょうめー!"
+    },
+    {
+      "id": "c05",
+      "line1": "Je suis un Saiyan !",
+      "line2": "",
+      "jp": "俺はサイヤ人だ!"
+    },
+    {
+      "id": "c06",
+      "line1": "Je suis le plus fort",
+      "line2": "du monde entier !!",
+      "jp": "俺は全世界で一番強いんだぞー!"
+    }
+  ]
+}

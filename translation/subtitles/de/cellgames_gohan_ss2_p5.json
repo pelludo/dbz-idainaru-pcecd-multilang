@@ -1,0 +1,28 @@
+{
+  "scene": "cellgames_gohan_ss2_p5",
+  "abs_sec": 19115,
+  "n_sec": 55,
+  "adpcm_sec": 41748,
+  "title": "Cell Games: Gohan SS2! (Part 5)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Was ist so komisch?",
+      "line2": "",
+      "jp": "何がおかしい。"
+    },
+    {
+      "id": "c01",
+      "line1": "Ich bin froh, Papa zu rächen,",
+      "line2": "der durch meinen Hochmut starb!",
+      "jp": "僕の思い上がりで死んでしまったお父さんの仇が討てて嬉しいんだ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Glaub nicht, dass es diesmal",
+      "line2": "genauso läuft.",
+      "jp": "今度はそううまくいくとは思えんがな。"
+    }
+  ]
+}

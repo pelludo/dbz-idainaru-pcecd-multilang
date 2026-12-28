@@ -1,0 +1,88 @@
+{
+  "scene": "namek_ss_goku_vs_freeza_4",
+  "abs_sec": 20907,
+  "n_sec": 24,
+  "adpcm_sec": 29759,
+  "title": "Namek: SS Goku vs Freeza 4",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Vou parar.",
+      "line2": "",
+      "jp": "やめだ。"
+    },
+    {
+      "id": "c01",
+      "line1": "O q-quê?! Como assim,",
+      "line2": "vai parar?!",
+      "jp": "な、なんだ?や、やめとはどういうことだ?"
+    },
+    {
+      "id": "c02",
+      "line1": "Os 100 por cento te esgotaram.",
+      "line2": "Seu ki está caindo rápido.",
+      "jp": "貴様は100%のパワーを使った反動でピークを過ぎ、気がどんどん減っている。"
+    },
+    {
+      "id": "c03",
+      "line1": "Continuar lutando não",
+      "line2": "serve mais para nada.",
+      "jp": "これ以上戦っても無駄だと俺は思い始めた。"
+    },
+    {
+      "id": "c04",
+      "line1": "Já estou satisfeito. Seu",
+      "line2": "orgulho já está em frangalhos.",
+      "jp": "もう俺の気は済んだ。貴様のプライドはすでにズタズタだ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Alguém te superou quando",
+      "line2": "você se achava invencível.",
+      "jp": "この世で誰も超えるはずのねえ自分を超える者が現れてしまった。"
+    },
+    {
+      "id": "c06",
+      "line1": "E era apenas um Saiyan.",
+      "line2": "",
+      "jp": "しかもそいつは、たかがサイヤ人だった。"
+    },
+    {
+      "id": "c07",
+      "line1": "Não faz sentido te derrotar",
+      "line2": "agora que está com medo.",
+      "jp": "今の怯え始めた貴様を倒しても意味はねえ。"
+    },
+    {
+      "id": "c08",
+      "line1": "Viva com esse choque,",
+      "line2": "escondido nas sombras.",
+      "jp": "ショックを受けたまま生き続けるがいい。ひっそりとな。"
+    },
+    {
+      "id": "c09",
+      "line1": "O q-quê...",
+      "line2": "",
+      "jp": "な、うわっ。"
+    },
+    {
+      "id": "c10",
+      "line1": "Nunca mais faça o mal.",
+      "line2": "Não quero mais ver sua cara!",
+      "jp": "二度と悪さすんじゃねえぞ。おめえの面はもう見たくねえ!"
+    },
+    {
+      "id": "c11",
+      "line1": "Não zombe de mim...!",
+      "line2": "",
+      "jp": "ふざけるなっ…!"
+    },
+    {
+      "id": "c12",
+      "line1": "Eu jamais vou perder!!",
+      "line2": "",
+      "jp": "俺が負けるかー!"
+    }
+  ]
+}

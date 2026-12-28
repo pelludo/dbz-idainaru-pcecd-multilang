@@ -1,0 +1,39 @@
+{
+  "scene": "daimao1_ev1",
+  "abs_sec": 9163,
+  "adpcm_sec": 26415,
+  "title": "Daimao: Fight 1 Event",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Decir que existe alguien capaz",
+      "line2": "de hacerme tocar el suelo...",
+      "jp": "わしの背中を地につけさせる奴がこの世におるとはな。"
+    },
+    {
+      "id": "c01",
+      "line1": "Ahora entiendo por qué mis inútiles",
+      "line2": "subordinados no pudieron contigo.",
+      "jp": "なるほど。あの程度の手下どもでは手に負えなかったわけだ。"
+    },
+    {
+      "id": "c02",
+      "line1": "¡Un estorbo como tú debe",
+      "line2": "desaparecer de inmediato!",
+      "jp": "お前のような奴は、当然消し去るしかあるまい。"
+    },
+    {
+      "id": "c03",
+      "line1": "¡Te mostraré el terror del",
+      "line2": "gran Piccolo Daimao!",
+      "jp": "とくと見せてやろう、このピッコロ大魔王様の凄まじさを。"
+    },
+    {
+      "id": "c04",
+      "line1": "¡Pff! ¡Jamás perderé",
+      "line2": "contra alguien como tú!",
+      "jp": "ふん、絶対オラお前なんかに負けねえぞ。"
+    }
+  ]
+}

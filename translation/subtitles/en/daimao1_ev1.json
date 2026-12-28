@@ -1,0 +1,55 @@
+{
+  "scene": "daimao1_ev1",
+  "abs_sec": 9163,
+  "adpcm_sec": 26415,
+  "title": "Daimao: Fight 1 Event",
+  "style": "dialogue",
+  "vram_sub_spr": 27840,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 2.9,
+      "end_sec": 8.1,
+      "line1": "To think someone in this world",
+      "line2": "could force my back to the ground...",
+      "vram_sub_spr": 27840,
+      "jp": "わしの背中を地につけさせる奴がこの世におるとはな。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 8.2,
+      "end_sec": 14.3,
+      "line1": "I see now why weaklings like",
+      "line2": "my minions couldn't handle you.",
+      "vram_sub_spr": 27840,
+      "jp": "なるほど。あの程度の手下どもでは手に負えなかったわけだ。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 14.3,
+      "end_sec": 19.8,
+      "line1": "Someone like you must simply",
+      "line2": "be wiped out!",
+      "vram_sub_spr": 27840,
+      "jp": "お前のような奴は、当然消し去るしかあるまい。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 20.6,
+      "end_sec": 26.8,
+      "line1": "Witness firsthand the terrifying",
+      "line2": "might of Great Piccolo Daimao!",
+      "vram_sub_spr": 27840,
+      "jp": "とくと見せてやろう、このピッコロ大魔王様の凄まじさを。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 27.4,
+      "end_sec": 31.3,
+      "line1": "Hmph! No way I'm ever",
+      "line2": "losing to the likes of you!",
+      "vram_sub_spr": 27840,
+      "jp": "ふん、絶対オラお前なんかに負けねえぞ。"
+    }
+  ]
+}

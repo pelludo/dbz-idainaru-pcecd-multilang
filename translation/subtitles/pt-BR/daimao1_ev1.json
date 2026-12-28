@@ -1,0 +1,39 @@
+{
+  "scene": "daimao1_ev1",
+  "abs_sec": 9163,
+  "adpcm_sec": 26415,
+  "title": "Daimao: Fight 1 Event",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Quem diria que existe alguém",
+      "line2": "capaz de me derrubar no chão...",
+      "jp": "わしの背中を地につけさせる奴がこの世におるとはな。"
+    },
+    {
+      "id": "c01",
+      "line1": "Entendo por que meus capangas",
+      "line2": "inúteis não deram conta.",
+      "jp": "なるほど。あの程度の手下どもでは手に負えなかったわけだ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Um estorvo como você deve",
+      "line2": "simplesmente desaparecer!",
+      "jp": "お前のような奴は、当然消し去るしかあるまい。"
+    },
+    {
+      "id": "c03",
+      "line1": "Vou mostrar o terror do",
+      "line2": "grande Piccolo Daimao!",
+      "jp": "とくと見せてやろう、このピッコロ大魔王様の凄まじさを。"
+    },
+    {
+      "id": "c04",
+      "line1": "Hmpf! Eu nunca vou perder",
+      "line2": "para um cara como você!",
+      "jp": "ふん、絶対オラお前なんかに負けねえぞ。"
+    }
+  ]
+}

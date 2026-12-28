@@ -1,0 +1,29 @@
+{
+  "stance_labels": {
+    "0": "RUHE",
+    "1": "ATK",
+    "2": "RUSH",
+    "3": "DEF",
+    "4": "DIST",
+    "5": "KI"
+  },
+  "buttons": {
+    "melee": "FAUST",
+    "shoot": "FEUER",
+    "guard": "BLOCK",
+    "keep": "LADEN"
+  },
+  "banners": {
+    "red_ribbon": "VS RED-RIBBON-ARMEE",
+    "22nd": "22",
+    "23rd": "23",
+    "budokai": "TENKAICHI BUDOKAI",
+    "daimao": "TERROR PICCOLO DAIMAO",
+    "saiyan": "SAIYAJIN-INVASION!",
+    "namek": "SCHLACHT AUF NAMEK",
+    "final": "FINALKAMPF!",
+    "cell": "CELL GAMES"
+  },
+  "header_text": "WELCHE SAGA WÄHLST DU?",
+  "title_subtitle": "DIE LEGENDE VON SON GOKU"
+}

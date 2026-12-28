@@ -1,0 +1,648 @@
+{
+  "version": 1,
+  "description": "Battle Attack Voice Subtitles (FR - 26 spoken dialogue clips across 14 attack modules)",
+  "clips": [
+    {
+      "id": "tao1_s1_c13",
+      "battle": "tao1",
+      "battle_title": "Goku vs Tao Pai Pai",
+      "module_sec": 3702,
+      "taunt_b0_sec": 3830,
+      "bank_abs_sec": 25053,
+      "slot": 1,
+      "clip": 13,
+      "attack_id_3d55": 82,
+      "side": "enemy",
+      "speaker": "Tao",
+      "menu_label": "Tao1: Dodonpa mortel!",
+      "dur_sec": 4.17,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "Crève !",
+          "line2": "",
+          "jp": "死ねえ!"
+        },
+        {
+          "id": "c01",
+          "line1": "Dodonpa mortel !",
+          "line2": "",
+          "jp": "必殺どどん波ー!"
+        }
+      ]
+    },
+    {
+      "id": "tao1_s1_c11",
+      "battle": "tao1",
+      "battle_title": "Goku vs Tao Pai Pai",
+      "module_sec": 3702,
+      "taunt_b0_sec": 3830,
+      "bank_abs_sec": 25053,
+      "slot": 1,
+      "clip": 11,
+      "attack_id_3d55": 33,
+      "side": "enemy",
+      "speaker": "Tao",
+      "menu_label": "Tao1: Je t'acheve!",
+      "dur_sec": 0.97,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "Je t'achève !",
+          "line2": "",
+          "jp": "とどめだー!"
+        }
+      ]
+    },
+    {
+      "id": "tao1_s1_c12",
+      "battle": "tao1",
+      "battle_title": "Goku vs Tao Pai Pai",
+      "module_sec": 3702,
+      "taunt_b0_sec": 3830,
+      "bank_abs_sec": 25053,
+      "slot": 1,
+      "clip": 12,
+      "aliases": [
+        {
+          "bank_abs_sec": 25084,
+          "slot": 2,
+          "clip": 12
+        }
+      ],
+      "attack_id_3d55": 85,
+      "side": "enemy",
+      "speaker": "Tao",
+      "menu_label": "Tao1: I-Impossible!",
+      "dur_sec": 1.68,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "I-Impossible !",
+          "line2": "",
+          "jp": "ま、まさか!"
+        }
+      ]
+    },
+    {
+      "id": "tao1_s2_c7",
+      "battle": "tao1",
+      "battle_title": "Goku vs Tao Pai Pai",
+      "module_sec": 3702,
+      "taunt_b0_sec": 3830,
+      "bank_abs_sec": 25084,
+      "slot": 2,
+      "clip": 7,
+      "attack_id_3d55": 85,
+      "side": "enemy",
+      "speaker": "Goku",
+      "menu_label": "Tao1: Baton magique!",
+      "dur_sec": 0.97,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "Bâton magique !",
+          "line2": "",
+          "jp": "如意棒だー!"
+        }
+      ]
+    },
+    {
+      "id": "tien1_s2_c13",
+      "battle": "tien1",
+      "battle_title": "Goku vs Tenshinhan #1",
+      "module_sec": 4086,
+      "taunt_b0_sec": 3958,
+      "bank_abs_sec": 25159,
+      "slot": 2,
+      "clip": 13,
+      "attack_id_3d55": 87,
+      "side": "enemy",
+      "speaker": "Goku/Tenshinhan",
+      "menu_label": "Tenshin1: 4 / 8 bras!",
+      "dur_sec": 4.2,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "Si t'en as quatre,",
+          "line2": "moi j'en ai huit !",
+          "jp": "おめえが4本でなら、オラ8本だ。"
+        },
+        {
+          "id": "c01",
+          "line1": "Quoi ?",
+          "line2": "",
+          "jp": "何?"
+        }
+      ]
+    },
+    {
+      "id": "tien1_s0_c14",
+      "battle": "tien1",
+      "battle_title": "Goku vs Tenshinhan #1",
+      "module_sec": 4086,
+      "taunt_b0_sec": 3958,
+      "bank_abs_sec": 25099,
+      "slot": 0,
+      "clip": 14,
+      "attack_id_3d55": 33,
+      "side": "enemy",
+      "speaker": "Goku",
+      "menu_label": "Tenshin1: Contre x3!",
+      "dur_sec": 1.89,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "Le contre du contre",
+          "line2": "du contre !",
+          "jp": "裏の裏のそのまた裏だ!"
+        }
+      ]
+    },
+    {
+      "id": "tien1_s1_c13",
+      "battle": "tien1",
+      "battle_title": "Goku vs Tenshinhan #1",
+      "module_sec": 4086,
+      "taunt_b0_sec": 3958,
+      "bank_abs_sec": 25131,
+      "slot": 1,
+      "clip": 13,
+      "attack_id_3d55": 32,
+      "side": "enemy",
+      "speaker": "Tenshinhan",
+      "menu_label": "Tenshin1: Poing Volley!",
+      "dur_sec": 1.12,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "C'est parti pour le",
+          "line2": "Poing Volley !",
+          "jp": "排球拳いくわよ!"
+        }
+      ]
+    },
+    {
+      "id": "daimao_s3_c8",
+      "battle": "daimao2",
+      "battle_title": "Goku vs Daimao #1/#2",
+      "module_sec": 3574,
+      "taunt_b0_sec": 3446,
+      "bank_abs_sec": 25533,
+      "slot": 3,
+      "clip": 8,
+      "attack_id_3d55": 39,
+      "side": "enemy",
+      "speaker": "Daimao",
+      "menu_label": "Daimao: Victoire du Roi!",
+      "dur_sec": 3.57,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "C'est enfin terminé !",
+          "line2": "",
+          "jp": "ついに終わったぞ!"
+        },
+        {
+          "id": "c01",
+          "line1": "La victoire revient au grand",
+          "line2": "Piccolo Daimao !",
+          "jp": "ピッコロ大魔王様の勝利だ!"
+        }
+      ]
+    },
+    {
+      "id": "daimao_s2_c12",
+      "battle": "daimao1",
+      "battle_title": "Goku vs Daimao #1/#2",
+      "module_sec": 4342,
+      "taunt_b0_sec": 4214,
+      "bank_abs_sec": 25501,
+      "slot": 2,
+      "clip": 12,
+      "attack_id_3d55": 32,
+      "side": "enemy",
+      "speaker": "Daimao",
+      "menu_label": "Daimao: Es-tu pret?",
+      "dur_sec": 2.51,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "Misérable ! Tu es prêt",
+          "line2": "à en payer le prix ?",
+          "jp": "おのれ、覚悟はできているだろうな。"
+        }
+      ]
+    },
+    {
+      "id": "daimao_s1_c17",
+      "battle": "daimao2",
+      "battle_title": "Goku vs Daimao #1/#2",
+      "module_sec": 3574,
+      "taunt_b0_sec": 3446,
+      "bank_abs_sec": 25469,
+      "slot": 1,
+      "clip": 17,
+      "attack_id_3d55": 64,
+      "side": "player",
+      "speaker": "Daimao",
+      "menu_label": "Daimao: Sans effet!",
+      "dur_sec": 2.22,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "Cette technique est",
+          "line2": "sans effet sur moi !",
+          "jp": "その技は通用せんぞ。"
+        }
+      ]
+    },
+    {
+      "id": "daimao_s3_c7",
+      "battle": "daimao2",
+      "battle_title": "Goku vs Daimao #1/#2",
+      "module_sec": 3574,
+      "taunt_b0_sec": 3446,
+      "bank_abs_sec": 25533,
+      "slot": 3,
+      "clip": 7,
+      "attack_id_3d55": 86,
+      "side": "enemy",
+      "speaker": "Daimao",
+      "menu_label": "Daimao: Bakurikimaha!",
+      "dur_sec": 2.21,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "Ne sous-estime pas mon",
+          "line2": "Bakurikimaha !",
+          "jp": "俺様の爆力魔波をなめるなよ。"
+        }
+      ]
+    },
+    {
+      "id": "daimao_s0_c11",
+      "battle": "daimao1",
+      "battle_title": "Goku vs Daimao #1/#2",
+      "module_sec": 4342,
+      "taunt_b0_sec": 4214,
+      "bank_abs_sec": 25437,
+      "slot": 0,
+      "clip": 11,
+      "attack_id_3d55": 52,
+      "side": "player",
+      "speaker": "Goku",
+      "menu_label": "Daimao: Impardonnable!",
+      "dur_sec": 1.63,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "Je ne te le pardonnerai",
+          "line2": "jamais !",
+          "jp": "ぜってえ許せねえ!"
+        }
+      ]
+    },
+    {
+      "id": "daimao_s0_c18",
+      "battle": "daimao1",
+      "battle_title": "Goku vs Daimao #1/#2",
+      "module_sec": 4342,
+      "taunt_b0_sec": 4214,
+      "bank_abs_sec": 25437,
+      "slot": 0,
+      "clip": 18,
+      "aliases": [
+        {
+          "bank_abs_sec": 25469,
+          "slot": 1,
+          "clip": 19
+        }
+      ],
+      "attack_id_3d55": 60,
+      "side": "player",
+      "speaker": "Daimao",
+      "menu_label": "Daimao: Qui es-tu?!",
+      "dur_sec": 1.54,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "Mais qui diable",
+          "line2": "es-tu donc... ?!",
+          "jp": "貴様一体…!"
+        }
+      ]
+    },
+    {
+      "id": "daimao_s2_c13",
+      "battle": "daimao1",
+      "battle_title": "Goku vs Daimao #1/#2",
+      "module_sec": 4342,
+      "taunt_b0_sec": 4214,
+      "bank_abs_sec": 25501,
+      "slot": 2,
+      "clip": 13,
+      "attack_id_3d55": 33,
+      "side": "enemy",
+      "speaker": "Daimao",
+      "menu_label": "Daimao: Fin pour toi!",
+      "dur_sec": 1.48,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "C'est la fin pour",
+          "line2": "toi aussi !",
+          "jp": "貴様もこれで最後だ。"
+        }
+      ]
+    },
+    {
+      "id": "daimao_s0_c17",
+      "battle": "daimao1",
+      "battle_title": "Goku vs Daimao #1/#2",
+      "module_sec": 4342,
+      "taunt_b0_sec": 4214,
+      "bank_abs_sec": 25437,
+      "slot": 0,
+      "clip": 17,
+      "attack_id_3d55": 52,
+      "side": "player",
+      "speaker": "Daimao",
+      "menu_label": "Daimao: Tu vas payer!",
+      "dur_sec": 1.09,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "Tu vas me le payer !",
+          "line2": "",
+          "jp": "やってくれたな!"
+        }
+      ]
+    },
+    {
+      "id": "tien2_s1_c11",
+      "battle": "tien2",
+      "battle_title": "Goku vs Tenshinhan #2",
+      "module_sec": 6206,
+      "taunt_b0_sec": 6334,
+      "bank_abs_sec": 25597,
+      "slot": 1,
+      "clip": 11,
+      "attack_id_3d55": 32,
+      "side": "enemy",
+      "speaker": "Tenshinhan",
+      "menu_label": "Tenshin2: A-Arrete!",
+      "dur_sec": 1.75,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "A-Arrête !",
+          "line2": "",
+          "jp": "や、やめろ!"
+        }
+      ]
+    },
+    {
+      "id": "piccolojr_s1_c16",
+      "battle": "piccolojr",
+      "battle_title": "Goku vs Piccolo Jr",
+      "module_sec": 6823,
+      "taunt_b0_sec": 6951,
+      "bank_abs_sec": 25657,
+      "slot": 1,
+      "clip": 16,
+      "attack_id_3d55": 38,
+      "side": "enemy",
+      "speaker": "Piccolo Jr",
+      "menu_label": "PiccoloJr: Disparais!",
+      "dur_sec": 0.85,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "Disparais à jamais !",
+          "line2": "",
+          "jp": "消えてなくなる!"
+        }
+      ]
+    },
+    {
+      "id": "vegeta_s1_c12",
+      "battle": "vegeta",
+      "battle_title": "Goku vs Vegeta",
+      "module_sec": 7475,
+      "taunt_b0_sec": 7347,
+      "bank_abs_sec": 25720,
+      "slot": 1,
+      "clip": 12,
+      "attack_id_3d55": 40,
+      "side": "enemy",
+      "speaker": "Vegeta",
+      "menu_label": "Vegeta: Fini, Kakarot!",
+      "dur_sec": 1.21,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "C'est fini, Kakarot !",
+          "line2": "",
+          "jp": "終わりだ、カカロット。"
+        }
+      ]
+    },
+    {
+      "id": "vegeta_s1_c13",
+      "battle": "vegeta",
+      "battle_title": "Goku vs Vegeta",
+      "module_sec": 7475,
+      "taunt_b0_sec": 7347,
+      "bank_abs_sec": 25720,
+      "slot": 1,
+      "clip": 13,
+      "attack_id_3d55": 32,
+      "side": "enemy",
+      "speaker": "Vegeta",
+      "menu_label": "Vegeta: Creve!",
+      "dur_sec": 0.94,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "Crève !",
+          "line2": "",
+          "jp": "くたばっちまえ!"
+        }
+      ]
+    },
+    {
+      "id": "freeza1_s1_c16",
+      "battle": "freeza1",
+      "battle_title": "Goku / SSJ Goku vs Freeza",
+      "module_sec": 5006,
+      "taunt_b0_sec": 4878,
+      "bank_abs_sec": 25791,
+      "slot": 1,
+      "clip": 16,
+      "attack_id_3d55": 35,
+      "side": "enemy",
+      "speaker": "Freeza",
+      "menu_label": "Freeza: Plus de pardon!",
+      "dur_sec": 1.46,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "Je ne vous le pardonnerai",
+          "line2": "plus !",
+          "jp": "もう許さんぞ!"
+        }
+      ]
+    },
+    {
+      "id": "freeza1_s1_c14",
+      "battle": "freeza1",
+      "battle_title": "Goku / SSJ Goku vs Freeza",
+      "module_sec": 5006,
+      "taunt_b0_sec": 4878,
+      "bank_abs_sec": 25791,
+      "slot": 1,
+      "clip": 14,
+      "attack_id_3d55": 43,
+      "side": "enemy",
+      "speaker": "Freeza",
+      "menu_label": "Freeza: Dans le piege...",
+      "dur_sec": 0.93,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "Vous êtes tombé dans",
+          "line2": "le piège...",
+          "jp": "かかったね。"
+        }
+      ]
+    },
+    {
+      "id": "freeza1_s0_c14",
+      "battle": "freeza1",
+      "battle_title": "Goku / SSJ Goku vs Freeza",
+      "module_sec": 5006,
+      "taunt_b0_sec": 4878,
+      "bank_abs_sec": 25759,
+      "slot": 0,
+      "clip": 14,
+      "attack_id_3d55": 51,
+      "side": "player",
+      "speaker": "Freeza",
+      "menu_label": "Freeza: Vous m'agacez...",
+      "dur_sec": 0.88,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "Vous commencez à",
+          "line2": "m'agacer...",
+          "jp": "むっときたよ。"
+        }
+      ]
+    },
+    {
+      "id": "freeza1_s1_c17",
+      "battle": "freeza1",
+      "battle_title": "Goku / SSJ Goku vs Freeza",
+      "module_sec": 5006,
+      "taunt_b0_sec": 4878,
+      "bank_abs_sec": 25791,
+      "slot": 1,
+      "clip": 17,
+      "attack_id_3d55": 38,
+      "side": "enemy",
+      "speaker": "Freeza",
+      "menu_label": "Freeza: Ne vous moquez!",
+      "dur_sec": 0.87,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "Ne vous moquez pas de moi !",
+          "line2": "",
+          "jp": "ふざけるな!"
+        }
+      ]
+    },
+    {
+      "id": "cell1_s2_c1",
+      "battle": "cell1",
+      "battle_title": "SSJ Goku vs Cell",
+      "module_sec": 8011,
+      "taunt_b0_sec": 7883,
+      "bank_abs_sec": 25917,
+      "slot": 2,
+      "clip": 1,
+      "attack_id_3d55": 30,
+      "side": "player",
+      "speaker": "Cell/Goku",
+      "menu_label": "Cell1: Par ici, Cell!",
+      "dur_sec": 12.46,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "Arrêtez ! Un Kamehameha",
+          "line2": "à pleine puissance... !",
+          "jp": "やめろ!そんなにパワーを上げた状態でかめはめ波を!"
+        },
+        {
+          "id": "c01",
+          "line1": "Par ici, Cell !",
+          "line2": "",
+          "jp": "こっちだ、セル!"
+        }
+      ]
+    },
+    {
+      "id": "cell1_s3_c1",
+      "battle": "cell1",
+      "battle_title": "SSJ Goku vs Cell",
+      "module_sec": 8011,
+      "taunt_b0_sec": 7883,
+      "bank_abs_sec": 25948,
+      "slot": 3,
+      "clip": 1,
+      "attack_id_3d55": 78,
+      "side": "player",
+      "speaker": "Cell",
+      "menu_label": "Cell1: Warp Kamehameha!",
+      "dur_sec": 8.81,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "Vous ne pouvez pas tirer de",
+          "line2": "Kamehameha d'ici !",
+          "jp": "貴様にその位置からかめはめ波は撃てはせんぞ。"
+        },
+        {
+          "id": "c01",
+          "line1": "Sinon, la Terre entière",
+          "line2": "courrait un grand danger !",
+          "jp": "撃てば地球そのものが大変なことになる。"
+        }
+      ]
+    },
+    {
+      "id": "cell1_s1_c12",
+      "battle": "cell1",
+      "battle_title": "SSJ Goku vs Cell",
+      "module_sec": 8011,
+      "taunt_b0_sec": 7883,
+      "bank_abs_sec": 25887,
+      "slot": 1,
+      "clip": 12,
+      "attack_id_3d55": 35,
+      "side": "enemy",
+      "speaker": "Cell",
+      "menu_label": "Cell1: Un peu trop loin?",
+      "dur_sec": 0.91,
+      "cues": [
+        {
+          "id": "c00",
+          "line1": "Ai-je été un peu trop loin ?",
+          "line2": "",
+          "jp": "ちょっとやりすぎたかな。"
+        }
+      ]
+    }
+  ]
+}

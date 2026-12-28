@@ -1,0 +1,34 @@
+{
+  "scene": "defeat_vegeta",
+  "abs_sec": 12555,
+  "n_sec": 81,
+  "adpcm_sec": 42222,
+  "title": "Defeat: Vegeta",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Compris ? Voilà l'écart entre le",
+      "line2": "génie Vegeta et des minables !",
+      "jp": "思い知ったか?これが天才ベジータ様と貴様らザコとの差だ!"
+    },
+    {
+      "id": "c01",
+      "line1": "Crève !!",
+      "line2": "",
+      "jp": "死ねえ!"
+    },
+    {
+      "id": "c02",
+      "line1": "P-Papa, on a perdu...",
+      "line2": "",
+      "jp": "お、お父さん、負けちゃった…"
+    },
+    {
+      "id": "c03",
+      "line1": "Le combat ne fait que commencer.",
+      "line2": "N'abandonne pas, courage !",
+      "jp": "戦いはまだまだこれからだ。諦めないで頑張ってくれ!"
+    }
+  ]
+}

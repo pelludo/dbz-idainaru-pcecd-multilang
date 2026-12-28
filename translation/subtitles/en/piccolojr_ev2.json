@@ -1,0 +1,38 @@
+{
+  "scene": "piccolojr_ev2",
+  "abs_sec": 10059,
+  "n_sec": 25,
+  "adpcm_sec": 27675,
+  "title": "23rd: Piccolo Jr Event 2",
+  "style": "dialogue",
+  "vram_sub_spr": 27840,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 1.9,
+      "end_sec": 3.6,
+      "line1": "U-unforgivable!",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "ゆ、許せんぞ。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 4.8,
+      "end_sec": 7.4,
+      "line1": "To push me this far...!",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "この俺をここまで追い詰めるとは!"
+    },
+    {
+      "id": "c02",
+      "start_sec": 8.8,
+      "end_sec": 12.7,
+      "line1": "Face the great Piccolo",
+      "line2": "Daimao's final gamble!",
+      "vram_sub_spr": 27840,
+      "jp": "ピッコロ大魔王様の最後の賭けを受けてみるがいい!"
+    }
+  ]
+}

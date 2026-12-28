@@ -1,0 +1,14 @@
+{
+  "track02": {
+    "path": "build/Dragon Ball Z (English) (Track 02).bin",
+    "size": 104405280,
+    "sha256": "fe007eb1dc4a9e61a963a1ded6b74ce206691d8bf3f186dca6473033f843163e",
+    "crc32": "0x3B83621C"
+  },
+  "bps": {
+    "path": "patches/Dragon_Ball_Z_English_v1.0.bps",
+    "size": 974489,
+    "sha256": "5b2c417bcb791d9bd24f8439bf6bc3ae5361419de0d020349370c262b8e6f69c",
+    "crc32": "0x2144DF1C"
+  }
+}

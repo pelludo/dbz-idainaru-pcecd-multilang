@@ -1,0 +1,28 @@
+{
+  "scene": "tao_vic_p2",
+  "abs_sec": 13195,
+  "adpcm_sec": 34905,
+  "title": "RR Army: Victory Ending (Part 2)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.0,
+      "end_sec": 3.8,
+      "line1": "After defeating Tao Pai Pai,",
+      "line2": "Goku stormed Red Ribbon HQ...",
+      "vram_sub_spr": 31360,
+      "jp": "タオパイパイを倒した孫悟空は一気に"
+    },
+    {
+      "id": "c01",
+      "start_sec": 3.9,
+      "end_sec": 8.2,
+      "line1": "...and wiped out the entire",
+      "line2": "Red Ribbon Army!",
+      "vram_sub_spr": 31360,
+      "jp": "レッドリボン軍の総本部に突撃、レッドリボン軍を全滅させたの。"
+    }
+  ]
+}

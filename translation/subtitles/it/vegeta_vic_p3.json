@@ -1,0 +1,40 @@
+{
+  "scene": "vegeta_vic_p3",
+  "abs_sec": 16011,
+  "n_sec": 43,
+  "adpcm_sec": 38745,
+  "title": "Saiyan: Victory Ending (Part 3)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Alle strette, Vegeta ha creato",
+      "line2": "una luna piena artificiale e",
+      "jp": "不利になったベジータは人工的に満月を作り出し、"
+    },
+    {
+      "id": "c01",
+      "line1": "si è trasformato in scimmione,",
+      "line2": "riprendendo il vantaggio.",
+      "jp": "大猿に変身し、一気に戦いを有利に展開していく。"
+    },
+    {
+      "id": "c02",
+      "line1": "Ma Yajirobe ha tagliato",
+      "line2": "la coda dello scimmione.",
+      "jp": "だがその時ヤジロベーが大猿の尻尾を切ってしまった。"
+    },
+    {
+      "id": "c03",
+      "line1": "Alla fine, con la Genkidama di",
+      "line2": "Goku e Gohan scimmione,",
+      "jp": "そのために最後は悟空の元気玉と大猿に変身した"
+    },
+    {
+      "id": "c04",
+      "line1": "sono riusciti a fatica a",
+      "line2": "chiudere in parità.",
+      "jp": "悟飯の攻撃でどうにか相打ちに持ち込んだんだ。"
+    }
+  ]
+}

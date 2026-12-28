@@ -1,0 +1,47 @@
+{
+  "scene": "tien2_ev1",
+  "abs_sec": 9675,
+  "n_sec": 23,
+  "adpcm_sec": 26942,
+  "title": "23rd Budokai: Tenshinhan Event 1",
+  "style": "dialogue",
+  "vram_sub_spr": 27840,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 2.3,
+      "end_sec": 5.6,
+      "line1": "You really are incredible,",
+      "line2": "Son...",
+      "vram_sub_spr": 27840,
+      "jp": "孫よ、お前は全く凄いやつだ。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 5.8,
+      "end_sec": 10.6,
+      "line1": "but there's one thing that",
+      "line2": "hasn't changed in three years.",
+      "vram_sub_spr": 27840,
+      "jp": "だがな、たった一つだけお前が3年前とあまり変わっていないものがある。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 12.5,
+      "end_sec": 16.2,
+      "line1": "The single most important",
+      "line2": "thing in a fight...",
+      "vram_sub_spr": 27840,
+      "jp": "それは戦いにとって最も重要なこと。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 17.8,
+      "end_sec": 19.0,
+      "line1": "Speed!",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "スピードだ!"
+    }
+  ]
+}

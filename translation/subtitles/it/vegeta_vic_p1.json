@@ -1,0 +1,34 @@
+{
+  "scene": "vegeta_vic_p1",
+  "abs_sec": 20395,
+  "n_sec": 47,
+  "adpcm_sec": 28283,
+  "title": "Saiyan: Victory Ending (Part 1)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "C-cosa?!",
+      "line2": "",
+      "jp": "な、なに?"
+    },
+    {
+      "id": "c01",
+      "line1": "È identica al mio",
+      "line2": "Gyarikku Ho!",
+      "jp": "俺のギャリック砲とそっくりだー!"
+    },
+    {
+      "id": "c02",
+      "line1": "Per quattro!!",
+      "line2": "",
+      "jp": "4倍だー!!"
+    },
+    {
+      "id": "c03",
+      "line1": "Mi... mi sta respingendo!!",
+      "line2": "",
+      "jp": "お、押されるー!!"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "scene": "opening_intro_p2",
+  "abs_sec": 20011,
+  "adpcm_sec": 43206,
+  "title": "Opening: Intro (Part 2 - Calling Out to Goku)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 8.5,
+      "end_sec": 9.8,
+      "line1": "Goku!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "悟空!"
+    },
+    {
+      "id": "c01",
+      "start_sec": 11.7,
+      "end_sec": 12.8,
+      "line1": "Goku!!",
+      "line2": "",
+      "vram_sub_spr": 9344,
+      "jp": "悟空!"
+    },
+    {
+      "id": "c02",
+      "start_sec": 14.9,
+      "end_sec": 16.0,
+      "line1": "Goku!!",
+      "line2": "",
+      "vram_sub_spr": 26816,
+      "jp": "悟空!"
+    },
+    {
+      "id": "c03",
+      "start_sec": 18.1,
+      "end_sec": 19.2,
+      "line1": "Son...",
+      "line2": "",
+      "vram_sub_spr": 26752,
+      "jp": "孫… [?]"
+    },
+    {
+      "id": "c04",
+      "start_sec": 21.3,
+      "end_sec": 22.4,
+      "line1": "Goku...",
+      "line2": "",
+      "vram_sub_spr": 14528,
+      "jp": "悟空… [?]"
+    },
+    {
+      "id": "c05",
+      "start_sec": 24.5,
+      "end_sec": 25.6,
+      "line1": "Goku...",
+      "line2": "",
+      "vram_sub_spr": 25728,
+      "jp": "悟空… [?]"
+    },
+    {
+      "id": "c06",
+      "start_sec": 27.7,
+      "end_sec": 28.9,
+      "line1": "Kakarot...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "カカロット…"
+    },
+    {
+      "id": "c07",
+      "start_sec": 31.0,
+      "end_sec": 32.1,
+      "line1": "Goku!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "悟空さん。"
+    },
+    {
+      "id": "c08",
+      "start_sec": 34.2,
+      "end_sec": 35.4,
+      "line1": "Dad!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "お父さん。"
+    },
+    {
+      "id": "c09",
+      "start_sec": 37.4,
+      "end_sec": 38.7,
+      "line1": "Goku!!",
+      "line2": "",
+      "vram_sub_spr": 27072,
+      "jp": "悟空さん!"
+    }
+  ]
+}

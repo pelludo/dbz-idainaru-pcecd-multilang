@@ -1,0 +1,83 @@
+{
+  "scene": "namek_ss_goku_vs_freeza_3",
+  "abs_sec": 20779,
+  "n_sec": 59,
+  "adpcm_sec": 29618,
+  "title": "Namek: SS Goku vs Freeza 3",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.8,
+      "end_sec": 2.6,
+      "line1": "How's that?! Serves you right!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "どうだ、ざまあみろ!"
+    },
+    {
+      "id": "c01",
+      "start_sec": 2.9,
+      "end_sec": 7.0,
+      "line1": "As if the likes of you could ever",
+      "line2": "defeat Lord Freeza!",
+      "vram_sub_spr": 31360,
+      "jp": "貴様ごときがこのフリーザ様に勝てるわけがなかったんだ。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 14.9,
+      "end_sec": 19.2,
+      "line1": "You stubborn pest!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "このしつこいくたばりぞこないめ!"
+    },
+    {
+      "id": "c03",
+      "start_sec": 20.1,
+      "end_sec": 22.6,
+      "line1": "Fine then - I'll blow you to bits!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "いいだろう、木端微塵にしてやる。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 23.8,
+      "end_sec": 25.9,
+      "line1": "Just like that Earthling!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "あの地球人のようにだ。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 26.9,
+      "end_sec": 29.0,
+      "line1": "Like that Earthling...?",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "あの地球人のように。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 29.8,
+      "end_sec": 31.2,
+      "line1": "You mean Kuririn...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "クリリンのことか。"
+    },
+    {
+      "id": "c07",
+      "start_sec": 31.5,
+      "end_sec": 35.0,
+      "line1": "You mean Kuririn?!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "クリリンのことかー!!"
+    }
+  ]
+}

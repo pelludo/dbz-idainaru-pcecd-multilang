@@ -1,0 +1,34 @@
+{
+  "scene": "namek_freeza_intro_p3",
+  "abs_sec": 17067,
+  "n_sec": 84,
+  "adpcm_sec": 39412,
+  "title": "Namek: Freeza Intro (Part 3)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Io, Bulma, Freeza... poi",
+      "line2": "",
+      "jp": "俺とブルマたちとフリーザ、そして途中から…"
+    },
+    {
+      "id": "c01",
+      "line1": "Kakarot giunto in astronave:",
+      "line2": "è iniziata la lotta a tre.",
+      "jp": "宇宙船で到着したカカロットも加えての三つどもえのドラゴンボールの奪い合いが始まった。"
+    },
+    {
+      "id": "c02",
+      "line1": "Alleati per forza, io e Kakarot",
+      "line2": "abbiamo battuto i suoi uomini.",
+      "jp": "やむなく手を組んだ俺とカカロットたちは次々とフリーザの部下を撃破していった。"
+    },
+    {
+      "id": "c03",
+      "line1": "Poi finalmente Freeza stesso",
+      "line2": "è entrato in scena.",
+      "jp": "そして、とうとうフリーザ本人が出てきやがった。"
+    }
+  ]
+}

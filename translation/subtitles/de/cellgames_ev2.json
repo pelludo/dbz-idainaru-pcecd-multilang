@@ -1,0 +1,64 @@
+{
+  "scene": "cellgames_ev2",
+  "abs_sec": 21163,
+  "n_sec": 33,
+  "adpcm_sec": 30204,
+  "title": "Cell Games: Goku vs Cell 2",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Nicht schlecht! So viel Spaß",
+      "line2": "hätte ich gar nicht erwartet.",
+      "jp": "やるじゃないか、本当に。ここまで楽しめるとは正直思わなかったぞ。"
+    },
+    {
+      "id": "c01",
+      "line1": "Schade, diesen Kampf durch",
+      "line2": "Ring-out zu beenden.",
+      "jp": "この戦いを場外負けなどで終わらせるのは惜しい。"
+    },
+    {
+      "id": "c02",
+      "line1": "Streichen wir die Ring-out-Regel",
+      "line2": "aus diesem Match.",
+      "jp": "え? 場外負けというのは、ルールから外そう。"
+    },
+    {
+      "id": "c03",
+      "line1": "Was? Was hast du vor?",
+      "line2": "",
+      "jp": "なんだ?何をする気だ?"
+    },
+    {
+      "id": "c04",
+      "line1": "Alle weg vom Ring!!",
+      "line2": "",
+      "jp": "みんな、リングから離れろー!"
+    },
+    {
+      "id": "c05",
+      "line1": "Jetzt ist die ganze Erde",
+      "line2": "unser Ring.",
+      "jp": "これで大地全てがリングになった。"
+    },
+    {
+      "id": "c06",
+      "line1": "Sieg gibt es nur durch",
+      "line2": "Aufgabe oder Tod.",
+      "jp": "勝敗は降参するか、死ぬだけで決まる。"
+    },
+    {
+      "id": "c07",
+      "line1": "Verstehe... Du willst bis",
+      "line2": "zum Äußersten kämpfen.",
+      "jp": "なるほど、とことんやりてえってことか。"
+    },
+    {
+      "id": "c08",
+      "line1": "Nutzen wir also diesen",
+      "line2": "weiten Raum voll aus!",
+      "jp": "さて、さっそく広さを存分に使わせてもらうか。"
+    }
+  ]
+}

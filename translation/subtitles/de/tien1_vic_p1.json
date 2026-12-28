@@ -1,0 +1,39 @@
+{
+  "scene": "tien1_vic_p1",
+  "abs_sec": 8907,
+  "adpcm_sec": 26290,
+  "title": "22nd Budokai: Victory (Part 1)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Ich warne dich.",
+      "line2": "",
+      "jp": "忠告しておく。"
+    },
+    {
+      "id": "c01",
+      "line1": "Trifft dich diese Technik voll,",
+      "line2": "bist selbst du sicher tot.",
+      "jp": "この技をまともに喰らえば、さすがの貴様も間違いなく死ぬ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Ich will dich nicht töten.",
+      "line2": "",
+      "jp": "貴様は殺したくない。"
+    },
+    {
+      "id": "c03",
+      "line1": "Also weich aus! Verstanden?!",
+      "line2": "",
+      "jp": "だからよけろ!いいな!"
+    },
+    {
+      "id": "c04",
+      "line1": "Du musst ausweichen!!",
+      "line2": "",
+      "jp": "避けるんだぞ!"
+    }
+  ]
+}

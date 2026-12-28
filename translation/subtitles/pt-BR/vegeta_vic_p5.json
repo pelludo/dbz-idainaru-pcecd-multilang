@@ -1,0 +1,58 @@
+{
+  "scene": "vegeta_vic_p5",
+  "abs_sec": 16267,
+  "n_sec": 40,
+  "adpcm_sec": 38988,
+  "title": "Saiyan: Victory Ending (Part 5)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Incrível! Os dois eram",
+      "line2": "tão fortes assim!",
+      "jp": "すごいなー!二人ともこんなに強かったんだー!"
+    },
+    {
+      "id": "c01",
+      "line1": "Foi mesmo um combate",
+      "line2": "terrível, não é?",
+      "jp": "本当に凄まじい戦いでしたね。"
+    },
+    {
+      "id": "c02",
+      "line1": "Sim, mas foi graças a você",
+      "line2": "que conseguimos vencer.",
+      "jp": "ああ、だが勝てたのはお前のおかげだ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Ah, que nada...",
+      "line2": "",
+      "jp": "そんなこと。"
+    },
+    {
+      "id": "c04",
+      "line1": "Ei, irmão! Quem é o",
+      "line2": "próximo adversário do papai?",
+      "jp": "ねえねえ兄ちゃん、次のお父さんの相手は誰かな?"
+    },
+    {
+      "id": "c05",
+      "line1": "É óbvio! Alguém",
+      "line2": "ainda mais forte!",
+      "jp": "決まってるよ。もっと強い相手さ。"
+    },
+    {
+      "id": "c06",
+      "line1": "Vamos, rumo à",
+      "line2": "próxima parte da história!",
+      "jp": "さあ、次のステージへ行こうか。"
+    },
+    {
+      "id": "c07",
+      "line1": "Oba!",
+      "line2": "",
+      "jp": "わーい!"
+    }
+  ]
+}

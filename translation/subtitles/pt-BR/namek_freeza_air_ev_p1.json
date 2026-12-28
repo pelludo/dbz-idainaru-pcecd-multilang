@@ -1,0 +1,46 @@
+{
+  "scene": "namek_freeza_air_ev_p1",
+  "abs_sec": 10699,
+  "n_sec": 22,
+  "adpcm_sec": 28505,
+  "title": "Namek: Freeza Air Event (Part 1)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "O senhor é bem teimoso.",
+      "line2": "",
+      "jp": "しつこいやつだね。"
+    },
+    {
+      "id": "c01",
+      "line1": "Estou começando a me irritar.",
+      "line2": "",
+      "jp": "さすがにちょっとムッときたよ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Eu também!",
+      "line2": "",
+      "jp": "オラもだ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Chega de aquecimento.",
+      "line2": "",
+      "jp": "ウォーミングアップはこれぐらいにして"
+    },
+    {
+      "id": "c04",
+      "line1": "Que tal eu levar isto a sério?",
+      "line2": "",
+      "jp": "そろそろその気になろうかな。"
+    },
+    {
+      "id": "c05",
+      "line1": "Eu também!",
+      "line2": "",
+      "jp": "オラもだ。"
+    }
+  ]
+}

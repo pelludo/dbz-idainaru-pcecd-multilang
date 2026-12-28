@@ -1,0 +1,45 @@
+{
+  "scene": "tien1_vic_p3",
+  "abs_sec": 13707,
+  "adpcm_sec": 35423,
+  "title": "22nd Budokai: Victory (Part 3)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Quel combat extraordinaire !",
+      "line2": "",
+      "jp": "すごい戦いじゃった。"
+    },
+    {
+      "id": "c01",
+      "line1": "Après avoir esquivé le Kikoho",
+      "line2": "de Tenshinhan, Goku",
+      "jp": "天津飯の気功砲をかわした悟空が、"
+    },
+    {
+      "id": "c02",
+      "line1": "a lancé un Kamehameha derrière lui",
+      "line2": "",
+      "jp": "まさか後ろにかめはめ波を放って、"
+    },
+    {
+      "id": "c02b",
+      "line1": "pour un retournement splendide...",
+      "line2": "",
+      "jp": "飛んで見事な逆転勝ち"
+    },
+    {
+      "id": "c03",
+      "line1": "c'est ce qu'on a cru, mais",
+      "line2": "la chance n'était pas avec lui.",
+      "jp": "と思ったのだが、ツキがなかったわい。"
+    },
+    {
+      "id": "c04",
+      "line1": "Goku a touché le sol le premier,",
+      "line2": "et Tenshinhan a remporté le titre !",
+      "jp": "先に落下して悟空が負け、天津飯が優勝したのじゃよ。"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "scene": "daimao2_intro_p3",
+  "abs_sec": 14475,
+  "adpcm_sec": 36500,
+  "title": "Daimao: Fight 2 Intro (Part 3)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "¡Acabaré contigo en cinco",
+      "line2": "segundos exactos!",
+      "jp": "たったの5秒で貴様の息の根を止めてやる。"
+    },
+    {
+      "id": "c01",
+      "line1": "¡No moriré antes",
+      "line2": "de aplastarte!",
+      "jp": "おめえをぶっ倒すまで、オラ死なねえぞ!"
+    },
+    {
+      "id": "c02",
+      "line1": "¡Ya pasaron los cinco segundos!",
+      "line2": "",
+      "jp": "とっくに5秒は経ったぞ!"
+    },
+    {
+      "id": "c03",
+      "line1": "¡¡Prepárate!!",
+      "line2": "",
+      "jp": "覚悟はできておるだろうな!"
+    }
+  ]
+}

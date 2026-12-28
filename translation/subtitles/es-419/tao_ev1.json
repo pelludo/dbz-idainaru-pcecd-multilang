@@ -1,0 +1,45 @@
+{
+  "scene": "tao_ev1",
+  "abs_sec": 8523,
+  "adpcm_sec": 25980,
+  "title": "RR Army: Tao Pai Pai Event 1",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "¡Te venceré",
+      "line2": "a mano limpia!",
+      "jp": "おめえは素手で倒すぞ。"
+    },
+    {
+      "id": "c01",
+      "line1": "¿Vencerme a mí, Tao Pai Pai,",
+      "line2": "el mejor asesino del mundo...",
+      "jp": "この世界一の殺し屋、タオパイパイ様を"
+    },
+    {
+      "id": "c02",
+      "line1": "...a mano limpia?!",
+      "line2": "",
+      "jp": "素手で倒してやるだと?"
+    },
+    {
+      "id": "c03",
+      "line1": "¡Sí! A un malvado como tú...",
+      "line2": "",
+      "jp": "そうだ!おめえみてぇな悪い奴は…"
+    },
+    {
+      "id": "c04",
+      "line1": "...¡solo quedaré satisfecho si",
+      "line2": "te derroto con mis propias manos!",
+      "jp": "この手で直接倒さねえと気が済まねえんだ。"
+    },
+    {
+      "id": "c05",
+      "line1": "¡Te burlas de mí!",
+      "line2": "¡¡Te vas a arrepentir!!",
+      "jp": "なめやがって、後悔させてやるぞー。"
+    }
+  ]
+}

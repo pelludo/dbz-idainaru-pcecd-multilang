@@ -1,0 +1,99 @@
+{
+  "scene": "tao_intro_p2",
+  "abs_sec": 12939,
+  "adpcm_sec": 34513,
+  "title": "RR Army: Tao Pai Pai Intro (Part 2 - The Assassin)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Auf der Suche nach Opas",
+      "line2": "4-Sterne-Kugel traf Goku",
+      "jp": "じいちゃんの形見の四星球を探して旅に出た孫くんが出会ったのが"
+    },
+    {
+      "id": "c01",
+      "line1": "auf die schlimmste Armee der",
+      "line2": "Welt: die Red-Ribbon-Armee!",
+      "jp": "世界最強、最悪の軍隊、レッドリボン軍だったのよ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Gegen sie im Kampf um die",
+      "line2": "Dragon Balls dominierte Goku.",
+      "jp": "ドラゴンボールを狙うレッドリボン軍と孫くんの戦いは断然孫くんが優勢だったわ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Also schickte die Armee als",
+      "line2": "letzten Trumpf jemanden los:",
+      "jp": "それでレッドリボン軍が最後の切り札として差し向けてきたのが"
+    },
+    {
+      "id": "c04",
+      "line1": "den besten Killer der Welt:",
+      "line2": "Tao Pai Pai!",
+      "jp": "世界一の殺し屋、タオパイパイだったのよ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Dodonpa!!!",
+      "line2": "",
+      "jp": "どどん波ーッ!!!"
+    },
+    {
+      "id": "c06",
+      "line1": "Gegen Tao Pai Pais Kraft",
+      "line2": "hatte selbst Goku keine Chance.",
+      "jp": "タオパイパイの強さの前に、流石の孫君も負けてしまったの。"
+    },
+    {
+      "id": "c07",
+      "line1": "Goku überlebte knapp und",
+      "line2": "trainierte hart bei Karin,",
+      "jp": "でも、なんとか命が助かった孫くんは、カリン塔でカリン様から"
+    },
+    {
+      "id": "c08",
+      "line1": "auf dem Karinturm, und forderte",
+      "line2": "Tao Pai Pai erneut heraus!",
+      "jp": "猛特訓を受け、再びタオパイパイに戦いを挑んだのよ。"
+    },
+    {
+      "id": "c09",
+      "line1": "Tao Pai Pai war echt",
+      "line2": "so ein starker Gegner?!",
+      "jp": "タオパイパイってそんなに強いやつだったのか。"
+    },
+    {
+      "id": "c10",
+      "line1": "Los, Papa!!",
+      "line2": "",
+      "jp": "お父さん、がんばれー!"
+    },
+    {
+      "id": "c11",
+      "line1": "Gib mir brav die Dragon Balls.",
+      "line2": "",
+      "jp": "おとなしくドラゴンボールを渡せ。"
+    },
+    {
+      "id": "c12",
+      "line1": "Oder willst du diesmal",
+      "line2": "wirklich sterben?",
+      "jp": "それとも今度こそ本当に死にたいか?"
+    },
+    {
+      "id": "c13",
+      "line1": "Die geb ich dir niemals!",
+      "line2": "",
+      "jp": "オラは渡さねえぞ! おめえなんかに"
+    },
+    {
+      "id": "c14",
+      "line1": "Gegen dich verlier ich nicht mehr!",
+      "line2": "",
+      "jp": "もうやらねえかんな。"
+    }
+  ]
+}

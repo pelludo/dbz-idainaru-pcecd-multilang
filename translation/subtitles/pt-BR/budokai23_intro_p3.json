@@ -1,0 +1,88 @@
+{
+  "scene": "budokai23_intro_p3",
+  "abs_sec": 14987,
+  "n_sec": 115,
+  "adpcm_sec": 37276,
+  "title": "23rd Budokai: Intro (Part 3)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Ei!",
+      "line2": "",
+      "jp": "おーい! [?]"
+    },
+    {
+      "id": "c01",
+      "line1": "Oi, pessoal! Vocês parecem",
+      "line2": "estar em ótima forma!",
+      "jp": "よーみんな、元気そうだなぁ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Pronto, agora estão todos aqui.",
+      "line2": "",
+      "jp": "これでみんな揃ったな。"
+    },
+    {
+      "id": "c03",
+      "line1": "Goku e os outros passaram fácil",
+      "line2": "pelas eliminatórias",
+      "jp": "悟空さたちは軽く予選を勝ち抜いて"
+    },
+    {
+      "id": "c04",
+      "line1": "e entraram na fase final",
+      "line2": "do Tenkaichi Budokai.",
+      "jp": "天下一武道会本選に突入しただ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Na primeira luta, Tenshinhan",
+      "line2": "enfrentou seu inimigo jurado",
+      "jp": "第1試合は天津飯が因縁の相手。"
+    },
+    {
+      "id": "c06",
+      "line1": "e derrotou Tao Pai Pai",
+      "line2": "com um só golpe.",
+      "jp": "タオパイパイを一撃で倒しただ。"
+    },
+    {
+      "id": "c07",
+      "line1": "É a mamãe!",
+      "line2": "",
+      "jp": "お母さんだ!"
+    },
+    {
+      "id": "c08",
+      "line1": "Foi nessa luta que o Goku e eu",
+      "line2": "prometemos nos casar!",
+      "jp": "悟空さんとオラが結婚したのもこの試合だった。"
+    },
+    {
+      "id": "c09",
+      "line1": "Só de lembrar, meu coração",
+      "line2": "ainda bate forte!",
+      "jp": "今思い出しても胸がときめくべ。"
+    },
+    {
+      "id": "c10",
+      "line1": "É bem a cara do papai e da mamãe!",
+      "line2": "",
+      "jp": "お父さんとお母さんらしいや。"
+    },
+    {
+      "id": "c11",
+      "line1": "Ma Junior venceu a terceira luta,",
+      "line2": "e Shen - Kami-sama - a quarta.",
+      "jp": "第3試合はマジュニアが、第4試合は神様が乗り移ったシェンが勝って。"
+    },
+    {
+      "id": "c12",
+      "line1": "E enfim, a luta entre Goku",
+      "line2": "e Tenshinhan começou!",
+      "jp": "いよいよ悟空さと天津飯の戦いが始まったんだ。"
+    }
+  ]
+}

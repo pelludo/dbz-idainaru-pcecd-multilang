@@ -1,0 +1,164 @@
+{
+  "scene": "budokai23_vic",
+  "abs_sec": 15499,
+  "n_sec": 123,
+  "adpcm_sec": 37830,
+  "title": "23rd Budokai: Victory Ending",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 3.8,
+      "end_sec": 5.4,
+      "line1": "It's your...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "おめーの…"
+    },
+    {
+      "id": "c01",
+      "start_sec": 5.7,
+      "end_sec": 7.6,
+      "line1": "loss!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "負けだー!!"
+    },
+    {
+      "id": "c02",
+      "start_sec": 15.1,
+      "end_sec": 16.8,
+      "line1": "Hey, ref...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "審判のおっちゃん。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 17.2,
+      "end_sec": 20.6,
+      "line1": "He fell out of bounds,",
+      "line2": "didn't he...?",
+      "vram_sub_spr": 31360,
+      "jp": "あ、あいつ、場外に落ちただろう。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 21.0,
+      "end_sec": 25.3,
+      "line1": "That means I won, right...?",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "試合さ…オラ、勝ったよな。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 26.2,
+      "end_sec": 32.2,
+      "line1": "Son Goku wins the",
+      "line2": "Tenkaichi Budokai!!",
+      "vram_sub_spr": 31360,
+      "jp": "孫選手の勝ちです!孫悟空選手、天下一武道会優勝!"
+    },
+    {
+      "id": "c06",
+      "start_sec": 33.8,
+      "end_sec": 36.0,
+      "line1": "Here's a Senzu! Eat up!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "仙豆だがね! ほら、食え!"
+    },
+    {
+      "id": "c07",
+      "start_sec": 40.1,
+      "end_sec": 44.1,
+      "line1": "I did it! I won the",
+      "line2": "Tenkaichi Budokai!!",
+      "vram_sub_spr": 31360,
+      "jp": "やったー!天下一武道会に優勝したぞー!"
+    },
+    {
+      "id": "c08",
+      "start_sec": 44.4,
+      "end_sec": 47.5,
+      "line1": "Hooray! Hooray!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "バンザーイ! バンザーイ!"
+    },
+    {
+      "id": "c09",
+      "start_sec": 48.0,
+      "end_sec": 51.1,
+      "line1": "Thus Goku saved the world",
+      "line2": "from crisis once again.",
+      "vram_sub_spr": 31360,
+      "jp": "こうして悟空さんは再び世界の危機を救っただ。"
+    },
+    {
+      "id": "c10",
+      "start_sec": 51.4,
+      "end_sec": 54.3,
+      "line1": "He turned down Kami-sama's",
+      "line2": "offer to be his successor,",
+      "vram_sub_spr": 31360,
+      "jp": "そして後を継げという神様の誘いを断って"
+    },
+    {
+      "id": "c11",
+      "start_sec": 54.5,
+      "end_sec": 58.0,
+      "line1": "and flew off with me on",
+      "line2": "a sweet honeymoon!",
+      "vram_sub_spr": 31360,
+      "jp": "オラと共に甘いハネムーンへと飛び立っただ。"
+    },
+    {
+      "id": "c12",
+      "start_sec": 62.0,
+      "end_sec": 64.6,
+      "line1": "Dad is so cool!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "お父さん、かっこいい。"
+    },
+    {
+      "id": "c13",
+      "start_sec": 65.3,
+      "end_sec": 68.8,
+      "line1": "Yeah, I never get tired",
+      "line2": "of watching him!",
+      "vram_sub_spr": 31360,
+      "jp": "だな、何度見てもうっとりするな。"
+    },
+    {
+      "id": "c14",
+      "start_sec": 69.7,
+      "end_sec": 73.1,
+      "line1": "Piccolo-san fought",
+      "line2": "amazingly well too.",
+      "vram_sub_spr": 31360,
+      "jp": "でもピッコロさんもお見事な戦いぶりでしたよ。"
+    },
+    {
+      "id": "c15",
+      "start_sec": 73.3,
+      "end_sec": 76.4,
+      "line1": "Hey, big bro, hurry up",
+      "line2": "to the next one!",
+      "vram_sub_spr": 31360,
+      "jp": "ねえねえ兄ちゃん、急いで次へ行こうよ。"
+    },
+    {
+      "id": "c16",
+      "start_sec": 77.0,
+      "end_sec": 80.9,
+      "line1": "All right! Onward to the",
+      "line2": "next story! Let's go!",
+      "vram_sub_spr": 31360,
+      "jp": "よし、ますます盛り上がる。次のステージへゴー!"
+    }
+  ]
+}

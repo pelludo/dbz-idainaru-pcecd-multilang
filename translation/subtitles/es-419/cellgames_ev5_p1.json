@@ -1,0 +1,64 @@
+{
+  "scene": "cellgames_ev5_p1",
+  "abs_sec": 21419,
+  "n_sec": 85,
+  "adpcm_sec": 30802,
+  "title": "Cell Games: Gohan vs Cell 2 (Part 1)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Mocoso terco.",
+      "line2": "",
+      "jp": "強情な奴だ。"
+    },
+    {
+      "id": "c01",
+      "line1": "Tu propio dolor no basta",
+      "line2": "para despertar tu ira.",
+      "jp": "どうやら自分の痛みだけでは怒りが湧いてこんらしいな。"
+    },
+    {
+      "id": "c02",
+      "line1": "Iré entonces a hacerles",
+      "line2": "una visita a tus amigos.",
+      "jp": "では、お前の仲間たちに相談してみるとするか。"
+    },
+    {
+      "id": "c03",
+      "line1": "¡¡Detente!!",
+      "line2": "",
+      "jp": "やめろー!"
+    },
+    {
+      "id": "c04",
+      "line1": "Para hacerme enojar, Cell",
+      "line2": "atacó a papá y al Sr. Kuririn.",
+      "jp": "僕を怒らせるために、セルはお父さんやクリリンさんたちに襲いかかった。"
+    },
+    {
+      "id": "c05",
+      "line1": "Los Cell Juniors que creó",
+      "line2": "tenían una fuerza aterradora.",
+      "jp": "セルが作り出したセルジュニアは、その小さな体から考えられないくらい強力な化け物だった。"
+    },
+    {
+      "id": "c06",
+      "line1": "Ni papá ni el Sr. Vegeta en",
+      "line2": "Super Saiyan podían hacer nada.",
+      "jp": "スーパーサイヤ人になったお父さんやベジータさんでさえ歯が立たなかった。"
+    },
+    {
+      "id": "c07",
+      "line1": "Sin saber liberar mi poder,",
+      "line2": "los veía sufrir,",
+      "jp": "どうやって力を解放したらいいのかわからない僕は、みんなが苦しむ顔を見ながら、"
+    },
+    {
+      "id": "c08",
+      "line1": "totalmente impotente.",
+      "line2": "",
+      "jp": "どうすることもできなかった。"
+    }
+  ]
+}

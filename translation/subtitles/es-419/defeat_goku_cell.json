@@ -1,0 +1,28 @@
+{
+  "scene": "defeat_goku_cell",
+  "abs_sec": 19499,
+  "n_sec": 53,
+  "adpcm_sec": 42838,
+  "title": "Defeat: Goku vs Cell",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "¿Eso es todo? Me decepciona,",
+      "line2": "Son Goku. ¡Perezca con la Tierra!",
+      "jp": "この程度か。失望したぞ、孫悟空。この星ごと滅びるがいい。"
+    },
+    {
+      "id": "c01",
+      "line1": "Papá perdió...",
+      "line2": "",
+      "jp": "お父さん負けちゃった。"
+    },
+    {
+      "id": "c02",
+      "line1": "Es la última batalla.",
+      "line2": "¡Resiste!",
+      "jp": "これが最後の戦いだ。頑張れ!"
+    }
+  ]
+}

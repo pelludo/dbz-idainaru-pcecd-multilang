@@ -1,0 +1,46 @@
+{
+  "scene": "opening_intro_p3",
+  "abs_sec": 20139,
+  "adpcm_sec": 43475,
+  "title": "Opening: Intro (Part 3 - The Legend of Son Goku)",
+  "style": "dialogue",
+  "vram_sub_spr": 29824,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 24.1,
+      "end_sec": 28.0,
+      "line1": "Wildly full of energy,",
+      "line2": "and unbelievably strong.",
+      "vram_sub_spr": 29824,
+      "jp": "ハチャメチャに元気で、めちゃくちゃに強いやつ。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 29.3,
+      "end_sec": 32.5,
+      "line1": "He saved the Earth from",
+      "line2": "countless deadly crises...",
+      "vram_sub_spr": 27712,
+      "jp": "数々の大ピンチから地球を救った。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 33.1,
+      "end_sec": 35.9,
+      "line1": "The greatest man",
+      "line2": "in all the world...",
+      "vram_sub_spr": 24704,
+      "jp": "この世で一番すごい男。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 36.3,
+      "end_sec": 38.2,
+      "line1": "Son Goku!",
+      "line2": "",
+      "vram_sub_spr": 24704,
+      "jp": "孫悟空"
+    }
+  ]
+}

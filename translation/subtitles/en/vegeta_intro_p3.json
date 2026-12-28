@@ -1,0 +1,137 @@
+{
+  "scene": "vegeta_intro_p3",
+  "abs_sec": 15883,
+  "adpcm_sec": 38493,
+  "title": "Saiyan: Vegeta Intro (Part 3)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 2.7,
+      "end_sec": 6.6,
+      "line1": "Just then, Son - trained by",
+      "line2": "Kaio-sama in the afterlife -",
+      "vram_sub_spr": 31360,
+      "jp": "その時、あの世の界王様のもとで修行してきた孫が"
+    },
+    {
+      "id": "c01",
+      "start_sec": 7.2,
+      "end_sec": 8.9,
+      "line1": "made it back just in time,",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "間一髪で戻ってきて、"
+    },
+    {
+      "id": "c02",
+      "start_sec": 9.2,
+      "end_sec": 12.1,
+      "line1": "crushed Nappa with",
+      "line2": "overwhelming power,",
+      "vram_sub_spr": 31360,
+      "jp": "圧倒的パワーでナッパを破り、"
+    },
+    {
+      "id": "c03",
+      "start_sec": 12.6,
+      "end_sec": 16.7,
+      "line1": "and began his fight with",
+      "line2": "Vegeta, prince of the Saiyans.",
+      "vram_sub_spr": 31360,
+      "jp": "サイヤ人の王子であるベジータとの戦いが始まった。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 19.3,
+      "end_sec": 22.8,
+      "line1": "There shouldn't be any people",
+      "line2": "or animals around here.",
+      "vram_sub_spr": 31360,
+      "jp": "この辺りなら、人も動物もいねえだろ。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 24.2,
+      "end_sec": 28.2,
+      "line1": "I see... So you chose this",
+      "line2": "place as your grave.",
+      "vram_sub_spr": 31360,
+      "jp": "なるほど。ここを貴様の墓場に選んだわけだ。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 29.2,
+      "end_sec": 30.6,
+      "line1": "Be honored!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "喜ぶがいい。"
+    },
+    {
+      "id": "c07",
+      "start_sec": 30.8,
+      "end_sec": 35.8,
+      "line1": "A low-class warrior like you",
+      "line2": "gets to face a super elite!",
+      "vram_sub_spr": 31360,
+      "jp": "貴様のような下級戦士が超エリートに遊んでもらえるんだからな。"
+    },
+    {
+      "id": "c08",
+      "start_sec": 37.7,
+      "end_sec": 41.3,
+      "line1": "Saiyans are tested at birth",
+      "line2": "for their warrior potential.",
+      "vram_sub_spr": 31360,
+      "jp": "サイヤ人は生まれてすぐ戦士の素質を検査される。"
+    },
+    {
+      "id": "c09",
+      "start_sec": 41.6,
+      "end_sec": 47.8,
+      "line1": "Low-scoring trash like you",
+      "line2": "gets sent to weak planets.",
+      "vram_sub_spr": 31360,
+      "jp": "その時の数値が低いクズ野郎が、貴様のように大した敵のいない星へ送り込まれるのだ。"
+    },
+    {
+      "id": "c10",
+      "start_sec": 48.6,
+      "end_sec": 51.5,
+      "line1": "That's how I got to come",
+      "line2": "to Earth, though.",
+      "vram_sub_spr": 31360,
+      "jp": "そのおかげで、オラはこの地球に来れたんだ。"
+    },
+    {
+      "id": "c11",
+      "start_sec": 51.9,
+      "end_sec": 57.0,
+      "line1": "Besides, even a dropout can",
+      "line2": "surpass an elite with hard work!",
+      "vram_sub_spr": 31360,
+      "jp": "それによ、落ちこぼれだって必死で努力すりゃ、エリートを超えることがあるかもよ。"
+    },
+    {
+      "id": "c12",
+      "start_sec": 57.4,
+      "end_sec": 58.7,
+      "line1": "What a funny joke.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "面白い冗談だ。"
+    },
+    {
+      "id": "c13",
+      "start_sec": 58.9,
+      "end_sec": 63.1,
+      "line1": "Then I'll show you a wall",
+      "line2": "effort alone can never break!",
+      "vram_sub_spr": 31360,
+      "jp": "では努力だけではどうやっても越えられぬ壁を見せてやろう!"
+    }
+  ],
+  "n_sec": 88
+}

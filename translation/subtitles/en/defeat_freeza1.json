@@ -1,0 +1,20 @@
+{
+  "scene": "defeat_freeza1",
+  "abs_sec": 17835,
+  "n_sec": 43,
+  "adpcm_sec": 42680,
+  "title": "Defeat: Freeza 1",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 6.8,
+      "end_sec": 9.9,
+      "line1": "Well, that was quite fun.",
+      "line2": "Goodbye now.",
+      "vram_sub_spr": 31360,
+      "jp": "まあ結構面白かったよ。じゃあさよならだね。"
+    }
+  ]
+}

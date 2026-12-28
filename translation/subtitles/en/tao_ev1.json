@@ -1,0 +1,64 @@
+{
+  "scene": "tao_ev1",
+  "abs_sec": 8523,
+  "adpcm_sec": 25980,
+  "title": "RR Army: Tao Pai Pai Event 1",
+  "style": "dialogue",
+  "vram_sub_spr": 23552,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 2.8,
+      "end_sec": 5.2,
+      "line1": "I'm gonna beat you",
+      "line2": "with my bare hands!",
+      "vram_sub_spr": 23552,
+      "jp": "おめえは素手で倒すぞ。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 6.4,
+      "end_sec": 9.4,
+      "line1": "Beat me, the world's greatest",
+      "line2": "assassin, Tao Pai Pai...",
+      "vram_sub_spr": 23552,
+      "jp": "この世界一の殺し屋、タオパイパイ様を"
+    },
+    {
+      "id": "c02",
+      "start_sec": 9.5,
+      "end_sec": 11.8,
+      "line1": "...with your bare hands?!",
+      "line2": "",
+      "vram_sub_spr": 23552,
+      "jp": "素手で倒してやるだと?"
+    },
+    {
+      "id": "c03",
+      "start_sec": 12.8,
+      "end_sec": 15.6,
+      "line1": "That's right! With a bad guy",
+      "line2": "like you...",
+      "vram_sub_spr": 23552,
+      "jp": "そうだ!おめえみてぇな悪い奴は…"
+    },
+    {
+      "id": "c04",
+      "start_sec": 15.7,
+      "end_sec": 18.8,
+      "line1": "...I won't be satisfied unless",
+      "line2": "I beat you with my own hands!",
+      "vram_sub_spr": 23552,
+      "jp": "この手で直接倒さねえと気が済まねえんだ。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 20.0,
+      "end_sec": 23.8,
+      "line1": "How dare you mock me!",
+      "line2": "I'll make you regret that!!",
+      "vram_sub_spr": 23552,
+      "jp": "なめやがって、後悔させてやるぞー。"
+    }
+  ]
+}

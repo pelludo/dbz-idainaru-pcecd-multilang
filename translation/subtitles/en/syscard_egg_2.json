@@ -1,0 +1,29 @@
+{
+  "scene": "syscard_egg_2",
+  "abs_sec": 44260,
+  "n_sec": 16,
+  "adpcm_sec": 44082,
+  "title": "Wrong SysCard Egg #3 (Freeza)",
+  "style": "dialogue",
+  "vram_sub_spr": 31744,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.7,
+      "end_sec": 4.7,
+      "line1": "Ohohoho! How foolish",
+      "line2": "of you, indeed.",
+      "vram_sub_spr": 31744,
+      "jp": "ほほほほほほ、おバカさんですね。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 5.3,
+      "end_sec": 7.1,
+      "line1": "Swap out your System Card",
+      "line2": "at once!",
+      "vram_sub_spr": 31744,
+      "jp": "今すぐカードを取り替えなさい。"
+    }
+  ]
+}

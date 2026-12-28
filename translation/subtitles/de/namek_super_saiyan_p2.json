@@ -1,0 +1,52 @@
+{
+  "scene": "namek_super_saiyan_p2",
+  "abs_sec": 17451,
+  "n_sec": 113,
+  "adpcm_sec": 39981,
+  "title": "Namek: Super Saiyan! (Part 2)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "V-Verdammt!",
+      "line2": "",
+      "jp": "ち、しまった!"
+    },
+    {
+      "id": "c01",
+      "line1": "W-Wahnsinn!",
+      "line2": "",
+      "jp": "す、すっげー!"
+    },
+    {
+      "id": "c02",
+      "line1": "Geschafft! Geschafft!!",
+      "line2": "",
+      "jp": "やったー!やったー!"
+    },
+    {
+      "id": "c03",
+      "line1": "Doch der Kampf war",
+      "line2": "noch nicht vorbei.",
+      "jp": "だが、勝負はついちゃいなかった。"
+    },
+    {
+      "id": "c04",
+      "line1": "Rasend um seinen toten Freund,",
+      "line2": "wurde Kakarot Super-Saiyajin.",
+      "jp": "仲間を殺されたカカロットの野郎は、ついに心底怒って伝説のスーパーサイヤ人…"
+    },
+    {
+      "id": "c05",
+      "line1": "Auf dem berstenden Namek",
+      "line2": "begann der letzte Kampf.",
+      "jp": "そして爆発寸前のナメック星を舞台に最後の大決戦が始まった。"
+    },
+    {
+      "id": "c06",
+      "line1": "Goku!!",
+      "line2": "",
+      "jp": "悟空ー!"
+    }
+  ]
+}

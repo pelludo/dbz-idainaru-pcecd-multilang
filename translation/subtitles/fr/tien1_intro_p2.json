@@ -1,0 +1,45 @@
+{
+  "scene": "tien1_intro_p2",
+  "abs_sec": 13579,
+  "adpcm_sec": 35305,
+  "title": "22nd Budokai: Story Intro (Part 2)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Mon brillant disciple Goku,",
+      "line2": "",
+      "jp": "偉大なわしの弟子の悟空と、"
+    },
+    {
+      "id": "c01",
+      "line1": "et Tenshinhan, disciple de Tsurusennin,",
+      "line2": "le grand frère de Tao Pai Pai,",
+      "jp": "タオパイパイの兄の鶴仙人の弟子である天津飯が、"
+    },
+    {
+      "id": "c02",
+      "line1": "ont écrasé tous leurs adversaires",
+      "line2": "avec une force écrasante",
+      "jp": "圧倒的な力で勝ち上がり!"
+    },
+    {
+      "id": "c03",
+      "line1": "pour s'affronter en finale",
+      "line2": "pour le titre de champion !",
+      "jp": "優勝を争うことになったのじゃ。"
+    },
+    {
+      "id": "c04",
+      "line1": "Tu es un adversaire à ma hauteur.",
+      "line2": "",
+      "jp": "相手にとって不足はねえ。"
+    },
+    {
+      "id": "c05",
+      "line1": "On dirait que ce combat va être",
+      "line2": "un peu amusant !",
+      "jp": "少しは楽しい勝負ができそうだぜ。"
+    }
+  ]
+}

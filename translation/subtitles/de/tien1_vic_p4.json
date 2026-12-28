@@ -1,0 +1,99 @@
+{
+  "scene": "tien1_vic_p4",
+  "abs_sec": 13835,
+  "adpcm_sec": 35527,
+  "title": "22nd Budokai: Victory (Part 4)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Aber Papa und Herr Tenshinhan",
+      "line2": "waren beide bewundernswert!",
+      "jp": "でも、父さんも天津飯さんも立派です。"
+    },
+    {
+      "id": "c01",
+      "line1": "Voll cool!",
+      "line2": "",
+      "jp": "かっこいいー!"
+    },
+    {
+      "id": "c02",
+      "line1": "Danach erkannten beide",
+      "line2": "die Stärke des anderen an",
+      "jp": "この後お二人はお互いに実力を認め合って"
+    },
+    {
+      "id": "c03",
+      "line1": "und wurden Verbündete.",
+      "line2": "",
+      "jp": "共に戦う仲間となったのじゃ。"
+    },
+    {
+      "id": "c04",
+      "line1": "Wo Herr Tenshinhan wohl",
+      "line2": "gerade sein mag...",
+      "jp": "今頃どこにいるんだろうな、天津飯さん。"
+    },
+    {
+      "id": "c05",
+      "line1": "Mach dir keine Sorgen. Wer",
+      "line2": "den Weg der Kampfkunst geht,",
+      "jp": "なあに、共に武道の道を歩んでいれば"
+    },
+    {
+      "id": "c06",
+      "line1": "wird sich eines Tages wiedersehen.",
+      "line2": "",
+      "jp": "また会える時も来るじゃろって。"
+    },
+    {
+      "id": "c07",
+      "line1": "Ja, Sie haben recht!",
+      "line2": "",
+      "jp": "そうですね。"
+    },
+    {
+      "id": "c08",
+      "line1": "Huch, ist es schon so spät!",
+      "line2": "",
+      "jp": "おーっとっとっと、もうこんな時間か。"
+    },
+    {
+      "id": "c09",
+      "line1": "Schnell heim, ich muss mein",
+      "line2": "Video mit hübschen Mädels sehen!",
+      "jp": "早く帰ってピチピチギャルのビデオを見ねばのう。"
+    },
+    {
+      "id": "c10",
+      "line1": "Hübsche Mädels! Ich warte im",
+      "line2": "Kame House auf euch!",
+      "jp": "ピチピチギャルのみんな! わしゃカメハウスにおるでのう。"
+    },
+    {
+      "id": "c11",
+      "line1": "Ihr seid immer willkommen!!",
+      "line2": "",
+      "jp": "いつでも大歓迎じゃぞー!"
+    },
+    {
+      "id": "c12",
+      "line1": "Er ist munter wie eh und je...",
+      "line2": "",
+      "jp": "相変わらず、元気だなあ。"
+    },
+    {
+      "id": "c13",
+      "line1": "Hey, los! Weiter zur nächsten",
+      "line2": "Geschichte, komm!",
+      "jp": "ねえねえ、次に行こうよ、次に。"
+    },
+    {
+      "id": "c14",
+      "line1": "Auf zur nächsten Geschichte!",
+      "line2": "Ein heißer Kampf wartet auf dich!",
+      "jp": "さあ、次のステージだ。さらに熱い戦いが君を待ってるぞ。"
+    }
+  ]
+}

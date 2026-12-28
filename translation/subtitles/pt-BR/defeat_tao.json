@@ -1,0 +1,40 @@
+{
+  "scene": "defeat_tao",
+  "abs_sec": 11787,
+  "n_sec": 45,
+  "adpcm_sec": 42071,
+  "title": "Defeat: Tao Pai Pai",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Pirralho, é hora de dormir.",
+      "line2": "",
+      "jp": "ガキが、お休みの時間だぞ。"
+    },
+    {
+      "id": "c01",
+      "line1": "Dodonpa!!",
+      "line2": "",
+      "jp": "どどん波ー!"
+    },
+    {
+      "id": "c02",
+      "line1": "Papai... Nós perdemos...",
+      "line2": "",
+      "jp": "お父さん、負けちゃったよ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Mas a luta está só começando.",
+      "line2": "",
+      "jp": "でもまだ戦いはこれからだ。"
+    },
+    {
+      "id": "c04",
+      "line1": "Aguente firme e tente de novo!",
+      "line2": "",
+      "jp": "頑張ってまた挑戦してくれよ。"
+    }
+  ]
+}

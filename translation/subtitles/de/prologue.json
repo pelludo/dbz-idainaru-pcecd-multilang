@@ -1,0 +1,123 @@
+{
+  "scene": "prologue",
+  "abs_sec": 12683,
+  "adpcm_sec": 34063,
+  "title": "Prologue: Tale of the Greatest Hero",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Das unverzeihliche Böse",
+      "line2": "auf dieser Welt...",
+      "jp": "この世にはびこる許せぬ悪を"
+    },
+    {
+      "id": "c01",
+      "line1": "...fege ich im Handumdrehen",
+      "line2": "einfach weg!",
+      "jp": "ちょちょいのちょいと退治する!"
+    },
+    {
+      "id": "c02",
+      "line1": "Kämpfer der Gerechtigkeit,",
+      "line2": "Great Saiyaman...",
+      "jp": "正義の戦士、グレートサイヤマン!"
+    },
+    {
+      "id": "c03",
+      "line1": "...ist da!",
+      "line2": "",
+      "jp": "ここに誕生!"
+    },
+    {
+      "id": "c04",
+      "line1": "Boah, voll cool!!",
+      "line2": "",
+      "jp": "わー、かっこいいー!"
+    },
+    {
+      "id": "c05",
+      "line1": "Ja, das sitzt perfekt!",
+      "line2": "",
+      "jp": "うん、これならばっちりだ。"
+    },
+    {
+      "id": "c06",
+      "line1": "Na, Goten, meine neue Pose?",
+      "line2": "Ziemlich cool, oder?",
+      "jp": "どうだ悟天、新しいキメポーズ。かっこいいだろ?"
+    },
+    {
+      "id": "c07",
+      "line1": "Super cool!",
+      "line2": "",
+      "jp": "すごくかっこいい。"
+    },
+    {
+      "id": "c08",
+      "line1": "Du bist echt der Stärkste und",
+      "line2": "Coolste, großer Bruder!",
+      "jp": "やっぱり世界一強くてかっこいいのは兄ちゃんだね。"
+    },
+    {
+      "id": "c09",
+      "line1": "Nein, der Stärkste und Coolste",
+      "line2": "ist jemand anderes.",
+      "jp": "違うよ。一番強くてかっこいい人は他にいるんだ。"
+    },
+    {
+      "id": "c10",
+      "line1": "Hm? Wer denn?",
+      "line2": "",
+      "jp": "ん?誰なの?"
+    },
+    {
+      "id": "c11",
+      "line1": "Unser Papa!",
+      "line2": "",
+      "jp": "僕らの父さんさ。"
+    },
+    {
+      "id": "c12",
+      "line1": "Hm? Papa...?",
+      "line2": "",
+      "jp": "ん?お父さん?"
+    },
+    {
+      "id": "c13",
+      "line1": "Aber... ich weiß doch gar",
+      "line2": "nichts über Papa...",
+      "jp": "だって僕お父さんのこと全然知らないもん。"
+    },
+    {
+      "id": "c14",
+      "line1": "Stimmt... Dann erzähl ich dir",
+      "line2": "alles über ihn, Goten!",
+      "jp": "そうか。だったら父さんのこと全部悟天に教えてやるぞ。"
+    },
+    {
+      "id": "c15",
+      "line1": "Echt?! Juhu!",
+      "line2": "",
+      "jp": "え、ほんと?わーい!"
+    },
+    {
+      "id": "c16",
+      "line1": "Los geht's!",
+      "line2": "",
+      "jp": "よし!"
+    },
+    {
+      "id": "c17",
+      "line1": "Fangen wir gleich an,",
+      "line2": "Goten!",
+      "jp": "さっそく始めるぞ! 悟天!"
+    },
+    {
+      "id": "c18",
+      "line1": "Ja!",
+      "line2": "",
+      "jp": "うん!"
+    }
+  ]
+}

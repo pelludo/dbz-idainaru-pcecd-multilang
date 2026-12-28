@@ -1,0 +1,112 @@
+{
+  "scene": "piccolojr_ev1",
+  "abs_sec": 9931,
+  "n_sec": 119,
+  "adpcm_sec": 27332,
+  "title": "23rd: Piccolo Jr Event 1",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "M-Maldito!",
+      "line2": "",
+      "jp": "お、おのれい!"
+    },
+    {
+      "id": "c01",
+      "line1": "Ousar me fazer sentir medo,",
+      "line2": "nem que seja por um instante!",
+      "jp": "この俺様に一瞬とはいえ、恐怖を与えおったら!"
+    },
+    {
+      "id": "c02",
+      "line1": "Incrível! E era o meu",
+      "line2": "Super Kamehameha especial!",
+      "jp": "さすがだな。とっておきの超かめはめ波だったのによ!"
+    },
+    {
+      "id": "c03",
+      "line1": "Imperdoável! Vou te fazer",
+      "line2": "em pedaços!",
+      "jp": "許せんぞ!バラバラにしてやる!"
+    },
+    {
+      "id": "c04",
+      "line1": "Que ataque incrível de",
+      "line2": "Son!",
+      "jp": "ものすごい孫選手の攻撃でした。"
+    },
+    {
+      "id": "c05",
+      "line1": "Mas Ma Junior sobreviveu,",
+      "line2": "é inacreditável!",
+      "jp": "しかしマジュニア選手、信じられないことにこれをこらえました。"
+    },
+    {
+      "id": "c06",
+      "line1": "Só as roupas dele estão",
+      "line2": "em trapos... Ué?",
+      "jp": "服がボロボロになっただけで、あ、あれ?"
+    },
+    {
+      "id": "c07",
+      "line1": "Espere, já vi esse rosto",
+      "line2": "em algum lugar...",
+      "jp": "はて、どこかで…"
+    },
+    {
+      "id": "c08",
+      "line1": "Ele parece com",
+      "line2": "Piccolo Daimao!",
+      "jp": "似てるわ、ピッコロ大魔王に。"
+    },
+    {
+      "id": "c09",
+      "line1": "Piccolo Daimao... é verdade,",
+      "line2": "é a cara dele!",
+      "jp": "ピッコロ大魔王、そっくりだ。"
+    },
+    {
+      "id": "c10",
+      "line1": "É claro que sim!",
+      "line2": "",
+      "jp": "似てて当たり前だ!"
+    },
+    {
+      "id": "c11",
+      "line1": "Eu sou a reencarnação",
+      "line2": "de Piccolo Daimao!",
+      "jp": "この俺はピッコロ大魔王の生まれ変わりだ!"
+    },
+    {
+      "id": "c12",
+      "line1": "Piccolo ficou gigante para",
+      "line2": "atacar Goku,",
+      "jp": "ピッコロは巨大化して悟空さに襲いかかっただ。"
+    },
+    {
+      "id": "c13",
+      "line1": "mas isso não surtiu efeito",
+      "line2": "nenhum em Goku!",
+      "jp": "けどそんなもん悟空さんには通用しなかっただ。"
+    },
+    {
+      "id": "c14",
+      "line1": "Goku até o provocou para que",
+      "line2": "ficasse ainda maior,",
+      "jp": "それどころか悟空さはピッコロを挑発してさらに巨大化させて"
+    },
+    {
+      "id": "c15",
+      "line1": "saltou dentro da boca dele",
+      "line2": "e salvou Kami-sama!",
+      "jp": "ピッコロの口から体の中に飛び込んだんだ。そんで神様を助け出しただ。"
+    },
+    {
+      "id": "c16",
+      "line1": "Com Kami-sama salvo, Goku",
+      "line2": "desafiou Piccolo sem reservas!",
+      "jp": "神様を助けて憂いのなくなった悟空さはピッコロに勝負を挑んだ。"
+    }
+  ]
+}

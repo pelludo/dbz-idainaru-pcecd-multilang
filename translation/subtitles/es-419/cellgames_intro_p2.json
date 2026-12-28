@@ -1,0 +1,154 @@
+{
+  "scene": "cellgames_intro_p2",
+  "abs_sec": 18219,
+  "n_sec": 115,
+  "adpcm_sec": 40591,
+  "title": "Cell Games: Story Intro (Part 2)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Al fin la batalla final.",
+      "line2": "",
+      "jp": "とうとう最後のステージ。"
+    },
+    {
+      "id": "c01",
+      "line1": "El enemigo es el peor androide",
+      "line2": "de toda la historia,",
+      "jp": "相手は史上最強、最悪の人造人間。"
+    },
+    {
+      "id": "c02",
+      "line1": "Cell perfecto.",
+      "line2": "",
+      "jp": "完全体セルだ。"
+    },
+    {
+      "id": "c03",
+      "line1": "¡Qué emoción ver esto, Gohan!",
+      "line2": "",
+      "jp": "ドキドキするなぁ。悟飯くん!"
+    },
+    {
+      "id": "c04",
+      "line1": "¡Videl!",
+      "line2": "",
+      "jp": "ビーデルさん!"
+    },
+    {
+      "id": "c05",
+      "line1": "Oye, Gohan, ¡¿por qué no me",
+      "line2": "invitaste?!",
+      "jp": "ちょっと悟飯くん、なんであたしを呼んでくれないのよ。"
+    },
+    {
+      "id": "c06",
+      "line1": "¡Yo también quiero ver",
+      "line2": "el verdadero Cell Game!",
+      "jp": "あたしだって本当のセルゲームを見たいのに。"
+    },
+    {
+      "id": "c07",
+      "line1": "Eh... bueno, verás...",
+      "line2": "",
+      "jp": "いや、あの、その…"
+    },
+    {
+      "id": "c08",
+      "line1": "¡Ajajaja, un momento!",
+      "line2": "",
+      "jp": "あははは、ちょっと待ったー!"
+    },
+    {
+      "id": "c09",
+      "line1": "¡El gran campeón mundial,",
+      "line2": "Mr. Satan, está aquí!",
+      "jp": "ぶっちぎりの世界チャンピオン、ミスターサタン登場。"
+    },
+    {
+      "id": "c10",
+      "line1": "¡Videl! ¡Te prohíbo salir",
+      "line2": "con un tipo como ese!",
+      "jp": "こら、ビーデル!パパはそんな男と付き合うのは認めんぞ!"
+    },
+    {
+      "id": "c11",
+      "line1": "¡Solo puedes salir con",
+      "line2": "un hombre más fuerte que yo!",
+      "jp": "お前が付き合っていいのはパパより強い男に限る。"
+    },
+    {
+      "id": "c12",
+      "line1": "Y ahí va otra vez...",
+      "line2": "Siempre tan escandaloso...",
+      "jp": "また始まった。いつも騒がしい人だなぁ。"
+    },
+    {
+      "id": "c13",
+      "line1": "¡¿Videl, me estás escuchando?!",
+      "line2": "",
+      "jp": "ビーデル、聞いているのか?"
+    },
+    {
+      "id": "c14",
+      "line1": "Papá, veremos el video",
+      "line2": "del Cell Game.",
+      "jp": "ねえパパ、これからセルゲームの映像を見るんだけど。"
+    },
+    {
+      "id": "c15",
+      "line1": "¿Quieres ver tus grandes",
+      "line2": "hazañas con nosotros?",
+      "jp": "パパの大活躍一緒に見ていく?"
+    },
+    {
+      "id": "c16",
+      "line1": "¡¿C-Cell?!",
+      "line2": "",
+      "jp": "セ、セル!?"
+    },
+    {
+      "id": "c17",
+      "line1": "¿Y bien, qué haces?",
+      "line2": "",
+      "jp": "ねえ、どうする?"
+    },
+    {
+      "id": "c18",
+      "line1": "¡Aba! ¡Me duele el estómago!",
+      "line2": "¡Perdón, papá se va a casa!",
+      "jp": "あばばばばっ! 腹が痛い! すまん、パパは帰るぞ!"
+    },
+    {
+      "id": "c19",
+      "line1": "De verdad, qué escándalo...",
+      "line2": "",
+      "jp": "まったくうるさいんだから。"
+    },
+    {
+      "id": "c20",
+      "line1": "¿Estás segura, Videl?",
+      "line2": "",
+      "jp": "いいの? ビーデルさん。"
+    },
+    {
+      "id": "c21",
+      "line1": "Déjalo, no importa.",
+      "line2": "",
+      "jp": "いいのよ、ほっとけば。"
+    },
+    {
+      "id": "c22",
+      "line1": "Hermano, ¡cuéntanos rápido",
+      "line2": "sobre el Cell Game!",
+      "jp": "兄ちゃん、早くセルゲーム教えてよ。"
+    },
+    {
+      "id": "c23",
+      "line1": "¡Allá vamos!",
+      "line2": "",
+      "jp": "よし!"
+    }
+  ]
+}

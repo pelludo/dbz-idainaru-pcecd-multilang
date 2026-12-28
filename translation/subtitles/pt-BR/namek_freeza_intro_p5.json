@@ -1,0 +1,76 @@
+{
+  "scene": "namek_freeza_intro_p5",
+  "abs_sec": 17323,
+  "n_sec": 120,
+  "adpcm_sec": 39663,
+  "title": "Namek: Freeza Intro (Part 5)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Vegeta... Ver você chorar,",
+      "line2": "ver você me implorar...",
+      "jp": "ベジータ、おめえが泣くなんて、おめえがオラに頼む…"
+    },
+    {
+      "id": "c01",
+      "line1": "Você devia estar com",
+      "line2": "muita raiva mesmo.",
+      "jp": "頼むなんて、よっぽど悔しかったんだろうな。"
+    },
+    {
+      "id": "c02",
+      "line1": "Eu sei. Não é só a morte",
+      "line2": "dos Saiyans que te corrói.",
+      "jp": "わかってるぜ。サイヤ人の仲間が殺されたのが悔しいんじゃねえんだろう。"
+    },
+    {
+      "id": "c03",
+      "line1": "É ter sido manipulado por",
+      "line2": "ele que te deixa louco, né?",
+      "jp": "あいつにいいようにされちまったのが悔しくてしょうがねえんだろ?"
+    },
+    {
+      "id": "c04",
+      "line1": "Eu te odiava, mas você tinha",
+      "line2": "o orgulho dos Saiyans.",
+      "jp": "おめえのことは大嫌いだったけど、サイヤ人の誇りは持っていた。"
+    },
+    {
+      "id": "c05",
+      "line1": "Divida um pouco desse",
+      "line2": "orgulho comigo.",
+      "jp": "オラも少し分けてもらうぞ。その誇りを。"
+    },
+    {
+      "id": "c06",
+      "line1": "Sou um Saiyan criado na Terra!",
+      "line2": "",
+      "jp": "俺は地球育ちのサイヤ人だ。"
+    },
+    {
+      "id": "c07",
+      "line1": "Por todos os Saiyans",
+      "line2": "que vocês massacraram,",
+      "jp": "おめえたちに殺されたサイヤ人のためにも。"
+    },
+    {
+      "id": "c08",
+      "line1": "e pelos Nameks daqui...",
+      "line2": "",
+      "jp": "そしてここのナメック星人たちのためにも"
+    },
+    {
+      "id": "c09",
+      "line1": "eu vou te esmagar!",
+      "line2": "",
+      "jp": "おめえをぶっ倒す!"
+    },
+    {
+      "id": "c10",
+      "line1": "Bah, quanta bobagem.",
+      "line2": "",
+      "jp": "ふん、そんなくだらないことを。"
+    }
+  ]
+}

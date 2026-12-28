@@ -1,0 +1,181 @@
+{
+  "scene": "prologue",
+  "abs_sec": 12683,
+  "adpcm_sec": 34063,
+  "title": "Prologue: Tale of the Greatest Hero",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 1.8,
+      "end_sec": 3.6,
+      "line1": "The unforgivable evil",
+      "line2": "infesting this world...",
+      "vram_sub_spr": 31360,
+      "jp": "この世にはびこる許せぬ悪を"
+    },
+    {
+      "id": "c01",
+      "start_sec": 4.3,
+      "end_sec": 7.5,
+      "line1": "...I will vanquish",
+      "line2": "in the blink of an eye!",
+      "vram_sub_spr": 23424,
+      "jp": "ちょちょいのちょいと退治する!"
+    },
+    {
+      "id": "c02",
+      "start_sec": 7.7,
+      "end_sec": 11.2,
+      "line1": "The champion of justice,",
+      "line2": "the Great Saiyaman...",
+      "vram_sub_spr": 23424,
+      "jp": "正義の戦士、グレートサイヤマン!"
+    },
+    {
+      "id": "c03",
+      "start_sec": 11.7,
+      "end_sec": 14.4,
+      "line1": "...is born!",
+      "line2": "",
+      "vram_sub_spr": 23424,
+      "jp": "ここに誕生!"
+    },
+    {
+      "id": "c04",
+      "start_sec": 15.3,
+      "end_sec": 18.0,
+      "line1": "Whoa, that's so cool!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "わー、かっこいいー!"
+    },
+    {
+      "id": "c05",
+      "start_sec": 19.0,
+      "end_sec": 21.4,
+      "line1": "Yeah, this is perfect!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "うん、これならばっちりだ。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 21.7,
+      "end_sec": 25.6,
+      "line1": "How's that, Goten?",
+      "line2": "Cool new pose, right?",
+      "vram_sub_spr": 31360,
+      "jp": "どうだ悟天、新しいキメポーズ。かっこいいだろ?"
+    },
+    {
+      "id": "c07",
+      "start_sec": 26.2,
+      "end_sec": 28.8,
+      "line1": "Yeah, it's super cool!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "すごくかっこいい。"
+    },
+    {
+      "id": "c08",
+      "start_sec": 29.0,
+      "end_sec": 33.2,
+      "line1": "You're definitely the coolest",
+      "line2": "and strongest in the world!",
+      "vram_sub_spr": 31360,
+      "jp": "やっぱり世界一強くてかっこいいのは兄ちゃんだね。"
+    },
+    {
+      "id": "c09",
+      "start_sec": 33.5,
+      "end_sec": 37.8,
+      "line1": "No, the coolest and strongest",
+      "line2": "hero is someone else.",
+      "vram_sub_spr": 31360,
+      "jp": "違うよ。一番強くてかっこいい人は他にいるんだ。"
+    },
+    {
+      "id": "c10",
+      "start_sec": 38.0,
+      "end_sec": 39.6,
+      "line1": "Huh? Who is it?",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ん?誰なの?"
+    },
+    {
+      "id": "c11",
+      "start_sec": 40.2,
+      "end_sec": 42.8,
+      "line1": "Our dad!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "僕らの父さんさ。"
+    },
+    {
+      "id": "c12",
+      "start_sec": 45.9,
+      "end_sec": 48.0,
+      "line1": "Dad...?",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ん?お父さん?"
+    },
+    {
+      "id": "c13",
+      "start_sec": 53.0,
+      "end_sec": 57.0,
+      "line1": "But... I don't know",
+      "line2": "anything about Dad...",
+      "vram_sub_spr": 31360,
+      "jp": "だって僕お父さんのこと全然知らないもん。"
+    },
+    {
+      "id": "c14",
+      "start_sec": 57.2,
+      "end_sec": 61.2,
+      "line1": "I see... Then I'll tell you",
+      "line2": "all about him, Goten!",
+      "vram_sub_spr": 31360,
+      "jp": "そうか。だったら父さんのこと全部悟天に教えてやるぞ。"
+    },
+    {
+      "id": "c15",
+      "start_sec": 61.6,
+      "end_sec": 64.5,
+      "line1": "Really?!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "え、ほんと?わーい!"
+    },
+    {
+      "id": "c16",
+      "start_sec": 69.7,
+      "end_sec": 70.8,
+      "line1": "All right!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "よし!"
+    },
+    {
+      "id": "c17",
+      "start_sec": 71.0,
+      "end_sec": 73.9,
+      "line1": "Let's get started,",
+      "line2": "Goten!",
+      "vram_sub_spr": 31360,
+      "jp": "さっそく始めるぞ! 悟天!"
+    },
+    {
+      "id": "c18",
+      "start_sec": 74.1,
+      "end_sec": 75.1,
+      "line1": "Yeah!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "うん!"
+    }
+  ],
+  "vram_sub_spr": 31360
+}

@@ -1,0 +1,74 @@
+{
+  "scene": "cellgames_gohan_ss2_p1",
+  "abs_sec": 21803,
+  "n_sec": 93,
+  "adpcm_sec": 31428,
+  "title": "Cell Games: Gohan SS2! (Part 1)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 14.1,
+      "end_sec": 16.2,
+      "line1": "It's Android 18...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "十、十八号だ。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 16.8,
+      "end_sec": 18.5,
+      "line1": "He spat out Android 18!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "18号吐き出した!"
+    },
+    {
+      "id": "c02",
+      "start_sec": 29.9,
+      "end_sec": 31.5,
+      "line1": "He... reverted!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "も、戻った!"
+    },
+    {
+      "id": "c03",
+      "start_sec": 31.9,
+      "end_sec": 33.8,
+      "line1": "He's no longer in his",
+      "line2": "Perfect form!",
+      "vram_sub_spr": 31360,
+      "jp": "完全体じゃなくなった!"
+    },
+    {
+      "id": "c04",
+      "start_sec": 38.8,
+      "end_sec": 40.5,
+      "line1": "Tch, how boring.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ちっ、つまらない。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 41.2,
+      "end_sec": 43.6,
+      "line1": "Guess that means it's",
+      "line2": "the end for you too!",
+      "vram_sub_spr": 31360,
+      "jp": "それじゃお前ももう終わりだな。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 46.0,
+      "end_sec": 52.8,
+      "line1": "I... I won't forgive you!",
+      "line2": "I'll never forgive you!!",
+      "vram_sub_spr": 31360,
+      "jp": "ゆ、ゆ、ゆるさーん! ゆるさなーい!"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "scene": "tao_intro_p1",
+  "abs_sec": 12811,
+  "adpcm_sec": 34362,
+  "title": "RR Army: Tao Pai Pai Intro (Part 1 - Dodonpa)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Dodonpa !!",
+      "line2": "",
+      "jp": "どどん波ー!"
+    },
+    {
+      "id": "c01",
+      "line1": "Grand frère, 'Tao Pai Pai',",
+      "line2": "on dirait 'papaye' comme nom !",
+      "jp": "兄ちゃん、タオパイパイってなんだかオッパイみたいな名前だね。"
+    },
+    {
+      "id": "c02",
+      "line1": "C'est vrai qu'il n'a pas l'air",
+      "line2": "bien fort avec un nom pareil...",
+      "jp": "確かにあんまり強そうじゃないな。"
+    },
+    {
+      "id": "c03",
+      "line1": "Pas du tout !",
+      "line2": "",
+      "jp": "とんでもないわ。"
+    },
+    {
+      "id": "c04",
+      "line1": "Vous n'avez aucune idée de la",
+      "line2": "vraie force de Tao Pai Pai !",
+      "jp": "あなたたち、タオパイパイの強さを全然わかってないよね。"
+    },
+    {
+      "id": "c05",
+      "line1": "Très bien, je vais tout vous raconter.",
+      "line2": "",
+      "jp": "いいわ、私が教えてあげる。"
+    }
+  ]
+}

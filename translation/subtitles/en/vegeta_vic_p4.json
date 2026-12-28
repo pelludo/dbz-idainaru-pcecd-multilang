@@ -1,0 +1,20 @@
+{
+  "scene": "vegeta_vic_p4",
+  "abs_sec": 16139,
+  "n_sec": 98,
+  "adpcm_sec": 38832,
+  "title": "Saiyan: Victory Ending (Part 4)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.0,
+      "end_sec": 1.9,
+      "line1": "Stop!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "やめろー!"
+    }
+  ]
+}

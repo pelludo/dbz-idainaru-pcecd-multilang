@@ -1,0 +1,55 @@
+{
+  "scene": "vegeta_intro_p1",
+  "abs_sec": 15627,
+  "adpcm_sec": 38150,
+  "title": "Saiyan: Vegeta Intro (Part 1)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 20.9,
+      "end_sec": 23.6,
+      "line1": "At last, it's time for",
+      "line2": "Vegeta to make his entrance!",
+      "vram_sub_spr": 31360,
+      "jp": "いよいよベジータさんの登場だ。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 24.1,
+      "end_sec": 27.9,
+      "line1": "Trunks's dad and my dad -",
+      "line2": "which one was stronger?",
+      "vram_sub_spr": 31360,
+      "jp": "トランクス君のパパと僕のお父さん、どっちが強かったの?"
+    },
+    {
+      "id": "c02",
+      "start_sec": 28.2,
+      "end_sec": 33.4,
+      "line1": "Dad was! Back then, I was doing",
+      "line2": "harsh training with Piccolo-san.",
+      "vram_sub_spr": 31360,
+      "jp": "それは父さんさ。この時兄ちゃんはピッコロさんの厳しい修行を受けてたんだ。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 33.6,
+      "end_sec": 35.3,
+      "line1": "That's right, Gohan.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "そうだったな、悟飯。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 36.3,
+      "end_sec": 41.2,
+      "line1": "The Saiyan warrior race's",
+      "line2": "power was in another league.",
+      "vram_sub_spr": 31360,
+      "jp": "戦闘民族サイヤ人の戦闘力は桁違いだったな。"
+    }
+  ]
+}

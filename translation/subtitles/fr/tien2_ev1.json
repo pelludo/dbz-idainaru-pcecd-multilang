@@ -1,0 +1,34 @@
+{
+  "scene": "tien2_ev1",
+  "abs_sec": 9675,
+  "n_sec": 23,
+  "adpcm_sec": 26942,
+  "title": "23rd Budokai: Tenshinhan Event 1",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Son, tu es vraiment",
+      "line2": "un type incroyable...",
+      "jp": "孫よ、お前は全く凄いやつだ。"
+    },
+    {
+      "id": "c01",
+      "line1": "mais il y a une seule chose qui",
+      "line2": "n'a guère changé en trois ans.",
+      "jp": "だがな、たった一つだけお前が3年前とあまり変わっていないものがある。"
+    },
+    {
+      "id": "c02",
+      "line1": "La chose la plus importante",
+      "line2": "dans un combat...",
+      "jp": "それは戦いにとって最も重要なこと。"
+    },
+    {
+      "id": "c03",
+      "line1": "La vitesse !",
+      "line2": "",
+      "jp": "スピードだ!"
+    }
+  ]
+}

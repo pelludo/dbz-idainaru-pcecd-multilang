@@ -1,0 +1,99 @@
+{
+  "scene": "tao_intro_p2",
+  "abs_sec": 12939,
+  "adpcm_sec": 34513,
+  "title": "RR Army: Tao Pai Pai Intro (Part 2 - The Assassin)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Parti chercher la boule à 4 étoiles",
+      "line2": "de son grand-père, Goku a croisé",
+      "jp": "じいちゃんの形見の四星球を探して旅に出た孫くんが出会ったのが"
+    },
+    {
+      "id": "c01",
+      "line1": "la pire et la plus redoutable armée",
+      "line2": "du monde : l'armée du Ruban Rouge !",
+      "jp": "世界最強、最悪の軍隊、レッドリボン軍だったのよ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Face au Ruban Rouge qui convoitait",
+      "line2": "les Dragon Balls, Goku dominait.",
+      "jp": "ドラゴンボールを狙うレッドリボン軍と孫くんの戦いは断然孫くんが優勢だったわ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Alors, en dernier recours,",
+      "line2": "l'armée du Ruban Rouge a envoyé",
+      "jp": "それでレッドリボン軍が最後の切り札として差し向けてきたのが"
+    },
+    {
+      "id": "c04",
+      "line1": "le plus grand tueur du monde :",
+      "line2": "Tao Pai Pai !",
+      "jp": "世界一の殺し屋、タオパイパイだったのよ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Dodonpa !!!",
+      "line2": "",
+      "jp": "どどん波ーッ!!!"
+    },
+    {
+      "id": "c06",
+      "line1": "Même Goku n'a rien pu faire",
+      "line2": "face à la force de Tao Pai Pai.",
+      "jp": "タオパイパイの強さの前に、流石の孫君も負けてしまったの。"
+    },
+    {
+      "id": "c07",
+      "line1": "Rescapé de justesse, Goku a suivi",
+      "line2": "un rude entraînement chez Karin,",
+      "jp": "でも、なんとか命が助かった孫くんは、カリン塔でカリン様から"
+    },
+    {
+      "id": "c08",
+      "line1": "au sommet de la tour Karin, avant",
+      "line2": "d'aller prendre sa revanche !",
+      "jp": "猛特訓を受け、再びタオパイパイに戦いを挑んだのよ。"
+    },
+    {
+      "id": "c09",
+      "line1": "Tao Pai Pai était vraiment",
+      "line2": "aussi fort que ça ?!",
+      "jp": "タオパイパイってそんなに強いやつだったのか。"
+    },
+    {
+      "id": "c10",
+      "line1": "Vas-y, papa !!",
+      "line2": "",
+      "jp": "お父さん、がんばれー!"
+    },
+    {
+      "id": "c11",
+      "line1": "Donne les Dragon Balls sans broncher.",
+      "line2": "",
+      "jp": "おとなしくドラゴンボールを渡せ。"
+    },
+    {
+      "id": "c12",
+      "line1": "Ou tu préfères mourir",
+      "line2": "pour de bon cette fois ?",
+      "jp": "それとも今度こそ本当に死にたいか?"
+    },
+    {
+      "id": "c13",
+      "line1": "Je ne te les donnerai pas !",
+      "line2": "",
+      "jp": "オラは渡さねえぞ! おめえなんかに"
+    },
+    {
+      "id": "c14",
+      "line1": "Je ne perdrai plus contre toi !",
+      "line2": "",
+      "jp": "もうやらねえかんな。"
+    }
+  ]
+}

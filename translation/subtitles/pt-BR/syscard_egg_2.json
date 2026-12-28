@@ -1,0 +1,22 @@
+{
+  "scene": "syscard_egg_2",
+  "abs_sec": 44260,
+  "n_sec": 16,
+  "adpcm_sec": 44082,
+  "title": "Wrong SysCard Egg #3 (Freeza)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Ohohoho! Como o senhor é",
+      "line2": "ingênuo, realmente.",
+      "jp": "ほほほほほほ、おバカさんですね。"
+    },
+    {
+      "id": "c01",
+      "line1": "Troque o cartão de sistema",
+      "line2": "imediatamente.",
+      "jp": "今すぐカードを取り替えなさい。"
+    }
+  ]
+}

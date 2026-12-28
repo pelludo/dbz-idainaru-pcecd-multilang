@@ -1,0 +1,51 @@
+{
+  "scene": "tien1_ev1",
+  "abs_sec": 8779,
+  "adpcm_sec": 26195,
+  "title": "22nd Budokai: Tenshinhan Event",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Sei davvero fortissimo!",
+      "line2": "",
+      "jp": "おめえ、本当に強えな。"
+    },
+    {
+      "id": "c01",
+      "line1": "Mi hai proprio stupito!",
+      "line2": "",
+      "jp": "オラ、たまげちゃったぞ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Dovrei dirlo io.",
+      "line2": "",
+      "jp": "それはこっちのセリフだ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Sei incredibilmente tenace,",
+      "line2": "non c'è che dire.",
+      "jp": "呆れたタフな野郎だぜ。"
+    },
+    {
+      "id": "c04",
+      "line1": "Con te posso dare il massimo",
+      "line2": "senza rischiare di ucciderti...",
+      "jp": "おめえなら力を満々に出しても死なねえから。"
+    },
+    {
+      "id": "c05",
+      "line1": "Posso scatenarmi sul serio!",
+      "line2": "",
+      "jp": "オラ、思いっきりやれそうだ。"
+    },
+    {
+      "id": "c06",
+      "line1": "Arrivo! Che la lotta abbia inizio!",
+      "line2": "",
+      "jp": "行くぞ!戦闘開始!"
+    }
+  ]
+}

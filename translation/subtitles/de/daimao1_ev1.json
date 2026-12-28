@@ -1,0 +1,39 @@
+{
+  "scene": "daimao1_ev1",
+  "abs_sec": 9163,
+  "adpcm_sec": 26415,
+  "title": "Daimao: Fight 1 Event",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Dass es jemanden gibt, der mich",
+      "line2": "zu Boden werfen kann...",
+      "jp": "わしの背中を地につけさせる奴がこの世におるとはな。"
+    },
+    {
+      "id": "c01",
+      "line1": "Kein Wunder, dass meine Diener",
+      "line2": "gegen dich machtlos waren.",
+      "jp": "なるほど。あの程度の手下どもでは手に負えなかったわけだ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Einen Störenfried wie dich",
+      "line2": "muss ich einfach auslöschen!",
+      "jp": "お前のような奴は、当然消し去るしかあるまい。"
+    },
+    {
+      "id": "c03",
+      "line1": "Ich zeige dir den Schrecken",
+      "line2": "des großen Piccolo Daimao!",
+      "jp": "とくと見せてやろう、このピッコロ大魔王様の凄まじさを。"
+    },
+    {
+      "id": "c04",
+      "line1": "Pah! Gegen so einen wie dich",
+      "line2": "verliere ich niemals!",
+      "jp": "ふん、絶対オラお前なんかに負けねえぞ。"
+    }
+  ]
+}

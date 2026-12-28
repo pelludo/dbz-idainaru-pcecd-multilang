@@ -1,0 +1,94 @@
+{
+  "scene": "vegeta_intro_p3",
+  "abs_sec": 15883,
+  "adpcm_sec": 38493,
+  "title": "Saiyan: Vegeta Intro (Part 3)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Da kehrte Son vom Training",
+      "line2": "bei Kaio-sama im Jenseits",
+      "jp": "その時、あの世の界王様のもとで修行してきた孫が"
+    },
+    {
+      "id": "c01",
+      "line1": "im letzten Moment zurück,",
+      "line2": "",
+      "jp": "間一髪で戻ってきて、"
+    },
+    {
+      "id": "c02",
+      "line1": "bezwang Nappa mit gewaltiger",
+      "line2": "Macht,",
+      "jp": "圧倒的パワーでナッパを破り、"
+    },
+    {
+      "id": "c03",
+      "line1": "und der Kampf gegen Vegeta,",
+      "line2": "Prinz der Saiyajin, begann.",
+      "jp": "サイヤ人の王子であるベジータとの戦いが始まった。"
+    },
+    {
+      "id": "c04",
+      "line1": "Hier gibt es weder Menschen",
+      "line2": "noch Tiere, oder?",
+      "jp": "この辺りなら、人も動物もいねえだろ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Verstehe. Diesen Ort hast du",
+      "line2": "als dein Grab gewählt.",
+      "jp": "なるほど。ここを貴様の墓場に選んだわけだ。"
+    },
+    {
+      "id": "c06",
+      "line1": "Freu dich.",
+      "line2": "",
+      "jp": "喜ぶがいい。"
+    },
+    {
+      "id": "c07",
+      "line1": "Ein niederer Krieger wie du",
+      "line2": "darf mit der Elite spielen.",
+      "jp": "貴様のような下級戦士が超エリートに遊んでもらえるんだからな。"
+    },
+    {
+      "id": "c08",
+      "line1": "Bei der Geburt wird das Talent",
+      "line2": "jedes Saiyajin geprüft.",
+      "jp": "サイヤ人は生まれてすぐ戦士の素質を検査される。"
+    },
+    {
+      "id": "c09",
+      "line1": "Abschaum mit schwachen Werten",
+      "line2": "landet auf schwachen Planeten.",
+      "jp": "その時の数値が低いクズ野郎が、貴様のように大した敵のいない星へ送り込まれるのだ。"
+    },
+    {
+      "id": "c10",
+      "line1": "Und genau deshalb bin ich",
+      "line2": "auf der Erde gelandet.",
+      "jp": "そのおかげで、オラはこの地球に来れたんだ。"
+    },
+    {
+      "id": "c11",
+      "line1": "Auch ein Versager kann durch",
+      "line2": "harte Mühe Eliten schlagen!",
+      "jp": "それによ、落ちこぼれだって必死で努力すりゃ、エリートを超えることがあるかもよ。"
+    },
+    {
+      "id": "c12",
+      "line1": "Ein guter Witz.",
+      "line2": "",
+      "jp": "面白い冗談だ。"
+    },
+    {
+      "id": "c13",
+      "line1": "Ich zeige dir die Grenze, die",
+      "line2": "Mühe allein nie überwindet!",
+      "jp": "では努力だけではどうやっても越えられぬ壁を見せてやろう!"
+    }
+  ],
+  "n_sec": 88
+}

@@ -1,0 +1,123 @@
+{
+  "scene": "prologue",
+  "abs_sec": 12683,
+  "adpcm_sec": 34063,
+  "title": "Prologue: Tale of the Greatest Hero",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "El mal imperdonable",
+      "line2": "que infesta este mundo...",
+      "jp": "この世にはびこる許せぬ悪を"
+    },
+    {
+      "id": "c01",
+      "line1": "...¡lo erradico",
+      "line2": "en un abrir y cerrar de ojos!",
+      "jp": "ちょちょいのちょいと退治する!"
+    },
+    {
+      "id": "c02",
+      "line1": "El justiciero de la paz,",
+      "line2": "Great Saiyaman...",
+      "jp": "正義の戦士、グレートサイヤマン!"
+    },
+    {
+      "id": "c03",
+      "line1": "...¡entra en escena!",
+      "line2": "",
+      "jp": "ここに誕生!"
+    },
+    {
+      "id": "c04",
+      "line1": "¡¡Guau, qué increíble!!",
+      "line2": "",
+      "jp": "わー、かっこいいー!"
+    },
+    {
+      "id": "c05",
+      "line1": "¡Sí, así está perfecto!",
+      "line2": "",
+      "jp": "うん、これならばっちりだ。"
+    },
+    {
+      "id": "c06",
+      "line1": "¿Qué tal, Goten, mi nueva pose?",
+      "line2": "¿Se ve genial, verdad?",
+      "jp": "どうだ悟天、新しいキメポーズ。かっこいいだろ?"
+    },
+    {
+      "id": "c07",
+      "line1": "¡Es súper genial!",
+      "line2": "",
+      "jp": "すごくかっこいい。"
+    },
+    {
+      "id": "c08",
+      "line1": "De verdad eres el más fuerte",
+      "line2": "y el más genial, ¡hermano mayor!",
+      "jp": "やっぱり世界一強くてかっこいいのは兄ちゃんだね。"
+    },
+    {
+      "id": "c09",
+      "line1": "No, el más fuerte y más",
+      "line2": "genial es otra persona.",
+      "jp": "違うよ。一番強くてかっこいい人は他にいるんだ。"
+    },
+    {
+      "id": "c10",
+      "line1": "¿Eh? ¿Quién?",
+      "line2": "",
+      "jp": "ん?誰なの?"
+    },
+    {
+      "id": "c11",
+      "line1": "¡Nuestro papá!",
+      "line2": "",
+      "jp": "僕らの父さんさ。"
+    },
+    {
+      "id": "c12",
+      "line1": "¿Eh? ¿Papá...?",
+      "line2": "",
+      "jp": "ん?お父さん?"
+    },
+    {
+      "id": "c13",
+      "line1": "Pero... si yo no sé nada",
+      "line2": "de papá...",
+      "jp": "だって僕お父さんのこと全然知らないもん。"
+    },
+    {
+      "id": "c14",
+      "line1": "Es verdad... ¡Entonces te",
+      "line2": "contaré todo sobre él, Goten!",
+      "jp": "そうか。だったら父さんのこと全部悟天に教えてやるぞ。"
+    },
+    {
+      "id": "c15",
+      "line1": "¡¿En serio?! ¡Yupi!",
+      "line2": "",
+      "jp": "え、ほんと?わーい!"
+    },
+    {
+      "id": "c16",
+      "line1": "¡Vamos!",
+      "line2": "",
+      "jp": "よし!"
+    },
+    {
+      "id": "c17",
+      "line1": "¡Empezamos de una vez,",
+      "line2": "Goten!",
+      "jp": "さっそく始めるぞ! 悟天!"
+    },
+    {
+      "id": "c18",
+      "line1": "¡Sí!",
+      "line2": "",
+      "jp": "うん!"
+    }
+  ]
+}

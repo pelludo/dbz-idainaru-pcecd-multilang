@@ -1,0 +1,128 @@
+{
+  "scene": "cellgames_ev3",
+  "abs_sec": 18603,
+  "n_sec": 108,
+  "adpcm_sec": 41181,
+  "title": "Cell Games: Gohan Steps In",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 3.3,
+      "end_sec": 5.6,
+      "line1": "Uwaaaaah!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "[?]"
+    },
+    {
+      "id": "c01",
+      "start_sec": 14.2,
+      "end_sec": 16.2,
+      "line1": "That attack was pretty good.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "今の攻撃はなかなかだったぞ。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 16.5,
+      "end_sec": 19.6,
+      "line1": "Now, restore your strength",
+      "line2": "with those Senzu Beans.",
+      "vram_sub_spr": 31360,
+      "jp": "さあ、仙豆とやらで体力を回復するがいい。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 20.3,
+      "end_sec": 21.9,
+      "line1": "Now the real battle begins!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "これからが本当の勝負だ。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 26.5,
+      "end_sec": 27.7,
+      "line1": "I'm done fighting!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ほら、もうやめた。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 28.5,
+      "end_sec": 31.4,
+      "line1": "Even if I keep fighting,",
+      "line2": "I can't beat you.",
+      "vram_sub_spr": 31360,
+      "jp": "このまま戦ってもおめえにはかなわねえ。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 32.9,
+      "end_sec": 33.6,
+      "line1": "What?!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "え?"
+    },
+    {
+      "id": "c07",
+      "start_sec": 34.4,
+      "end_sec": 36.1,
+      "line1": "Dad, did you lose?!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "お父さん負けちゃったの?"
+    },
+    {
+      "id": "c08",
+      "start_sec": 37.1,
+      "end_sec": 39.0,
+      "line1": "No, Dad had a plan to win.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "でもお父さんには勝算があったんだ。"
+    },
+    {
+      "id": "c09",
+      "start_sec": 40.1,
+      "end_sec": 42.0,
+      "line1": "Someone who can beat Cell.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "必ずセルを倒す奴がいるって。"
+    },
+    {
+      "id": "c10",
+      "start_sec": 42.8,
+      "end_sec": 46.5,
+      "line1": "It's your turn, Gohan!",
+      "line2": "Bring peace back to the world.",
+      "vram_sub_spr": 31360,
+      "jp": "おめえの出番だぞ、悟飯。平和な世の中を取り返してやるんだ。"
+    },
+    {
+      "id": "c11",
+      "start_sec": 47.7,
+      "end_sec": 48.8,
+      "line1": "You want to be a scholar,",
+      "line2": "right?",
+      "vram_sub_spr": 31360,
+      "jp": "学者さんになりてんだろ?"
+    },
+    {
+      "id": "c12",
+      "start_sec": 50.3,
+      "end_sec": 52.2,
+      "line1": "Understood! I'll do it!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "わかりました。やってみます。"
+    }
+  ]
+}

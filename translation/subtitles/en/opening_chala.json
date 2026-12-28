@@ -1,0 +1,161 @@
+{
+  "scene": "scene_37_opening",
+  "abs_sec": 4598,
+  "n_sec": 124,
+  "track": 3,
+  "title": "Cha-La Head-Cha-La (Opening Theme)",
+  "style": "karaoke",
+  "vram_sub_spr": 29824,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 12.0,
+      "end_sec": 17.3,
+      "line1": "Hikaru kumo tsukinuke Fly Away",
+      "line2": "Through the glowing clouds, Fly Away!",
+      "vram_sub_spr": 29824
+    },
+    {
+      "id": "c01",
+      "start_sec": 17.5,
+      "end_sec": 24.0,
+      "line1": "Karadajuu ni hirogaru panorama",
+      "line2": "A panorama spreads all through my body"
+    },
+    {
+      "id": "c02",
+      "start_sec": 24.3,
+      "end_sec": 29.6,
+      "line1": "Kao wo kerareta chikyuu ga okotte",
+      "line2": "Kicked in the face, the Earth gets mad",
+      "vram_sub_spr": 31360
+    },
+    {
+      "id": "c03",
+      "start_sec": 29.8,
+      "end_sec": 35.6,
+      "line1": "Kazan wo bakuhatsu saseru",
+      "line2": "And makes a volcano erupt!",
+      "vram_sub_spr": 29760
+    },
+    {
+      "id": "c04",
+      "start_sec": 36.4,
+      "end_sec": 42.0,
+      "line1": "Toketa koori no naka ni",
+      "line2": "Inside the melting ice,",
+      "vram_sub_spr": 29760
+    },
+    {
+      "id": "c05",
+      "start_sec": 42.8,
+      "end_sec": 45.9,
+      "line1": "Kyouryuu ga itara",
+      "line2": "If there is a dinosaur,",
+      "vram_sub_spr": 23680
+    },
+    {
+      "id": "c06",
+      "start_sec": 46.5,
+      "end_sec": 50.8,
+      "line1": "Tamanori shikomitai ne",
+      "line2": "I want to train it to ride a ball!",
+      "vram_sub_spr": 23232
+    },
+    {
+      "id": "c07",
+      "start_sec": 52.4,
+      "end_sec": 55.8,
+      "line1": "CHA-LA HEAD-CHA-LA",
+      "line2": "All is fine!"
+    },
+    {
+      "id": "c08",
+      "start_sec": 56.0,
+      "end_sec": 59.5,
+      "line1": "Nani ga okite mo kibun wa",
+      "line2": "Come what may, I feel"
+    },
+    {
+      "id": "c09",
+      "start_sec": 59.6,
+      "end_sec": 63.5,
+      "line1": "Heno-heno kappa!",
+      "line2": "not a care at all!"
+    },
+    {
+      "id": "c10",
+      "start_sec": 64.3,
+      "end_sec": 67.8,
+      "line1": "CHA-LA HEAD-CHA-LA",
+      "line2": "All is fine!",
+      "vram_sub_spr": 29824
+    },
+    {
+      "id": "c11",
+      "start_sec": 67.9,
+      "end_sec": 71.6,
+      "line1": "Mune ga pachi-pachi suru hodo",
+      "line2": "In my chest it crackles,",
+      "vram_sub_spr": 31360
+    },
+    {
+      "id": "c12",
+      "start_sec": 71.9,
+      "end_sec": 74.3,
+      "line1": "Sawagu genki-dama...",
+      "line2": "A raging Genkidama...",
+      "vram_sub_spr": 31296
+    },
+    {
+      "id": "c13",
+      "start_sec": 74.5,
+      "end_sec": 77.9,
+      "line1": "CHA-LA HEAD-CHA-LA",
+      "line2": "All is fine!",
+      "vram_sub_spr": 31296
+    },
+    {
+      "id": "c14",
+      "start_sec": 78.2,
+      "end_sec": 81.6,
+      "line1": "Atama karappo no hou ga",
+      "line2": "An empty head has more room"
+    },
+    {
+      "id": "c15",
+      "start_sec": 81.8,
+      "end_sec": 85.6,
+      "line1": "Yume tsumekomeru",
+      "line2": "To pack it full of dreams!"
+    },
+    {
+      "id": "c16",
+      "start_sec": 86.5,
+      "end_sec": 89.8,
+      "line1": "CHA-LA HEAD-CHA-LA",
+      "line2": "All is fine!"
+    },
+    {
+      "id": "c17",
+      "start_sec": 90.0,
+      "end_sec": 93.6,
+      "line1": "Egao urutora Z de",
+      "line2": "In an ultra Z smile,"
+    },
+    {
+      "id": "c18",
+      "start_sec": 93.8,
+      "end_sec": 97.3,
+      "line1": "Kyou mo ai-yai-yai-yai-yai",
+      "line2": "Today too, ai-yai-yai-yai-yai..."
+    },
+    {
+      "id": "c19",
+      "start_sec": 97.5,
+      "end_sec": 100.4,
+      "line1": "SPARKING!",
+      "line2": ""
+    }
+  ]
+}

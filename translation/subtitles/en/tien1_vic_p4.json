@@ -1,0 +1,145 @@
+{
+  "scene": "tien1_vic_p4",
+  "abs_sec": 13835,
+  "adpcm_sec": 35527,
+  "title": "22nd Budokai: Victory (Part 4)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.3,
+      "end_sec": 3.3,
+      "line1": "Still, both Dad and",
+      "line2": "Tenshinhan fought amazingly!",
+      "vram_sub_spr": 31360,
+      "jp": "でも、父さんも天津飯さんも立派です。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 3.4,
+      "end_sec": 5.3,
+      "line1": "So cool!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "かっこいいー!"
+    },
+    {
+      "id": "c02",
+      "start_sec": 6.8,
+      "end_sec": 9.9,
+      "line1": "After that, the two came to",
+      "line2": "respect each other's strength,",
+      "vram_sub_spr": 31360,
+      "jp": "この後お二人はお互いに実力を認め合って"
+    },
+    {
+      "id": "c03",
+      "start_sec": 10.0,
+      "end_sec": 12.3,
+      "line1": "and became allies in battle.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "共に戦う仲間となったのじゃ。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 12.6,
+      "end_sec": 15.8,
+      "line1": "I wonder where Tenshinhan",
+      "line2": "is right now...",
+      "vram_sub_spr": 31360,
+      "jp": "今頃どこにいるんだろうな、天津飯さん。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 17.0,
+      "end_sec": 20.1,
+      "line1": "Don't worry. Walk the martial",
+      "line2": "arts path together,",
+      "vram_sub_spr": 31360,
+      "jp": "なあに、共に武道の道を歩んでいれば"
+    },
+    {
+      "id": "c06",
+      "start_sec": 20.2,
+      "end_sec": 22.3,
+      "line1": "and you're bound to meet again.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "また会える時も来るじゃろって。"
+    },
+    {
+      "id": "c07",
+      "start_sec": 22.4,
+      "end_sec": 23.8,
+      "line1": "Yeah, you're right!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "そうですね。"
+    },
+    {
+      "id": "c08",
+      "start_sec": 24.9,
+      "end_sec": 27.0,
+      "line1": "Whoa, look at the time!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "おーっとっとっと、もうこんな時間か。"
+    },
+    {
+      "id": "c09",
+      "start_sec": 27.1,
+      "end_sec": 29.8,
+      "line1": "Gotta get home and watch my",
+      "line2": "cute girls video!",
+      "vram_sub_spr": 31360,
+      "jp": "早く帰ってピチピチギャルのビデオを見ねばのう。"
+    },
+    {
+      "id": "c10",
+      "start_sec": 30.0,
+      "end_sec": 34.4,
+      "line1": "Hey, all you cute girls! I'll",
+      "line2": "be waiting at Kame House!",
+      "vram_sub_spr": 31360,
+      "jp": "ピチピチギャルのみんな! わしゃカメハウスにおるでのう。"
+    },
+    {
+      "id": "c11",
+      "start_sec": 34.5,
+      "end_sec": 37.0,
+      "line1": "You're welcome anytime!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "いつでも大歓迎じゃぞー!"
+    },
+    {
+      "id": "c12",
+      "start_sec": 37.9,
+      "end_sec": 40.3,
+      "line1": "He's as lively as ever...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "相変わらず、元気だなあ。"
+    },
+    {
+      "id": "c13",
+      "start_sec": 40.9,
+      "end_sec": 44.4,
+      "line1": "Hey, hey! Let's go to the",
+      "line2": "next one, come on!",
+      "vram_sub_spr": 31360,
+      "jp": "ねえねえ、次に行こうよ、次に。"
+    },
+    {
+      "id": "c14",
+      "start_sec": 44.9,
+      "end_sec": 50.0,
+      "line1": "All right, on to the next story!",
+      "line2": "An even hotter battle awaits!",
+      "vram_sub_spr": 31360,
+      "jp": "さあ、次のステージだ。さらに熱い戦いが君を待ってるぞ。"
+    }
+  ]
+}

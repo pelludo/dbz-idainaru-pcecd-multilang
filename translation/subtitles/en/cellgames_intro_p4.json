@@ -1,0 +1,101 @@
+{
+  "scene": "cellgames_intro_p4",
+  "abs_sec": 18475,
+  "n_sec": 119,
+  "adpcm_sec": 41010,
+  "title": "Cell Games: Story Intro (Part 4)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.2,
+      "end_sec": 1.0,
+      "line1": "I know.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "知ってる。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 1.4,
+      "end_sec": 3.8,
+      "line1": "I heard about the Cell Games",
+      "line2": "from my dad, sort of.",
+      "vram_sub_spr": 31360,
+      "jp": "セルゲームのことは一応パパに聞いた。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 4.3,
+      "end_sec": 10.4,
+      "line1": "We trained hard in the Room",
+      "line2": "of Spirit and Time,",
+      "vram_sub_spr": 31360,
+      "jp": "僕たちは一日で一年の修行ができる精神と時の部屋というところで猛特訓して"
+    },
+    {
+      "id": "c03",
+      "start_sec": 11.0,
+      "end_sec": 12.3,
+      "line1": "and challenged the Cell Games.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "セルゲームに挑んだんだ。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 12.7,
+      "end_sec": 15.1,
+      "line1": "Nothing like my dad, seriously.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "パパとはえらい違いね。まったく。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 15.6,
+      "end_sec": 17.8,
+      "line1": "The greatest battle in history",
+      "line2": "had begun!",
+      "vram_sub_spr": 31360,
+      "jp": "史上最大の決戦が始まったんだ。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 24.7,
+      "end_sec": 28.3,
+      "line1": "Now, let's begin the Cell Games!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "さあ、早くセルゲームを始めるぞ。"
+    },
+    {
+      "id": "c07",
+      "start_sec": 29.0,
+      "end_sec": 32.4,
+      "line1": "Who's first? Will it be you,",
+      "line2": "Son Goku?",
+      "vram_sub_spr": 31360,
+      "jp": "どいつからやるんだ。やはり孫悟空、お前からやるのか?"
+    },
+    {
+      "id": "c08",
+      "start_sec": 34.2,
+      "end_sec": 35.3,
+      "line1": "Yeah, that's right!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ああ、そうだ。"
+    },
+    {
+      "id": "c09",
+      "start_sec": 36.6,
+      "end_sec": 41.5,
+      "line1": "You're up right away? I wanted",
+      "line2": "to save the best for last.",
+      "vram_sub_spr": 31360,
+      "jp": "いきなり貴様からか。一番の楽しみは最後に取っておきたかったのだがな。"
+    }
+  ]
+}

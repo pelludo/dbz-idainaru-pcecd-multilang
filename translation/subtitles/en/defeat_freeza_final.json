@@ -1,0 +1,56 @@
+{
+  "scene": "defeat_freeza_final",
+  "abs_sec": 17963,
+  "n_sec": 45,
+  "adpcm_sec": 42750,
+  "title": "Defeat: Final Freeza",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 6.3,
+      "end_sec": 7.4,
+      "line1": "How's that?!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ざまあ!"
+    },
+    {
+      "id": "c01",
+      "start_sec": 8.1,
+      "end_sec": 12.6,
+      "line1": "You can't beat me at full power!",
+      "line2": "I'm the universe's strongest!",
+      "vram_sub_spr": 31360,
+      "jp": "100%の俺に勝てるわけがないんだ。俺が宇宙最強だ!"
+    },
+    {
+      "id": "c02",
+      "start_sec": 12.9,
+      "end_sec": 16.2,
+      "line1": "Dad... We lost...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "お父さん、負けちゃった。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 17.2,
+      "end_sec": 19.2,
+      "line1": "The fight isn't over yet!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "まだ戦いは終わってないぞ。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 19.6,
+      "end_sec": 21.2,
+      "line1": "Don't lose heart! Keep trying!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "めげずに頑張ってくれよ。"
+    }
+  ]
+}

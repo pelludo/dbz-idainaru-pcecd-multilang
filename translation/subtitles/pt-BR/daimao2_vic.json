@@ -1,0 +1,69 @@
+{
+  "scene": "daimao2_vic",
+  "abs_sec": 14603,
+  "adpcm_sec": 36650,
+  "title": "Daimao: Victory Ending",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Vou colocar tudo o que tenho",
+      "line2": "neste único soco!",
+      "jp": "オラのすべてをこの拳にかける!"
+    },
+    {
+      "id": "c01",
+      "line1": "Vou te mandar voando!!",
+      "line2": "",
+      "jp": "弾き返してくれるわー!"
+    },
+    {
+      "id": "c02",
+      "line1": "Atravesse-o!!",
+      "line2": "",
+      "jp": "貫けー!"
+    },
+    {
+      "id": "c03",
+      "line1": "Eu venci!!",
+      "line2": "",
+      "jp": "勝ったぞー!"
+    },
+    {
+      "id": "c04",
+      "line1": "Não pense que o Clã dos Demônios",
+      "line2": "vai sumir tão fácil assim!",
+      "jp": "こ、このまま、魔族が消えてなくなると思うな。"
+    },
+    {
+      "id": "c05",
+      "line1": "Meu filho... um dia, vingue",
+      "line2": "o rancor de seu pai!",
+      "jp": "我が子よ、いつの日か父の恨みを晴らしてくれ。"
+    },
+    {
+      "id": "c06",
+      "line1": "Nunca deixe que se apaguem",
+      "line2": "as raízes do mal...",
+      "jp": "悪の根を絶やしてはならんぞ。"
+    },
+    {
+      "id": "c07",
+      "line1": "A luta do papai contra Piccolo",
+      "line2": "Daimao foi tão terrível assim...",
+      "jp": "ピッコロ大魔王と父さんとの戦いはこんなにすごかったのか。"
+    },
+    {
+      "id": "c08",
+      "line1": "Ei, irmão! Qual é a próxima?!",
+      "line2": "Vamos logo!",
+      "jp": "ねえねえ兄ちゃん、次は、次は?早く行こうよ!"
+    },
+    {
+      "id": "c09",
+      "line1": "S-Sim... Vamos para a",
+      "line2": "próxima história!",
+      "jp": "そ、そうだな。じゃ、次のステージにゴーだ!"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "scene": "tien2_ev2",
+  "abs_sec": 9803,
+  "n_sec": 92,
+  "adpcm_sec": 27022,
+  "title": "23rd Budokai: Tenshinhan Event 2",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 1.9,
+      "end_sec": 3.7,
+      "line1": "Too bad, Son.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "孫、残念だったな。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 4.7,
+      "end_sec": 6.4,
+      "line1": "This match is mine!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "この勝負、俺の勝ちだ。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 7.5,
+      "end_sec": 10.1,
+      "line1": "Your eyes can follow my",
+      "line2": "speed, sure enough,",
+      "vram_sub_spr": 31360,
+      "jp": "この俺のスピードに目はついてくるのだが、"
+    },
+    {
+      "id": "c03",
+      "start_sec": 11.2,
+      "end_sec": 13.3,
+      "line1": "but your body can't keep up.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "肝心の体が追いついて来ない。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 14.6,
+      "end_sec": 16.0,
+      "line1": "That's a fatal flaw!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "これは致命的だぜ。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 17.1,
+      "end_sec": 19.3,
+      "line1": "You really are awesome!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "おめえ、やっぱすげえや。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 20.3,
+      "end_sec": 23.4,
+      "line1": "I didn't think you'd gotten",
+      "line2": "this fast!",
+      "vram_sub_spr": 31360,
+      "jp": "これほど速くなってるとは思ってなかったぞ。"
+    },
+    {
+      "id": "c07",
+      "start_sec": 24.7,
+      "end_sec": 27.8,
+      "line1": "Hang on - let me take off",
+      "line2": "some of these clothes.",
+      "vram_sub_spr": 31360,
+      "jp": "ちょっとタンマな。ほら、服ちょっと脱ぐからさ。"
+    },
+    {
+      "id": "c08",
+      "start_sec": 36.1,
+      "end_sec": 39.0,
+      "line1": "Son, can I take a look",
+      "line2": "at that shirt?",
+      "vram_sub_spr": 31360,
+      "jp": "孫、このシャツちょっと見せてもらっていいか?"
+    },
+    {
+      "id": "c09",
+      "start_sec": 39.6,
+      "end_sec": 41.3,
+      "line1": "Hm? Sure!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ん?おう。"
+    },
+    {
+      "id": "c10",
+      "start_sec": 45.4,
+      "end_sec": 47.2,
+      "line1": "W-what?! Son...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "な、なに? 孫…"
+    },
+    {
+      "id": "c11",
+      "start_sec": 47.7,
+      "end_sec": 50.6,
+      "line1": "You were fighting while",
+      "line2": "wearing something like this?!",
+      "vram_sub_spr": 31360,
+      "jp": "お前、今までこんなのを着て戦っていたのか?"
+    },
+    {
+      "id": "c12",
+      "start_sec": 51.4,
+      "end_sec": 54.6,
+      "line1": "Yeah, Kami-sama said it",
+      "line2": "was part of my training.",
+      "vram_sub_spr": 31360,
+      "jp": "おう、神様がこれも修行だって。"
+    },
+    {
+      "id": "c13",
+      "start_sec": 59.4,
+      "end_sec": 62.0,
+      "line1": "Your boots and wristbands",
+      "line2": "too?!",
+      "vram_sub_spr": 31360,
+      "jp": "靴も、リストバンドもか。"
+    },
+    {
+      "id": "c14",
+      "start_sec": 63.0,
+      "end_sec": 66.5,
+      "line1": "Whoa, I feel so light!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "はっはっはっ!軽くなった軽くなったー!"
+    },
+    {
+      "id": "c15",
+      "start_sec": 67.3,
+      "end_sec": 68.8,
+      "line1": "Sorry to keep you waiting!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "待たせたな。"
+    },
+    {
+      "id": "c16",
+      "start_sec": 70.5,
+      "end_sec": 73.5,
+      "line1": "I see... So that's how",
+      "line2": "it was.",
+      "vram_sub_spr": 31360,
+      "jp": "なるほど、そういうことだったか。"
+    },
+    {
+      "id": "c17",
+      "start_sec": 74.9,
+      "end_sec": 78.2,
+      "line1": "Fine by me! This just got",
+      "line2": "even more interesting!",
+      "vram_sub_spr": 31360,
+      "jp": "いいだろう。ますます面白くなってきたぜ。"
+    }
+  ]
+}

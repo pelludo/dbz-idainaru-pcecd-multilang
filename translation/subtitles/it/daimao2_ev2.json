@@ -1,0 +1,45 @@
+{
+  "scene": "daimao2_ev2",
+  "abs_sec": 9419,
+  "adpcm_sec": 26755,
+  "title": "Daimao: Fight 2 Event 2",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Ehi, scommetto che non ti ha",
+      "line2": "fatto quasi nulla!",
+      "jp": "待て、大して効いてねえはずだぞ。"
+    },
+    {
+      "id": "c01",
+      "line1": "Quella Kamehameha era solo",
+      "line2": "un avvertimento!",
+      "jp": "今のかめはめ波はただの脅しだぞ。"
+    },
+    {
+      "id": "c02",
+      "line1": "T-Tu... Sei un mostro?!",
+      "line2": "",
+      "jp": "き、貴様、化け物か?"
+    },
+    {
+      "id": "c03",
+      "line1": "Senti chi parla!",
+      "line2": "",
+      "jp": "それはお互い様だ!"
+    },
+    {
+      "id": "c04",
+      "line1": "Questa lotta non finirà finché",
+      "line2": "uno di noi non sarà a pezzi!",
+      "jp": "この勝負はどっちかがバラバラにならなきゃ終わんねえぞ。"
+    },
+    {
+      "id": "c05",
+      "line1": "E ovviamente sarai TU!",
+      "line2": "",
+      "jp": "無論、貴様だ!"
+    }
+  ]
+}

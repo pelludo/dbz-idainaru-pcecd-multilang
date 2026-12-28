@@ -1,0 +1,55 @@
+{
+  "scene": "daimao2_intro_p1",
+  "abs_sec": 14219,
+  "adpcm_sec": 36083,
+  "title": "Daimao: Fight 2 Intro (Part 1)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 1.0,
+      "end_sec": 7.9,
+      "line1": "Ka... me... ha... me... HAA!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "か…め…は…め…波ーッ!!"
+    },
+    {
+      "id": "c01",
+      "start_sec": 10.5,
+      "end_sec": 13.2,
+      "line1": "Did you just do something?",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "今何かしたのか。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 15.0,
+      "end_sec": 17.0,
+      "line1": "U-uh... ah!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "う…あ…! [?]"
+    },
+    {
+      "id": "c03",
+      "start_sec": 17.5,
+      "end_sec": 21.4,
+      "line1": "Now then... isn't it about",
+      "line2": "time you died?",
+      "vram_sub_spr": 31360,
+      "jp": "さてと、そろそろ死ぬか。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 23.7,
+      "end_sec": 26.0,
+      "line1": "Aaaargh!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ぐあああっ!! [?]"
+    }
+  ]
+}

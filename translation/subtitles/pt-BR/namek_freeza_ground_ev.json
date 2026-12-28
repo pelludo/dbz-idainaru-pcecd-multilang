@@ -1,0 +1,160 @@
+{
+  "scene": "namek_freeza_ground_ev",
+  "abs_sec": 10827,
+  "n_sec": 22,
+  "adpcm_sec": 28781,
+  "title": "Namek: Freeza Ground Event",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "O senhor é forte. Realmente",
+      "line2": "espantoso, eu diria.",
+      "jp": "君は強いよ。まさに驚異的と言っていいほどだね。"
+    },
+    {
+      "id": "c01",
+      "line1": "Muito obrigado.",
+      "line2": "",
+      "jp": "そいつはどうも。"
+    },
+    {
+      "id": "c02",
+      "line1": "Mas esta luta já me entedia.",
+      "line2": "",
+      "jp": "でも、この戦いにも飽きてきたよ。"
+    },
+    {
+      "id": "c03",
+      "line1": "É hora de acabar com isto.",
+      "line2": "",
+      "jp": "そろそろ決着をつけようと思うのだけど。"
+    },
+    {
+      "id": "c04",
+      "line1": "Última pergunta.",
+      "line2": "",
+      "jp": "一応最後に聞いておこう。どうかな?"
+    },
+    {
+      "id": "c05",
+      "line1": "Gostaria de trabalhar para mim?",
+      "line2": "",
+      "jp": "僕の下で働いてみる気はないか?"
+    },
+    {
+      "id": "c06",
+      "line1": "Seria pena apagar tal poder.",
+      "line2": "",
+      "jp": "それだけの力を消してしまうのは惜しいよ。"
+    },
+    {
+      "id": "c07",
+      "line1": "Faria um trabalho bem melhor",
+      "line2": "que o capitão Ginyu.",
+      "jp": "ギニュー隊長より、よほどいい仕事をしてくれそうだからね。"
+    },
+    {
+      "id": "c08",
+      "line1": "Só pode ser brincadeira.",
+      "line2": "",
+      "jp": "冗談じゃねえって。"
+    },
+    {
+      "id": "c09",
+      "line1": "Acha mesmo que eu aceitaria?",
+      "line2": "",
+      "jp": "オラがそんな申し出受けると思うか?"
+    },
+    {
+      "id": "c10",
+      "line1": "Eu já imaginava.",
+      "line2": "",
+      "jp": "そう言うと思ったよ。"
+    },
+    {
+      "id": "c11",
+      "line1": "Vocês Saiyans são de uma",
+      "line2": "teimosia estúpida.",
+      "jp": "サイヤ人という連中はバカと言っていいほど頑固だから。"
+    },
+    {
+      "id": "c12",
+      "line1": "Só lhe resta um caminho,",
+      "line2": "a morte.",
+      "jp": "じゃ、君に残された道はたった一つ。死ぬしかない。"
+    },
+    {
+      "id": "c13",
+      "line1": "Veremos! Não vou cair",
+      "line2": "tão fácil assim.",
+      "jp": "どうかな?そう簡単にはいかねえぞ。"
+    },
+    {
+      "id": "c14",
+      "line1": "Quanta confiança! Mas",
+      "line2": "eu já percebi tudo.",
+      "jp": "大した自信だね。だが僕は気づいてるよ。"
+    },
+    {
+      "id": "c15",
+      "line1": "Diz lutar a sério, mas",
+      "line2": "ainda está se contendo.",
+      "jp": "君は本気で戦うと言っておきながら。まだかなりのパワーを残していると。"
+    },
+    {
+      "id": "c16",
+      "line1": "Fui descoberto, hein?",
+      "line2": "",
+      "jp": "バレたか。"
+    },
+    {
+      "id": "c17",
+      "line1": "Mesmo assim, segundo",
+      "line2": "os meus cálculos...",
+      "jp": "そいつを考えに入れても、僕の計算では…"
+    },
+    {
+      "id": "c18",
+      "line1": "com 50 por cento, metade",
+      "line2": "do meu poder máximo,",
+      "jp": "約50%、つまりマックスパワーの半分も出せば。"
+    },
+    {
+      "id": "c19",
+      "line1": "posso reduzi-lo a poeira!",
+      "line2": "",
+      "jp": "君を宇宙の塵にすることができるんだ。"
+    },
+    {
+      "id": "c20",
+      "line1": "O quê?!",
+      "line2": "",
+      "jp": "なに?!"
+    },
+    {
+      "id": "c21",
+      "line1": "Está exagerando um pouco!",
+      "line2": "",
+      "jp": "そいつはちょっと大げさだぜ。"
+    },
+    {
+      "id": "c22",
+      "line1": "Que blefe enorme!",
+      "line2": "",
+      "jp": "ハッタリをかませすぎだ。"
+    },
+    {
+      "id": "c23",
+      "line1": "Foi divertido.",
+      "line2": "",
+      "jp": "楽しかったよ。"
+    },
+    {
+      "id": "c24",
+      "line1": "Que bom exercício! Fazia",
+      "line2": "muito tempo.",
+      "jp": "こんなに運動したのは本当に久しぶりだった。"
+    }
+  ]
+}

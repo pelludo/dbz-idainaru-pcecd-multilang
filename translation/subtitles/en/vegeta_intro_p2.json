@@ -1,0 +1,74 @@
+{
+  "scene": "vegeta_intro_p2",
+  "abs_sec": 15755,
+  "adpcm_sec": 38316,
+  "title": "Saiyan: Vegeta Intro (Part 2)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.9,
+      "end_sec": 2.8,
+      "line1": "Goku's older brother Raditz",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "孫悟空の兄であるラディッツが、"
+    },
+    {
+      "id": "c01",
+      "start_sec": 3.2,
+      "end_sec": 5.3,
+      "line1": "came to conquer Earth,",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "地球を支配しようとやってきて"
+    },
+    {
+      "id": "c02",
+      "start_sec": 6.1,
+      "end_sec": 8.1,
+      "line1": "and our battle began.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "俺たちとの戦いが始まった。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 9.2,
+      "end_sec": 13.2,
+      "line1": "At the cost of Son's life,",
+      "line2": "we took down Raditz first.",
+      "vram_sub_spr": 31360,
+      "jp": "孫の命と引き換えに、はじめはラディッツを倒した。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 13.5,
+      "end_sec": 18.2,
+      "line1": "Next, Nappa and Vegeta came",
+      "line2": "after the Dragon Balls.",
+      "vram_sub_spr": 31360,
+      "jp": "続いてナッパとベジータがドラゴンボールを狙ってやってきた。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 19.1,
+      "end_sec": 23.5,
+      "line1": "Against their absurd power,",
+      "line2": "we fell one after another.",
+      "vram_sub_spr": 31360,
+      "jp": "桁外れな奴らの戦闘力に、俺たちは次々と倒され、"
+    },
+    {
+      "id": "c06",
+      "start_sec": 24.0,
+      "end_sec": 26.7,
+      "line1": "Earth was pushed to the",
+      "line2": "brink of destruction.",
+      "vram_sub_spr": 31360,
+      "jp": "地球は滅亡寸前まで追い込まれた。"
+    }
+  ],
+  "n_sec": 100
+}

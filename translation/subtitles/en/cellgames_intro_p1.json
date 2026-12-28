@@ -1,0 +1,38 @@
+{
+  "scene": "cellgames_intro_p1",
+  "abs_sec": 18091,
+  "n_sec": 66,
+  "adpcm_sec": 40491,
+  "title": "Cell Games: Story Intro (Part 1)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 6.0,
+      "end_sec": 8.3,
+      "line1": "You've come far, Son Goku.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ここまでよく来たな、孫悟空。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 8.7,
+      "end_sec": 10.9,
+      "line1": "You really are something.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "やはり貴様は大したヤツだ。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 20.3,
+      "end_sec": 24.2,
+      "line1": "Haaaaah!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "[?]"
+    }
+  ]
+}

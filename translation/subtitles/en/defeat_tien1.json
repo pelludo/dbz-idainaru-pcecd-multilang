@@ -1,0 +1,38 @@
+{
+  "scene": "defeat_tien1",
+  "abs_sec": 11915,
+  "n_sec": 26,
+  "adpcm_sec": 42176,
+  "title": "Defeat: Tenshinhan 1",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 1.0,
+      "end_sec": 3.7,
+      "line1": "Aah... We lost...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ああ、負けちゃった。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 5.5,
+      "end_sec": 7.1,
+      "line1": "But it's far from over!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "でもまだまだこれからだ。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 7.6,
+      "end_sec": 10.3,
+      "line1": "We're waiting for your",
+      "line2": "next challenge!",
+      "vram_sub_spr": 31360,
+      "jp": "君たちの新たなる挑戦を待っているぞ。"
+    }
+  ]
+}

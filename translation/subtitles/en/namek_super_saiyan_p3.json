@@ -1,0 +1,74 @@
+{
+  "scene": "namek_super_saiyan_p3",
+  "abs_sec": 17579,
+  "n_sec": 96,
+  "adpcm_sec": 40177,
+  "title": "Namek: Super Saiyan! (Part 3)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.8,
+      "end_sec": 4.5,
+      "line1": "I won't forgive you...",
+      "line2": "How dare you... How dare you...!",
+      "vram_sub_spr": 31360,
+      "jp": "よ、許さんぞ! よ、よくも、よ、よくも!"
+    },
+    {
+      "id": "c01",
+      "start_sec": 5.1,
+      "end_sec": 7.5,
+      "line1": "Wh-what?!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "[?]"
+    },
+    {
+      "id": "c02",
+      "start_sec": 19.0,
+      "end_sec": 25.6,
+      "line1": "Enough already, you scum!",
+      "line2": "Killing the innocent one by one...",
+      "vram_sub_spr": 31360,
+      "jp": "いい加減にしろ、このクズ野郎。罪もねえものを次から次へと殺しやがって。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 25.8,
+      "end_sec": 27.5,
+      "line1": "Even Kuririn...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ク、クリリンまで…"
+    },
+    {
+      "id": "c04",
+      "start_sec": 31.3,
+      "end_sec": 36.5,
+      "line1": "How do you have such power?!",
+      "line2": "Don't tell me you're...",
+      "vram_sub_spr": 31360,
+      "jp": "なぜ貴様にそんな力がまさか貴様。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 37.4,
+      "end_sec": 38.8,
+      "line1": "I'm furious now!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "俺は怒ったぞー!"
+    },
+    {
+      "id": "c06",
+      "start_sec": 39.7,
+      "end_sec": 40.8,
+      "line1": "Freeza!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "フリーザ!"
+    }
+  ]
+}

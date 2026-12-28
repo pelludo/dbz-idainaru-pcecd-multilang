@@ -1,0 +1,28 @@
+{
+  "scene": "syscard_egg_3",
+  "abs_sec": 44260,
+  "n_sec": 16,
+  "adpcm_sec": 44049,
+  "title": "Wrong SysCard Egg #2 (Vegeta)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "¡Este juego no funciona",
+      "line2": "con esta tarjeta!",
+      "jp": "このゲーム、このカードでは動かん。"
+    },
+    {
+      "id": "c01",
+      "line1": "¡Apaga la consola y",
+      "line2": "cámbiala de inmediato!",
+      "jp": "今すぐ電源を切って取り替えろ。"
+    },
+    {
+      "id": "c02",
+      "line1": "¿Entendido?",
+      "line2": "",
+      "jp": "わかったな。"
+    }
+  ]
+}

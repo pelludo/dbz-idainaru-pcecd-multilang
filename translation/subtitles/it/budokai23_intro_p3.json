@@ -1,0 +1,88 @@
+{
+  "scene": "budokai23_intro_p3",
+  "abs_sec": 14987,
+  "n_sec": 115,
+  "adpcm_sec": 37276,
+  "title": "23rd Budokai: Intro (Part 3)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Ehi!",
+      "line2": "",
+      "jp": "おーい! [?]"
+    },
+    {
+      "id": "c01",
+      "line1": "Ciao a tutti, vedo che state",
+      "line2": "tutti in gran forma!",
+      "jp": "よーみんな、元気そうだなぁ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Ecco, ora ci siamo tutti.",
+      "line2": "",
+      "jp": "これでみんな揃ったな。"
+    },
+    {
+      "id": "c03",
+      "line1": "Goku e gli altri hanno superato",
+      "line2": "facilmente le eliminatorie",
+      "jp": "悟空さたちは軽く予選を勝ち抜いて"
+    },
+    {
+      "id": "c04",
+      "line1": "entrando nelle finali del",
+      "line2": "Tenkaichi Budokai.",
+      "jp": "天下一武道会本選に突入しただ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Nel primo incontro Tenshinhan",
+      "line2": "ha sfidato il suo nemico giurato",
+      "jp": "第1試合は天津飯が因縁の相手。"
+    },
+    {
+      "id": "c06",
+      "line1": "e ha sconfitto Tao Pai Pai",
+      "line2": "con un solo colpo.",
+      "jp": "タオパイパイを一撃で倒しただ。"
+    },
+    {
+      "id": "c07",
+      "line1": "È la mamma!",
+      "line2": "",
+      "jp": "お母さんだ!"
+    },
+    {
+      "id": "c08",
+      "line1": "È proprio in questo incontro che",
+      "line2": "Goku e io ci siamo promessi sposi!",
+      "jp": "悟空さんとオラが結婚したのもこの試合だった。"
+    },
+    {
+      "id": "c09",
+      "line1": "Al solo pensiero il cuore",
+      "line2": "mi batte ancora forte!",
+      "jp": "今思い出しても胸がときめくべ。"
+    },
+    {
+      "id": "c10",
+      "line1": "Proprio da papà e mamma!",
+      "line2": "",
+      "jp": "お父さんとお母さんらしいや。"
+    },
+    {
+      "id": "c11",
+      "line1": "Ma Junior ha vinto il terzo match",
+      "line2": "e Shen - Kami-sama - il quarto.",
+      "jp": "第3試合はマジュニアが、第4試合は神様が乗り移ったシェンが勝って。"
+    },
+    {
+      "id": "c12",
+      "line1": "E infine è iniziato lo scontro",
+      "line2": "tra Goku e Tenshinhan!",
+      "jp": "いよいよ悟空さと天津飯の戦いが始まったんだ。"
+    }
+  ]
+}

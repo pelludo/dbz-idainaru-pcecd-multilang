@@ -1,0 +1,22 @@
+{
+  "scene": "cellgames_ev6",
+  "abs_sec": 21675,
+  "n_sec": 23,
+  "adpcm_sec": 31301,
+  "title": "Cell Games: Gohan vs Cell 3",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "P-perché? Da dove tira fuori",
+      "line2": "una simile potenza?!",
+      "jp": "な、なぜだ?なぜあれほどのパワーがヤツに?"
+    },
+    {
+      "id": "c01",
+      "line1": "Maledizione... Maledizione...",
+      "line2": "Maledizione!!",
+      "jp": "ちくしょう、ちくしょう、ちくしょう!"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "scene": "tien1_vic_p1",
+  "abs_sec": 8907,
+  "adpcm_sec": 26290,
+  "title": "22nd Budokai: Victory (Part 1)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Ti avverto.",
+      "line2": "",
+      "jp": "忠告しておく。"
+    },
+    {
+      "id": "c01",
+      "line1": "Se incassi questo colpo in pieno,",
+      "line2": "persino tu morirai di sicuro.",
+      "jp": "この技をまともに喰らえば、さすがの貴様も間違いなく死ぬ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Non voglio ucciderti.",
+      "line2": "",
+      "jp": "貴様は殺したくない。"
+    },
+    {
+      "id": "c03",
+      "line1": "Quindi schivalo! Capito?!",
+      "line2": "",
+      "jp": "だからよけろ!いいな!"
+    },
+    {
+      "id": "c04",
+      "line1": "Devi schivarlo!!",
+      "line2": "",
+      "jp": "避けるんだぞ!"
+    }
+  ]
+}

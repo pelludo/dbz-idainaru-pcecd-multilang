@@ -1,0 +1,137 @@
+{
+  "scene": "cellgames_ev1",
+  "abs_sec": 21035,
+  "n_sec": 23,
+  "adpcm_sec": 30010,
+  "title": "Cell Games: Goku vs Cell 1",
+  "style": "dialogue",
+  "vram_sub_spr": 23552,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.8,
+      "end_sec": 5.3,
+      "line1": "Why... That Kamehameha",
+      "line2": "should have hit you for sure.",
+      "vram_sub_spr": 23552,
+      "jp": "なぜだ?あのかめはめ波なら間違いなく当たっていた。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 5.8,
+      "end_sec": 9.4,
+      "line1": "You've vanished and appeared",
+      "line2": "out of nowhere before too.",
+      "vram_sub_spr": 23552,
+      "jp": "貴様以前にも突然現れ、消えたことがある。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 10.3,
+      "end_sec": 13.6,
+      "line1": "Shunkan Ido.",
+      "line2": "I can use that technique.",
+      "vram_sub_spr": 23552,
+      "jp": "瞬間移動だ。オラ、そいつができる。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 14.2,
+      "end_sec": 18.5,
+      "line1": "Shunkan Ido? I see...",
+      "line2": "That's a troublesome technique.",
+      "vram_sub_spr": 23552,
+      "jp": "瞬間移動?そうか、そいつは厄介な技だな。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 19.2,
+      "end_sec": 23.0,
+      "line1": "Let me ask you too. If I",
+      "line2": "hadn't flown up into the sky,",
+      "vram_sub_spr": 23552,
+      "jp": "オラも聞きてえ。オラが空に飛び上がんなきゃ。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 23.2,
+      "end_sec": 26.8,
+      "line1": "would you have fired that",
+      "line2": "Kamehameha and destroyed Earth?",
+      "vram_sub_spr": 23552,
+      "jp": "そのまんまかめはめ波を撃って地球を破壊していたか?"
+    },
+    {
+      "id": "c06",
+      "start_sec": 27.7,
+      "end_sec": 28.8,
+      "line1": "Who knows?",
+      "line2": "",
+      "vram_sub_spr": 23552,
+      "jp": "さあ、どうかな。"
+    },
+    {
+      "id": "c07",
+      "start_sec": 29.6,
+      "end_sec": 32.6,
+      "line1": "But I knew you'd have no",
+      "line2": "choice but to fly up.",
+      "vram_sub_spr": 23552,
+      "jp": "だが貴様は飛び上がるしかないとわかっていた。"
+    },
+    {
+      "id": "c08",
+      "start_sec": 33.3,
+      "end_sec": 34.7,
+      "line1": "I see...",
+      "line2": "",
+      "vram_sub_spr": 23552,
+      "jp": "なるほどな。"
+    },
+    {
+      "id": "c09",
+      "start_sec": 35.2,
+      "end_sec": 37.0,
+      "line1": "Looks like you've got brains.",
+      "line2": "",
+      "vram_sub_spr": 23552,
+      "jp": "おめえは頭も良さそうだ。"
+    },
+    {
+      "id": "c10",
+      "start_sec": 38.0,
+      "end_sec": 39.3,
+      "line1": "But let me say just one thing.",
+      "line2": "",
+      "vram_sub_spr": 23552,
+      "jp": "だがこれだけは言っておく。"
+    },
+    {
+      "id": "c11",
+      "start_sec": 39.9,
+      "end_sec": 43.8,
+      "line1": "I couldn't care less about",
+      "line2": "destroying the Earth.",
+      "vram_sub_spr": 23552,
+      "jp": "私は地球を破壊することなど何とも思っていない。"
+    },
+    {
+      "id": "c12",
+      "start_sec": 44.1,
+      "end_sec": 46.0,
+      "line1": "It would just spoil my fun.",
+      "line2": "",
+      "vram_sub_spr": 23552,
+      "jp": "ただ楽しみが減ってしまう。"
+    },
+    {
+      "id": "c13",
+      "start_sec": 46.2,
+      "end_sec": 47.3,
+      "line1": "That's all.",
+      "line2": "",
+      "vram_sub_spr": 23552,
+      "jp": "それだけだ。"
+    }
+  ]
+}

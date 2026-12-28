@@ -1,0 +1,88 @@
+{
+  "scene": "budokai23_intro_p2",
+  "abs_sec": 14859,
+  "n_sec": 118,
+  "adpcm_sec": 37029,
+  "title": "23rd Budokai: Intro (Part 2)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Nossa, o Senhor Tenshinhan e o",
+      "line2": "Senhor Piccolo são incríveis!",
+      "jp": "天津飯さんもピッコロさんもすごいなぁ。"
+    },
+    {
+      "id": "c01",
+      "line1": "É a primeira luta do papai",
+      "line2": "depois de crescer.",
+      "jp": "成長したお父さんの初めての戦いだ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Mal posso esperar!",
+      "line2": "",
+      "jp": "楽しみだな。"
+    },
+    {
+      "id": "c03",
+      "line1": "Gohan! Goten!",
+      "line2": "O que vocês estão fazendo?!",
+      "jp": "悟飯、悟天、何やってるだ?"
+    },
+    {
+      "id": "c04",
+      "line1": "O que os dois estão fazendo",
+      "line2": "num lugar desses?!",
+      "jp": "二人ともこんなところで何やってるだ?"
+    },
+    {
+      "id": "c05",
+      "line1": "Gohan, suas provas da escola",
+      "line2": "não estão chegando?!",
+      "jp": "悟飯、おめえ学校の試験も近いんでねえのか?"
+    },
+    {
+      "id": "c06",
+      "line1": "Bem, é que...",
+      "line2": "",
+      "jp": "いや、あのその"
+    },
+    {
+      "id": "c07",
+      "line1": "É o que eu gostaria de dizer,",
+      "line2": "mas...",
+      "jp": "と、言いてえとこだが。"
+    },
+    {
+      "id": "c08",
+      "line1": "finalmente podemos ver o rosto",
+      "line2": "do Goku depois de tanto tempo!",
+      "jp": "まあ久しぶりに悟空さんの顔が見れるんだ。"
+    },
+    {
+      "id": "c09",
+      "line1": "Vou deixar passar desta vez!",
+      "line2": "",
+      "jp": "勘弁してやるべ。"
+    },
+    {
+      "id": "c10",
+      "line1": "Ufa, que bom!",
+      "line2": "",
+      "jp": "よかったー。"
+    },
+    {
+      "id": "c11",
+      "line1": "O vigésimo terceiro",
+      "line2": "Tenkaichi Budokai...",
+      "jp": "第23回天下一武道会は"
+    },
+    {
+      "id": "c12",
+      "line1": "foi um torneio realmente",
+      "line2": "incrível!",
+      "jp": "そりゃあすげえ大会だったぞ。"
+    }
+  ]
+}

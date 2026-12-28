@@ -1,0 +1,52 @@
+{
+  "scene": "piccolojr_intro_p2",
+  "abs_sec": 15371,
+  "n_sec": 74,
+  "adpcm_sec": 37658,
+  "title": "23rd: Piccolo Jr Intro (Part 2)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Im 2. Kampf setzte Kami-sama in",
+      "line2": "Shens Körper das Mafuba ein,",
+      "jp": "第2試合はシェンの体を借りた神様が最後の必殺技、魔封波を放ったんだけど"
+    },
+    {
+      "id": "c01",
+      "line1": "doch Piccolo lenkte es um und",
+      "line2": "sperrte ihn stattdessen ein.",
+      "jp": "ピッコロの魔封波返しにやられ、逆に閉じ込められてしまっただ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Endlich begann das Finale von",
+      "line2": "Goku und Piccolo um die Welt!",
+      "jp": "そしてついに世界の運命を決める悟空さとピッコロの決勝戦が始まっただ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Bist du bereit?",
+      "line2": "",
+      "jp": "覚悟はできたか。"
+    },
+    {
+      "id": "c04",
+      "line1": "Bereit wofür?",
+      "line2": "",
+      "jp": "何の覚悟だ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Natürlich...",
+      "line2": "",
+      "jp": "もちろん"
+    },
+    {
+      "id": "c06",
+      "line1": "Bereit zu sterben!",
+      "line2": "",
+      "jp": "死ぬ覚悟だ。"
+    }
+  ]
+}

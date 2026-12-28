@@ -1,0 +1,136 @@
+{
+  "scene": "tien1_intro_p1",
+  "abs_sec": 13451,
+  "adpcm_sec": 35055,
+  "title": "22nd Budokai: Story Intro (Part 1)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 12.9,
+      "end_sec": 16.0,
+      "line1": "It's Dad's first match",
+      "line2": "against Tenshinhan!",
+      "vram_sub_spr": 31360,
+      "jp": "天津飯さんと父さんの初対決だ。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 16.2,
+      "end_sec": 18.2,
+      "line1": "It's gonna be an amazing fight!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "きっとすごい戦いだぞ。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 18.5,
+      "end_sec": 21.1,
+      "line1": "Hey, hey! Who's Tenshinhan?",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ねえねえ、天津飯さんって誰?"
+    },
+    {
+      "id": "c03",
+      "start_sec": 21.7,
+      "end_sec": 25.6,
+      "line1": "Oh right, Goten, you don't",
+      "line2": "know who he is.",
+      "vram_sub_spr": 31360,
+      "jp": "そうか、悟天は知らないんだよなぁ。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 26.2,
+      "end_sec": 28.7,
+      "line1": "H-huh? What's that?",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "あの、あれ?何だ?"
+    },
+    {
+      "id": "c05",
+      "start_sec": 28.8,
+      "end_sec": 32.1,
+      "line1": "Hey! How're all you cute girls",
+      "line2": "across the nation doing?!",
+      "vram_sub_spr": 31360,
+      "jp": "イエーイ!全国のピチピチギャルたち元気かの?"
+    },
+    {
+      "id": "c06",
+      "start_sec": 32.2,
+      "end_sec": 36.4,
+      "line1": "I'm the invincible martial arts",
+      "line2": "master, also called Kamesennin!",
+      "vram_sub_spr": 31360,
+      "jp": "わしが天下無敵の武天老師、またの名を亀仙人じゃ。"
+    },
+    {
+      "id": "c07",
+      "start_sec": 37.3,
+      "end_sec": 38.8,
+      "line1": "U-um...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "あ、あのー。"
+    },
+    {
+      "id": "c08",
+      "start_sec": 39.0,
+      "end_sec": 41.8,
+      "line1": "What's that, Gohan?",
+      "line2": "Ah, I see, I see!",
+      "vram_sub_spr": 31360,
+      "jp": "なんじゃと悟飯。ああ、そうかそうか。"
+    },
+    {
+      "id": "c09",
+      "start_sec": 41.9,
+      "end_sec": 45.5,
+      "line1": "You want ME to narrate it?",
+      "line2": "Well, if you insist!",
+      "vram_sub_spr": 31360,
+      "jp": "ぜひこのわしに解説をしてほしいとな。しょうがないの。"
+    },
+    {
+      "id": "c10",
+      "start_sec": 45.7,
+      "end_sec": 49.8,
+      "line1": "I'm shy and sensitive, but I'll",
+      "line2": "gladly handle the commentary!",
+      "vram_sub_spr": 31360,
+      "jp": "シャイでナイーブなワシじゃが、解説役を務めさせてもらおうかの。"
+    },
+    {
+      "id": "c11",
+      "start_sec": 50.0,
+      "end_sec": 52.2,
+      "line1": "Oh boy...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "まいったなぁ。"
+    },
+    {
+      "id": "c12",
+      "start_sec": 53.9,
+      "end_sec": 57.7,
+      "line1": "Three years after the battle",
+      "line2": "with the Red Ribbon Army...",
+      "vram_sub_spr": 31360,
+      "jp": "あれはレッドリボン軍との戦いから3年がたって。"
+    },
+    {
+      "id": "c13",
+      "start_sec": 57.9,
+      "end_sec": 62.5,
+      "line1": "the 22nd Tenkaichi Budokai",
+      "line2": "was held!",
+      "vram_sub_spr": 31360,
+      "jp": "第22回、天下一武道会が開かれた時じゃ。"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "scene": "budokai23_vic",
+  "abs_sec": 15499,
+  "n_sec": 123,
+  "adpcm_sec": 37830,
+  "title": "23rd Budokai: Victory Ending",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Tu as...",
+      "line2": "",
+      "jp": "おめーの…"
+    },
+    {
+      "id": "c01",
+      "line1": "perdu !!",
+      "line2": "",
+      "jp": "負けだー!!"
+    },
+    {
+      "id": "c02",
+      "line1": "Hé, monsieur l'arbitre...",
+      "line2": "",
+      "jp": "審判のおっちゃん。"
+    },
+    {
+      "id": "c03",
+      "line1": "Il est bien tombé hors du ring,",
+      "line2": "pas vrai... ?",
+      "jp": "あ、あいつ、場外に落ちただろう。"
+    },
+    {
+      "id": "c04",
+      "line1": "J'ai gagné, alors ?",
+      "line2": "",
+      "jp": "試合さ…オラ、勝ったよな。"
+    },
+    {
+      "id": "c05",
+      "line1": "Victoire de Son ! Son Goku",
+      "line2": "remporte le Tenkaichi Budokai !!",
+      "jp": "孫選手の勝ちです!孫悟空選手、天下一武道会優勝!"
+    },
+    {
+      "id": "c06",
+      "line1": "Un Senzu ! Tiens, mange !",
+      "line2": "",
+      "jp": "仙豆だがね! ほら、食え!"
+    },
+    {
+      "id": "c07",
+      "line1": "Ouais ! J'ai gagné le",
+      "line2": "Tenkaichi Budokai !!",
+      "jp": "やったー!天下一武道会に優勝したぞー!"
+    },
+    {
+      "id": "c08",
+      "line1": "Hourra ! Hourra !",
+      "line2": "",
+      "jp": "バンザーイ! バンザーイ!"
+    },
+    {
+      "id": "c09",
+      "line1": "Ainsi Goku a de nouveau sauvé",
+      "line2": "le monde du danger.",
+      "jp": "こうして悟空さんは再び世界の危機を救っただ。"
+    },
+    {
+      "id": "c10",
+      "line1": "Il a refusé de succéder",
+      "line2": "à Kami-sama,",
+      "jp": "そして後を継げという神様の誘いを断って"
+    },
+    {
+      "id": "c11",
+      "line1": "et s'est envolé avec moi",
+      "line2": "en tendre lune de miel !",
+      "jp": "オラと共に甘いハネムーンへと飛び立っただ。"
+    },
+    {
+      "id": "c12",
+      "line1": "Papa est trop classe.",
+      "line2": "",
+      "jp": "お父さん、かっこいい。"
+    },
+    {
+      "id": "c13",
+      "line1": "Oui, je ne me lasse jamais",
+      "line2": "de le regarder !",
+      "jp": "だな、何度見てもうっとりするな。"
+    },
+    {
+      "id": "c14",
+      "line1": "Mais M. Piccolo aussi a livré",
+      "line2": "un superbe combat.",
+      "jp": "でもピッコロさんもお見事な戦いぶりでしたよ。"
+    },
+    {
+      "id": "c15",
+      "line1": "Dis, grand frère, vite,",
+      "line2": "passons à la suite !",
+      "jp": "ねえねえ兄ちゃん、急いで次へ行こうよ。"
+    },
+    {
+      "id": "c16",
+      "line1": "Allez, ça devient encore mieux !",
+      "line2": "En route pour la suite !",
+      "jp": "よし、ますます盛り上がる。次のステージへゴー!"
+    }
+  ]
+}

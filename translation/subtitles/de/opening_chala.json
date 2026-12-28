@@ -1,0 +1,110 @@
+{
+  "scene": "scene_37_opening",
+  "abs_sec": 4598,
+  "n_sec": 124,
+  "track": 3,
+  "title": "Cha-La Head-Cha-La (Opening Theme)",
+  "style": "karaoke",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Hikaru kumo tsukinuke Fly Away",
+      "line2": "Durch helle Wolken, Fly Away!"
+    },
+    {
+      "id": "c01",
+      "line1": "Karadajuu ni hirogaru panorama",
+      "line2": "Ein Panorama füllt mich"
+    },
+    {
+      "id": "c02",
+      "line1": "Kao wo kerareta chikyuu ga okotte",
+      "line2": "Getreten, grollt die Erde!"
+    },
+    {
+      "id": "c03",
+      "line1": "Kazan wo bakuhatsu saseru",
+      "line2": "Und ein Vulkan bricht aus!"
+    },
+    {
+      "id": "c04",
+      "line1": "Toketa koori no naka ni",
+      "line2": "Im schmelzenden Eis,"
+    },
+    {
+      "id": "c05",
+      "line1": "Kyouryuu ga itara",
+      "line2": "ist da ein Dino drin,"
+    },
+    {
+      "id": "c06",
+      "line1": "Tamanori shikomitai ne",
+      "line2": "dressier ich ihn am Ball!"
+    },
+    {
+      "id": "c07",
+      "line1": "CHA-LA HEAD-CHA-LA",
+      "line2": "Keine Sorge!"
+    },
+    {
+      "id": "c08",
+      "line1": "Nani ga okite mo kibun wa",
+      "line2": "Egal was kommt, ich bleib"
+    },
+    {
+      "id": "c09",
+      "line1": "Heno-heno kappa!",
+      "line2": "ganz entspannt!"
+    },
+    {
+      "id": "c10",
+      "line1": "CHA-LA HEAD-CHA-LA",
+      "line2": "Keine Sorge!"
+    },
+    {
+      "id": "c11",
+      "line1": "Mune ga pachi-pachi suru hodo",
+      "line2": "Mein Herz knistert so,"
+    },
+    {
+      "id": "c12",
+      "line1": "Sawagu genki-dama...",
+      "line2": "die Genkidama tobt..."
+    },
+    {
+      "id": "c13",
+      "line1": "CHA-LA HEAD-CHA-LA",
+      "line2": "Keine Sorge!"
+    },
+    {
+      "id": "c14",
+      "line1": "Atama karappo no hou ga",
+      "line2": "Ein leerer Kopf hat Platz,"
+    },
+    {
+      "id": "c15",
+      "line1": "Yume tsumekomeru",
+      "line2": "für ganz viele Träume!"
+    },
+    {
+      "id": "c16",
+      "line1": "CHA-LA HEAD-CHA-LA",
+      "line2": "Keine Sorge!"
+    },
+    {
+      "id": "c17",
+      "line1": "Egao urutora Z de",
+      "line2": "Mit Ultra-Z-Lächeln,"
+    },
+    {
+      "id": "c18",
+      "line1": "Kyou mo ai-yai-yai-yai-yai",
+      "line2": "Heute ai-yai-yai-yai-yai..."
+    },
+    {
+      "id": "c19",
+      "line1": "SPARKING!",
+      "line2": "Funkelnd!"
+    }
+  ]
+}

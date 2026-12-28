@@ -1,0 +1,130 @@
+{
+  "scene": "cellgames_ev4",
+  "abs_sec": 21291,
+  "n_sec": 25,
+  "adpcm_sec": 30418,
+  "title": "Cell Games: Gohan vs Cell 1",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Überraschend... Du bist",
+      "line2": "zäher als gedacht.",
+      "jp": "こいつは驚いた。ことのほかタフじゃないか。"
+    },
+    {
+      "id": "c01",
+      "line1": "Hören wir auf. Dieser Kampf",
+      "line2": "hat keinen Sinn.",
+      "jp": "もうやめようよ。こんな戦い、意味がないよ。"
+    },
+    {
+      "id": "c02",
+      "line1": "He, ahaha! Was redest du",
+      "line2": "da bloß?",
+      "jp": "へっ、ははは! 何を言い出すかと思えば。"
+    },
+    {
+      "id": "c03",
+      "line1": "Das Cell Game beenden, weil es",
+      "line2": "keinen Sinn hat? Hat es doch!",
+      "jp": "このセルゲームは意味がないからやめろだと?意味はある!"
+    },
+    {
+      "id": "c04",
+      "line1": "Für mich ist es ein Hobby,",
+      "line2": "für euch geht es um die Erde!",
+      "jp": "私にはこれが趣味だし、お前たちには地球人を救うため。"
+    },
+    {
+      "id": "c05",
+      "line1": "Ich will nicht kämpfen...",
+      "line2": "",
+      "jp": "僕は本当は戦いたくないんだ。"
+    },
+    {
+      "id": "c06",
+      "line1": "Ich will niemanden töten.",
+      "line2": "",
+      "jp": "殺したくないんだよ。"
+    },
+    {
+      "id": "c07",
+      "line1": "Selbst ein Monster wie dich nicht.",
+      "line2": "Ich kämpfe nicht gern...",
+      "jp": "たとえお前みたいなひどいやつでも、お父さんみたいに戦ったりするの好きじゃないんだ。"
+    },
+    {
+      "id": "c08",
+      "line1": "Ich sehe wohl, dass du",
+      "line2": "nicht gern kämpfst.",
+      "jp": "貴様が戦いを好きじゃないのはよくわかった。"
+    },
+    {
+      "id": "c09",
+      "line1": "Aber warum du mich verschonen",
+      "line2": "willst, begreife ich nicht.",
+      "jp": "私を殺したくないという意味がよくわからないんだがね。"
+    },
+    {
+      "id": "c10",
+      "line1": "Nicht in hundert Jahren kannst",
+      "line2": "du mich töten! Oder etwa doch?!",
+      "jp": "貴様には百年経ってもこの私を殺すことはできぬ。どうだ?違うか!?"
+    },
+    {
+      "id": "c11",
+      "line1": "Langsam verstehe ich...",
+      "line2": "",
+      "jp": "僕にはだんだんわかってきたんだ。"
+    },
+    {
+      "id": "c12",
+      "line1": "warum Papa sagte, nur ich",
+      "line2": "könnte Cell besiegen.",
+      "jp": "お父さんがセルを倒せるのは僕だけだって言ったことが。"
+    },
+    {
+      "id": "c13",
+      "line1": "Wenn mich die Wut packt,",
+      "line2": "verliere ich die Kontrolle",
+      "jp": "僕は昔から怒りでカッとなると、自分の意思を超え、とんでもない力で…"
+    },
+    {
+      "id": "c14",
+      "line1": "und entfessle eine wilde Kraft.",
+      "line2": "",
+      "jp": "めちゃくちゃな戦いを始めてしまうらしいんだ。"
+    },
+    {
+      "id": "c15",
+      "line1": "Darauf zählt Papa wohl...",
+      "line2": "",
+      "jp": "だからきっとお父さんはそいつを計算して"
+    },
+    {
+      "id": "c16",
+      "line1": "Oh, welch ein Rechenfehler.",
+      "line2": "",
+      "jp": "おお、失敗だったな。"
+    },
+    {
+      "id": "c17",
+      "line1": "Was?",
+      "line2": "",
+      "jp": "え?"
+    },
+    {
+      "id": "c18",
+      "line1": "Dachtest du, das macht mir Angst?",
+      "line2": "Du bist doch nur ein Kind.",
+      "jp": "そんな話を聞いておじけづくとでも思ったのか?やはりガキだな。"
+    },
+    {
+      "id": "c19",
+      "line1": "Im Gegenteil, jetzt will ich",
+      "line2": "dich erst recht wütend machen!",
+      "jp": "それどころか私はどうしても貴様を怒らせたくなった。"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "scene": "daimao2_ev3",
+  "abs_sec": 9547,
+  "adpcm_sec": 26866,
+  "title": "Daimao: Fight 2 Event 3",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Hahahaha !",
+      "line2": "",
+      "jp": "ハッハッハッハッ!"
+    },
+    {
+      "id": "c01",
+      "line1": "Tu ne peux plus rien faire !",
+      "line2": "",
+      "jp": "どうすることもできんだろ。"
+    },
+    {
+      "id": "c02",
+      "line1": "C'est enfin terminé !",
+      "line2": "",
+      "jp": "ついに終わったぞ。"
+    },
+    {
+      "id": "c03",
+      "line1": "La victoire revient au grand",
+      "line2": "Piccolo Daimao !",
+      "jp": "ピッコロ大魔王様の勝利だ!"
+    }
+  ]
+}

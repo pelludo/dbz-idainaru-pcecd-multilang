@@ -1,0 +1,23 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.log
+.venv/
+venv/
+Dragon Ball Z - Idainaru Son Gokuu Densetsu (Japan) (FABT)/
+archive/
+build/
+extracted/
+patches/*.bps
+.pytest_cache/
+mesen/
+*.bin
+*.cue
+*.chd
+*.iso
+*.img
+*.pce
+*.wav
+*.bps
+*.ips
+*.xdelta

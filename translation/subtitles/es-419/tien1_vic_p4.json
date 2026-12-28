@@ -1,0 +1,99 @@
+{
+  "scene": "tien1_vic_p4",
+  "abs_sec": 13835,
+  "adpcm_sec": 35527,
+  "title": "22nd Budokai: Victory (Part 4)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "¡Pero papá y el Sr. Tenshinhan",
+      "line2": "estuvieron admirables los dos!",
+      "jp": "でも、父さんも天津飯さんも立派です。"
+    },
+    {
+      "id": "c01",
+      "line1": "¡Súper geniales!",
+      "line2": "",
+      "jp": "かっこいいー!"
+    },
+    {
+      "id": "c02",
+      "line1": "Después de eso, reconocieron",
+      "line2": "su valor mutuo,",
+      "jp": "この後お二人はお互いに実力を認め合って"
+    },
+    {
+      "id": "c03",
+      "line1": "y se volvieron aliados.",
+      "line2": "",
+      "jp": "共に戦う仲間となったのじゃ。"
+    },
+    {
+      "id": "c04",
+      "line1": "Me pregunto dónde estará",
+      "line2": "el Sr. Tenshinhan ahora mismo...",
+      "jp": "今頃どこにいるんだろうな、天津飯さん。"
+    },
+    {
+      "id": "c05",
+      "line1": "No te preocupes. Al seguir todos",
+      "line2": "el camino de las artes marciales,",
+      "jp": "なあに、共に武道の道を歩んでいれば"
+    },
+    {
+      "id": "c06",
+      "line1": "seguro volverán a verse algún día.",
+      "line2": "",
+      "jp": "また会える時も来るじゃろって。"
+    },
+    {
+      "id": "c07",
+      "line1": "¡Sí, tiene razón!",
+      "line2": "",
+      "jp": "そうですね。"
+    },
+    {
+      "id": "c08",
+      "line1": "¡Ay, caramba, ya es tan tarde!",
+      "line2": "",
+      "jp": "おーっとっとっと、もうこんな時間か。"
+    },
+    {
+      "id": "c09",
+      "line1": "¡Rápido, debo volver a ver",
+      "line2": "mi video de chicas lindas!",
+      "jp": "早く帰ってピチピチギャルのビデオを見ねばのう。"
+    },
+    {
+      "id": "c10",
+      "line1": "¡Chicas lindas! ¡Las espero",
+      "line2": "en Kame House!",
+      "jp": "ピチピチギャルのみんな! わしゃカメハウスにおるでのう。"
+    },
+    {
+      "id": "c11",
+      "line1": "¡¡Siempre son bienvenidas!!",
+      "line2": "",
+      "jp": "いつでも大歓迎じゃぞー!"
+    },
+    {
+      "id": "c12",
+      "line1": "Sigue tan animado como siempre...",
+      "line2": "",
+      "jp": "相変わらず、元気だなあ。"
+    },
+    {
+      "id": "c13",
+      "line1": "¡Oye, oye! ¡Pasemos al siguiente,",
+      "line2": "anda!",
+      "jp": "ねえねえ、次に行こうよ、次に。"
+    },
+    {
+      "id": "c14",
+      "line1": "¡Vamos con lo que sigue! ¡Un combate",
+      "line2": "aún más intenso te espera!",
+      "jp": "さあ、次のステージだ。さらに熱い戦いが君を待ってるぞ。"
+    }
+  ]
+}

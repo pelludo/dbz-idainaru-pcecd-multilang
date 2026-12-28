@@ -1,0 +1,51 @@
+{
+  "scene": "tao_vic_p1",
+  "abs_sec": 13067,
+  "adpcm_sec": 34783,
+  "title": "RR Army: Victory Ending (Part 1)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "P-Perdão!",
+      "line2": "",
+      "jp": "す、すまん。"
+    },
+    {
+      "id": "c01",
+      "line1": "Eu errei! Me perdoe!",
+      "line2": "Eu te imploro!",
+      "jp": "私が悪かった。許してくれ。頼む。"
+    },
+    {
+      "id": "c02",
+      "line1": "Eu juro! Nunca mais vou fazer",
+      "line2": "nada de ruim!",
+      "jp": "この通りだ。もう二度と悪いことはしない。"
+    },
+    {
+      "id": "c03",
+      "line1": "O-O que a gente faz?",
+      "line2": "",
+      "jp": "ど、どうする?"
+    },
+    {
+      "id": "c04",
+      "line1": "Hahaha! Você caiu direitinho!",
+      "line2": "",
+      "jp": "ハッハッハ! 引っかかったな! [?]"
+    },
+    {
+      "id": "c05",
+      "line1": "É uma bomba!!",
+      "line2": "",
+      "jp": "爆弾だー!"
+    },
+    {
+      "id": "c06",
+      "line1": "Adeus! Morra!!",
+      "line2": "",
+      "jp": "さらばだ、死ねー!"
+    }
+  ]
+}

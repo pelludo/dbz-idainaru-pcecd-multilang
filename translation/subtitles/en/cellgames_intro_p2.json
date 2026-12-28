@@ -1,0 +1,227 @@
+{
+  "scene": "cellgames_intro_p2",
+  "abs_sec": 18219,
+  "n_sec": 115,
+  "adpcm_sec": 40591,
+  "title": "Cell Games: Story Intro (Part 2)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.0,
+      "end_sec": 1.7,
+      "line1": "Finally, the final battle!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "とうとう最後のステージ。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 2.2,
+      "end_sec": 5.7,
+      "line1": "Our foe is the ultimate",
+      "line2": "Android,",
+      "vram_sub_spr": 31360,
+      "jp": "相手は史上最強、最悪の人造人間。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 6.2,
+      "end_sec": 7.5,
+      "line1": "Perfect Cell.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "完全体セルだ。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 7.8,
+      "end_sec": 10.0,
+      "line1": "This is thrilling, Gohan!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ドキドキするなぁ。悟飯くん!"
+    },
+    {
+      "id": "c04",
+      "start_sec": 10.1,
+      "end_sec": 10.9,
+      "line1": "Videl!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ビーデルさん!"
+    },
+    {
+      "id": "c05",
+      "start_sec": 12.6,
+      "end_sec": 16.1,
+      "line1": "Hey, Gohan! Why didn't you",
+      "line2": "invite me along?!",
+      "vram_sub_spr": 31360,
+      "jp": "ちょっと悟飯くん、なんであたしを呼んでくれないのよ。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 16.5,
+      "end_sec": 18.9,
+      "line1": "I want to see the real",
+      "line2": "Cell Games too!",
+      "vram_sub_spr": 31360,
+      "jp": "あたしだって本当のセルゲームを見たいのに。"
+    },
+    {
+      "id": "c07",
+      "start_sec": 19.1,
+      "end_sec": 20.5,
+      "line1": "W-Well, uh, you see...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "いや、あの、その…"
+    },
+    {
+      "id": "c08",
+      "start_sec": 21.4,
+      "end_sec": 25.1,
+      "line1": "Wahahaha! Hold it right there!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "あははは、ちょっと待ったー!"
+    },
+    {
+      "id": "c09",
+      "start_sec": 25.5,
+      "end_sec": 28.7,
+      "line1": "The undisputed world champ,",
+      "line2": "Mr. Satan, has arrived!",
+      "vram_sub_spr": 31360,
+      "jp": "ぶっちぎりの世界チャンピオン、ミスターサタン登場。"
+    },
+    {
+      "id": "c10",
+      "start_sec": 29.0,
+      "end_sec": 32.5,
+      "line1": "Hey, Videl! I won't let you",
+      "line2": "date a guy like him!",
+      "vram_sub_spr": 31360,
+      "jp": "こら、ビーデル!パパはそんな男と付き合うのは認めんぞ!"
+    },
+    {
+      "id": "c11",
+      "start_sec": 32.7,
+      "end_sec": 35.9,
+      "line1": "You can only date a man",
+      "line2": "stronger than your dad!",
+      "vram_sub_spr": 31360,
+      "jp": "お前が付き合っていいのはパパより強い男に限る。"
+    },
+    {
+      "id": "c12",
+      "start_sec": 36.4,
+      "end_sec": 40.7,
+      "line1": "Here he goes again...",
+      "line2": "Always so noisy...",
+      "vram_sub_spr": 31360,
+      "jp": "また始まった。いつも騒がしい人だなぁ。"
+    },
+    {
+      "id": "c13",
+      "start_sec": 41.8,
+      "end_sec": 44.1,
+      "line1": "Videl! Are you listening?!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ビーデル、聞いているのか?"
+    },
+    {
+      "id": "c14",
+      "start_sec": 45.0,
+      "end_sec": 48.5,
+      "line1": "Hey, Dad, we're about to watch",
+      "line2": "footage of the Cell Games.",
+      "vram_sub_spr": 31360,
+      "jp": "ねえパパ、これからセルゲームの映像を見るんだけど。"
+    },
+    {
+      "id": "c15",
+      "start_sec": 49.0,
+      "end_sec": 51.3,
+      "line1": "Want to watch your big",
+      "line2": "moment together?",
+      "vram_sub_spr": 31360,
+      "jp": "パパの大活躍一緒に見ていく?"
+    },
+    {
+      "id": "c16",
+      "start_sec": 52.0,
+      "end_sec": 53.3,
+      "line1": "C-Cell?!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "セ、セル!?"
+    },
+    {
+      "id": "c17",
+      "start_sec": 53.5,
+      "end_sec": 55.0,
+      "line1": "Well? What do you say?",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ねえ、どうする?"
+    },
+    {
+      "id": "c18",
+      "start_sec": 56.6,
+      "end_sec": 60.4,
+      "line1": "Abababa! My stomach hurts!",
+      "line2": "Sorry, Daddy's going home!",
+      "vram_sub_spr": 31360,
+      "jp": "あばばばばっ! 腹が痛い! すまん、パパは帰るぞ!"
+    },
+    {
+      "id": "c19",
+      "start_sec": 61.2,
+      "end_sec": 62.6,
+      "line1": "Good grief, what a racket...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "まったくうるさいんだから。"
+    },
+    {
+      "id": "c20",
+      "start_sec": 63.8,
+      "end_sec": 65.1,
+      "line1": "Are you sure, Videl?",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "いいの? ビーデルさん。"
+    },
+    {
+      "id": "c21",
+      "start_sec": 66.9,
+      "end_sec": 68.5,
+      "line1": "It's fine, just leave him.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "いいのよ、ほっとけば。"
+    },
+    {
+      "id": "c22",
+      "start_sec": 69.2,
+      "end_sec": 72.6,
+      "line1": "Big bro! Tell us about",
+      "line2": "the Cell Games already!",
+      "vram_sub_spr": 31360,
+      "jp": "兄ちゃん、早くセルゲーム教えてよ。"
+    },
+    {
+      "id": "c23",
+      "start_sec": 73.8,
+      "end_sec": 74.4,
+      "line1": "All right!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "よし!"
+    }
+  ]
+}

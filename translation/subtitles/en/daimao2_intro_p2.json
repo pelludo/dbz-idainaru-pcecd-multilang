@@ -1,0 +1,136 @@
+{
+  "scene": "daimao2_intro_p2",
+  "abs_sec": 14347,
+  "adpcm_sec": 36220,
+  "title": "Daimao: Fight 2 Intro (Part 2)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.9,
+      "end_sec": 2.7,
+      "line1": "Goku was defeated.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "悟空はやられてしまった。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 2.8,
+      "end_sec": 8.7,
+      "line1": "Piccolo Daimao gained eternal",
+      "line2": "youth and even killed Shenlong.",
+      "vram_sub_spr": 31360,
+      "jp": "ピッコロ大魔王は永遠の若さを手に入れ、その上シェンロンまでが殺されてしまったんだ。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 8.8,
+      "end_sec": 11.1,
+      "line1": "The world fell into crisis!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "世界は大ピンチに陥った。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 26.0,
+      "end_sec": 29.1,
+      "line1": "Did Dad die?!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "お父さん、死んじゃったの?"
+    },
+    {
+      "id": "c04",
+      "start_sec": 29.8,
+      "end_sec": 33.6,
+      "line1": "No! Yajirobe carried him",
+      "line2": "up Karin Tower,",
+      "vram_sub_spr": 31360,
+      "jp": "いや、ヤジロベーに担がれて、カリン塔へ登り、"
+    },
+    {
+      "id": "c05",
+      "start_sec": 33.7,
+      "end_sec": 38.3,
+      "line1": "he ate a Senzu to recover and",
+      "line2": "drank the Ultra Divine Water!",
+      "vram_sub_spr": 31360,
+      "jp": "仙豆を食べさせてもらって元気を回復し、超神水を飲んだんだ。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 38.8,
+      "end_sec": 40.5,
+      "line1": "Ultra Divine Water?",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "超神水?"
+    },
+    {
+      "id": "c07",
+      "start_sec": 41.7,
+      "end_sec": 47.1,
+      "line1": "It draws out all of your",
+      "line2": "hidden power,",
+      "vram_sub_spr": 31360,
+      "jp": "超神水は隠れた自分のパワーを全部出すことができる素晴らしい水なんだけど、"
+    },
+    {
+      "id": "c08",
+      "start_sec": 47.1,
+      "end_sec": 51.9,
+      "line1": "but all 14 who drank it",
+      "line2": "before him died.",
+      "vram_sub_spr": 31360,
+      "jp": "それまで飲んだ14人は全員死んでしまったくらい危険な水だった。"
+    },
+    {
+      "id": "c09",
+      "start_sec": 52.0,
+      "end_sec": 56.5,
+      "line1": "Yet Goku endured",
+      "line2": "the lethal agony,",
+      "vram_sub_spr": 31360,
+      "jp": "だけど悟空は超神水を飲んで死ぬほどの苦しみに耐え、"
+    },
+    {
+      "id": "c10",
+      "start_sec": 56.5,
+      "end_sec": 59.2,
+      "line1": "gaining overflowing power!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ついに溢れるほどのパワーを得たんだ。"
+    },
+    {
+      "id": "c11",
+      "start_sec": 60.5,
+      "end_sec": 64.3,
+      "line1": "Then he faced Piccolo Daimao",
+      "line2": "once again!",
+      "vram_sub_spr": 31360,
+      "jp": "そして再びピッコロ大魔王に相対したんだ。"
+    },
+    {
+      "id": "c12",
+      "start_sec": 65.2,
+      "end_sec": 67.5,
+      "line1": "Amazing as ever, Dad!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "さすがです、父さん。"
+    },
+    {
+      "id": "c13",
+      "start_sec": 67.9,
+      "end_sec": 70.2,
+      "line1": "Go get him, Dad!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "お父さん、頑張れー!"
+    }
+  ]
+}

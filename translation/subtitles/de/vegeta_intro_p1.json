@@ -1,0 +1,39 @@
+{
+  "scene": "vegeta_intro_p1",
+  "abs_sec": 15627,
+  "adpcm_sec": 38150,
+  "title": "Saiyan: Vegeta Intro (Part 1)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Endlich kommt Herr Vegeta",
+      "line2": "an die Reihe!",
+      "jp": "いよいよベジータさんの登場だ。"
+    },
+    {
+      "id": "c01",
+      "line1": "Trunks' Papa oder unser Papa,",
+      "line2": "wer war damals stärker?",
+      "jp": "トランクス君のパパと僕のお父さん、どっちが強かったの?"
+    },
+    {
+      "id": "c02",
+      "line1": "Natürlich Papa! Ich war damals",
+      "line2": "bei Herrn Piccolo im Training.",
+      "jp": "それは父さんさ。この時兄ちゃんはピッコロさんの厳しい修行を受けてたんだ。"
+    },
+    {
+      "id": "c03",
+      "line1": "So war es, Gohan.",
+      "line2": "",
+      "jp": "そうだったな、悟飯。"
+    },
+    {
+      "id": "c04",
+      "line1": "Die Kampfkraft der Saiyajin",
+      "line2": "war jenseits aller Grenzen.",
+      "jp": "戦闘民族サイヤ人の戦闘力は桁違いだったな。"
+    }
+  ]
+}

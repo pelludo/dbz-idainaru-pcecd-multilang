@@ -1,0 +1,40 @@
+{
+  "scene": "defeat_tao",
+  "abs_sec": 11787,
+  "n_sec": 45,
+  "adpcm_sec": 42071,
+  "title": "Defeat: Tao Pai Pai",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Mocoso, ya es hora de ir a dormir.",
+      "line2": "",
+      "jp": "ガキが、お休みの時間だぞ。"
+    },
+    {
+      "id": "c01",
+      "line1": "¡¡Dodonpa!!",
+      "line2": "",
+      "jp": "どどん波ー!"
+    },
+    {
+      "id": "c02",
+      "line1": "Papá... Perdimos...",
+      "line2": "",
+      "jp": "お父さん、負けちゃったよ。"
+    },
+    {
+      "id": "c03",
+      "line1": "La batalla apenas comienza.",
+      "line2": "",
+      "jp": "でもまだ戦いはこれからだ。"
+    },
+    {
+      "id": "c04",
+      "line1": "¡Resiste e inténtalo de nuevo!",
+      "line2": "",
+      "jp": "頑張ってまた挑戦してくれよ。"
+    }
+  ]
+}

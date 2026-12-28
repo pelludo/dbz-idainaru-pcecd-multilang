@@ -1,0 +1,88 @@
+{
+  "scene": "cellgames_ev5_p2",
+  "abs_sec": 21547,
+  "n_sec": 77,
+  "adpcm_sec": 31043,
+  "title": "Cell Games: Gohan vs Cell 2 (Part 2)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Son Gohan, se battre pour une",
+      "line2": "juste cause n'est pas un crime.",
+      "jp": "孫悟飯、正しいことのために戦うのは罪ではない。"
+    },
+    {
+      "id": "c01",
+      "line1": "Certains ennemis ne peuvent",
+      "line2": "être raisonnés.",
+      "jp": "話し合いなど通用しない相手もいるのだ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Libère ton esprit au gré",
+      "line2": "de ta colère.",
+      "jp": "精神を怒りのままに自由に解放してやれ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Je comprends ce que tu ressens,",
+      "line2": "mais ne te retiens plus.",
+      "jp": "気持ちはわかるが、もう我慢することはない。"
+    },
+    {
+      "id": "c04",
+      "line1": "Protège la nature et les",
+      "line2": "animaux que j'aimais tant.",
+      "jp": "俺の好きだった自然や動物たちを守ってやってくれ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Je compte sur toi...",
+      "line2": "",
+      "jp": "頼むぞ。"
+    },
+    {
+      "id": "c06",
+      "line1": "Mêle-toi de tes affaires,",
+      "line2": "tas de ferraille raté !",
+      "jp": "余計なお世話だ。出来損ないめ。"
+    },
+    {
+      "id": "c07",
+      "line1": "Ouaaah !!",
+      "line2": "",
+      "jp": "うわぁぁぁー!!"
+    },
+    {
+      "id": "c08",
+      "line1": "I-il a changé !",
+      "line2": "",
+      "jp": "か、変わった!"
+    },
+    {
+      "id": "c09",
+      "line1": "Je ne vous le pardonnerai pas !",
+      "line2": "",
+      "jp": "もう許さないぞ、お前たち。"
+    },
+    {
+      "id": "c10",
+      "line1": "Ne prends pas la grosse tête,",
+      "line2": "gamin.",
+      "jp": "いい気になるなよ、小僧。"
+    },
+    {
+      "id": "c11",
+      "line1": "Tu ne crois quand même pas",
+      "line2": "pouvoir me vaincre ?",
+      "jp": "まさか本気でこの私を倒せると思っているんじゃないだろうな。"
+    },
+    {
+      "id": "c12",
+      "line1": "Je peux vous vaincre.",
+      "line2": "",
+      "jp": "倒せるさ。"
+    }
+  ]
+}

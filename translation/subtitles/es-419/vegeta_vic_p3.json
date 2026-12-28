@@ -1,0 +1,40 @@
+{
+  "scene": "vegeta_vic_p3",
+  "abs_sec": 16011,
+  "n_sec": 43,
+  "adpcm_sec": 38745,
+  "title": "Saiyan: Victory Ending (Part 3)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Acorralado, Vegeta creó una luna",
+      "line2": "llena artificial y se",
+      "jp": "不利になったベジータは人工的に満月を作り出し、"
+    },
+    {
+      "id": "c01",
+      "line1": "transformó en mono gigante,",
+      "line2": "recuperando la ventaja.",
+      "jp": "大猿に変身し、一気に戦いを有利に展開していく。"
+    },
+    {
+      "id": "c02",
+      "line1": "Pero entonces Yajirobe cortó",
+      "line2": "la cola del mono gigante.",
+      "jp": "だがその時ヤジロベーが大猿の尻尾を切ってしまった。"
+    },
+    {
+      "id": "c03",
+      "line1": "Al final, con la Genkidama de",
+      "line2": "Goku y Gohan en mono gigante,",
+      "jp": "そのために最後は悟空の元気玉と大猿に変身した"
+    },
+    {
+      "id": "c04",
+      "line1": "lograron a duras penas",
+      "line2": "quedar empatados.",
+      "jp": "悟飯の攻撃でどうにか相打ちに持ち込んだんだ。"
+    }
+  ]
+}

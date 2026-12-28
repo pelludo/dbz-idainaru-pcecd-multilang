@@ -1,0 +1,46 @@
+{
+  "scene": "namek_freeza_air_ev_p1",
+  "abs_sec": 10699,
+  "n_sec": 22,
+  "adpcm_sec": 28505,
+  "title": "Namek: Freeza Air Event (Part 1)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Vous êtes bien tenace.",
+      "line2": "",
+      "jp": "しつこいやつだね。"
+    },
+    {
+      "id": "c01",
+      "line1": "Je commence à m'agacer.",
+      "line2": "",
+      "jp": "さすがにちょっとムッときたよ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Moi aussi !",
+      "line2": "",
+      "jp": "オラもだ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Finissons l'échauffement,",
+      "line2": "",
+      "jp": "ウォーミングアップはこれぐらいにして"
+    },
+    {
+      "id": "c04",
+      "line1": "si je passais aux choses sérieuses ?",
+      "line2": "",
+      "jp": "そろそろその気になろうかな。"
+    },
+    {
+      "id": "c05",
+      "line1": "Moi aussi !",
+      "line2": "",
+      "jp": "オラもだ。"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "scene": "namek_ss_goku_vs_freeza_2",
+  "abs_sec": 11083,
+  "n_sec": 23,
+  "adpcm_sec": 29518,
+  "title": "Namek: SS Goku vs Freeza 2",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Ti mostrerò il mio 100 per cento!",
+      "line2": "",
+      "jp": "こうなったら見せてやるぞ。100%の力を。"
+    },
+    {
+      "id": "c01",
+      "line1": "Non puoi sconfiggermi!",
+      "line2": "Preparati!",
+      "jp": "俺を倒せるわけがないんだ。覚悟しろ!"
+    },
+    {
+      "id": "c02",
+      "line1": "Perché la massima potenza ora?",
+      "line2": "Lo so bene.",
+      "jp": "なぜ今になってフルパワーを? わかってるぞ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Il tuo corpo non regge a lungo",
+      "line2": "tutta la tua potenza.",
+      "jp": "全力を使うとおめえの体そのもんが耐えらんねえからだ。"
+    },
+    {
+      "id": "c04",
+      "line1": "Non ti lascerò guadagnare",
+      "line2": "tempo.",
+      "jp": "時間を稼がせるわけにはいかねえ。"
+    },
+    {
+      "id": "c05",
+      "line1": "La faccio finita qui!!",
+      "line2": "",
+      "jp": "決着をつけてやるぞ!"
+    }
+  ]
+}

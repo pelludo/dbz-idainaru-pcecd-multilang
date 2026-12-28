@@ -1,0 +1,88 @@
+{
+  "scene": "cellgames_ev3",
+  "abs_sec": 18603,
+  "n_sec": 108,
+  "adpcm_sec": 41181,
+  "title": "Cell Games: Gohan Steps In",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "¡¡Guaaah!!",
+      "line2": "",
+      "jp": "[?]"
+    },
+    {
+      "id": "c01",
+      "line1": "Ese ataque no estuvo nada mal.",
+      "line2": "",
+      "jp": "今の攻撃はなかなかだったぞ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Vamos, recupere sus fuerzas",
+      "line2": "con sus Semillas.",
+      "jp": "さあ、仙豆とやらで体力を回復するがいい。"
+    },
+    {
+      "id": "c03",
+      "line1": "¡El verdadero combate comienza!",
+      "line2": "",
+      "jp": "これからが本当の勝負だ。"
+    },
+    {
+      "id": "c04",
+      "line1": "Detengo el combate.",
+      "line2": "",
+      "jp": "ほら、もうやめた。"
+    },
+    {
+      "id": "c05",
+      "line1": "Aunque siga peleando, no",
+      "line2": "puedo vencerte.",
+      "jp": "このまま戦ってもおめえにはかなわねえ。"
+    },
+    {
+      "id": "c06",
+      "line1": "¿Eh?",
+      "line2": "",
+      "jp": "え?"
+    },
+    {
+      "id": "c07",
+      "line1": "¡¿Papá, perdiste?!",
+      "line2": "",
+      "jp": "お父さん負けちゃったの?"
+    },
+    {
+      "id": "c08",
+      "line1": "No, papá tenía un plan",
+      "line2": "para ganar.",
+      "jp": "でもお父さんには勝算があったんだ。"
+    },
+    {
+      "id": "c09",
+      "line1": "Alguien capaz de vencer a Cell.",
+      "line2": "",
+      "jp": "必ずセルを倒す奴がいるって。"
+    },
+    {
+      "id": "c10",
+      "line1": "¡Es tu turno, Gohan!",
+      "line2": "Devuelve la paz al mundo.",
+      "jp": "おめえの出番だぞ、悟飯。平和な世の中を取り返してやるんだ。"
+    },
+    {
+      "id": "c11",
+      "line1": "Quieres ser investigador, ¿no?",
+      "line2": "",
+      "jp": "学者さんになりてんだろ?"
+    },
+    {
+      "id": "c12",
+      "line1": "¡Entendido! Lo intentaré.",
+      "line2": "",
+      "jp": "わかりました。やってみます。"
+    }
+  ]
+}

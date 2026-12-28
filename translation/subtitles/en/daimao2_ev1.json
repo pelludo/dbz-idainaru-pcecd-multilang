@@ -1,0 +1,91 @@
+{
+  "scene": "daimao2_ev1",
+  "abs_sec": 9291,
+  "adpcm_sec": 26547,
+  "title": "Daimao: Fight 2 Event 1",
+  "style": "dialogue",
+  "vram_sub_spr": 23552,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 1.9,
+      "end_sec": 3.7,
+      "line1": "Not bad...",
+      "line2": "",
+      "vram_sub_spr": 23552,
+      "jp": "やってくれたな。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 3.9,
+      "end_sec": 9.1,
+      "line1": "No one has ever wounded",
+      "line2": "Piccolo Daimao's pride this far...",
+      "vram_sub_spr": 23552,
+      "jp": "このピッコロ大魔王のプライドをこれほどまで傷つけた奴は、"
+    },
+    {
+      "id": "c02",
+      "start_sec": 9.2,
+      "end_sec": 11.3,
+      "line1": "You're the very first!",
+      "line2": "",
+      "vram_sub_spr": 23552,
+      "jp": "お前が初めてだ!"
+    },
+    {
+      "id": "c03",
+      "start_sec": 11.6,
+      "end_sec": 15.1,
+      "line1": "Come at me full force!",
+      "line2": "Give it everything you've got!",
+      "vram_sub_spr": 23552,
+      "jp": "思いっきり来るんだ。力を全部出すんだ。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 15.2,
+      "end_sec": 17.8,
+      "line1": "Show me your true power!",
+      "line2": "",
+      "vram_sub_spr": 23552,
+      "jp": "おめえの本当の力を見せてみろ。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 18.6,
+      "end_sec": 22.3,
+      "line1": "Heh, sharp as ever.",
+      "line2": "Well done.",
+      "vram_sub_spr": 23552,
+      "jp": "おお、よくわかったな。さすがだ。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 22.4,
+      "end_sec": 27.0,
+      "line1": "Fighting at full power",
+      "line2": "shortens my lifespan, you see.",
+      "vram_sub_spr": 23552,
+      "jp": "フルパワーで戦うと、わしの寿命が縮まるんでな。"
+    },
+    {
+      "id": "c07",
+      "start_sec": 27.3,
+      "end_sec": 32.3,
+      "line1": "I didn't want to use it, but",
+      "line2": "you leave me no choice!",
+      "vram_sub_spr": 23552,
+      "jp": "できれば使いたくなかったのだが、そうは言っておれんようだな。"
+    },
+    {
+      "id": "c08",
+      "start_sec": 47.8,
+      "end_sec": 50.8,
+      "line1": "Prepare yourself!!",
+      "line2": "",
+      "vram_sub_spr": 23552,
+      "jp": "覚悟はいいだろうな。"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "scene": "namek_freeza_air_ev_p1",
+  "abs_sec": 10699,
+  "n_sec": 22,
+  "adpcm_sec": 28505,
+  "title": "Namek: Freeza Air Event (Part 1)",
+  "style": "dialogue",
+  "vram_sub_spr": 27840,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.6,
+      "end_sec": 2.3,
+      "line1": "You're a persistent one.",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "しつこいやつだね。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 2.9,
+      "end_sec": 4.9,
+      "line1": "I'm actually getting irritated.",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "さすがにちょっとムッときたよ。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 6.2,
+      "end_sec": 7.4,
+      "line1": "Same here!",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "オラもだ。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 8.1,
+      "end_sec": 12.0,
+      "line1": "Enough warming up - I think it's",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "ウォーミングアップはこれぐらいにして"
+    },
+    {
+      "id": "c04",
+      "start_sec": 12.5,
+      "end_sec": 14.3,
+      "line1": "about time I got serious.",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "そろそろその気になろうかな。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 15.5,
+      "end_sec": 16.5,
+      "line1": "Me too!",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "オラもだ。"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "scene": "namek_freeza_ground_ev",
+  "abs_sec": 10827,
+  "n_sec": 22,
+  "adpcm_sec": 28781,
+  "title": "Namek: Freeza Ground Event",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Sie sind stark. Geradezu",
+      "line2": "erstaunlich, muss ich sagen.",
+      "jp": "君は強いよ。まさに驚異的と言っていいほどだね。"
+    },
+    {
+      "id": "c01",
+      "line1": "Danke sehr.",
+      "line2": "",
+      "jp": "そいつはどうも。"
+    },
+    {
+      "id": "c02",
+      "line1": "Doch der Kampf langweilt mich.",
+      "line2": "",
+      "jp": "でも、この戦いにも飽きてきたよ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Beenden wir es langsam.",
+      "line2": "",
+      "jp": "そろそろ決着をつけようと思うのだけど。"
+    },
+    {
+      "id": "c04",
+      "line1": "Eine letzte Frage.",
+      "line2": "",
+      "jp": "一応最後に聞いておこう。どうかな?"
+    },
+    {
+      "id": "c05",
+      "line1": "Wollen Sie mir dienen?",
+      "line2": "",
+      "jp": "僕の下で働いてみる気はないか?"
+    },
+    {
+      "id": "c06",
+      "line1": "Schade um diese Kraft.",
+      "line2": "",
+      "jp": "それだけの力を消してしまうのは惜しいよ。"
+    },
+    {
+      "id": "c07",
+      "line1": "Sie wären viel fähiger",
+      "line2": "als Hauptmann Ginyu.",
+      "jp": "ギニュー隊長より、よほどいい仕事をしてくれそうだからね。"
+    },
+    {
+      "id": "c08",
+      "line1": "Mach keine Witze.",
+      "line2": "",
+      "jp": "冗談じゃねえって。"
+    },
+    {
+      "id": "c09",
+      "line1": "Glaubst du, ich nehme an?",
+      "line2": "",
+      "jp": "オラがそんな申し出受けると思うか?"
+    },
+    {
+      "id": "c10",
+      "line1": "Das dachte ich mir.",
+      "line2": "",
+      "jp": "そう言うと思ったよ。"
+    },
+    {
+      "id": "c11",
+      "line1": "Saiyajin sind einfach",
+      "line2": "grenzenlos stur.",
+      "jp": "サイヤ人という連中はバカと言っていいほど頑固だから。"
+    },
+    {
+      "id": "c12",
+      "line1": "Dann bleibt Ihnen nur",
+      "line2": "ein Weg: der Tod.",
+      "jp": "じゃ、君に残された道はたった一つ。死ぬしかない。"
+    },
+    {
+      "id": "c13",
+      "line1": "Mal sehen! So leicht",
+      "line2": "falle ich nicht.",
+      "jp": "どうかな?そう簡単にはいかねえぞ。"
+    },
+    {
+      "id": "c14",
+      "line1": "Welch Mut! Doch ich",
+      "line2": "habe Sie durchschaut.",
+      "jp": "大した自信だね。だが僕は気づいてるよ。"
+    },
+    {
+      "id": "c15",
+      "line1": "Sie kämpfen angeblich ernst,",
+      "line2": "halten sich aber zurück.",
+      "jp": "君は本気で戦うと言っておきながら。まだかなりのパワーを残していると。"
+    },
+    {
+      "id": "c16",
+      "line1": "Erwischt, was?",
+      "line2": "",
+      "jp": "バレたか。"
+    },
+    {
+      "id": "c17",
+      "line1": "Selbst dann reichen nach",
+      "line2": "meiner Berechnung...",
+      "jp": "そいつを考えに入れても、僕の計算では…"
+    },
+    {
+      "id": "c18",
+      "line1": "etwa 50 Prozent, also die",
+      "line2": "Hälfte meiner Kraft,",
+      "jp": "約50%、つまりマックスパワーの半分も出せば。"
+    },
+    {
+      "id": "c19",
+      "line1": "um Sie zu Staub zu machen!",
+      "line2": "",
+      "jp": "君を宇宙の塵にすることができるんだ。"
+    },
+    {
+      "id": "c20",
+      "line1": "Was?!",
+      "line2": "",
+      "jp": "なに?!"
+    },
+    {
+      "id": "c21",
+      "line1": "Du übertreibst wohl!",
+      "line2": "",
+      "jp": "そいつはちょっと大げさだぜ。"
+    },
+    {
+      "id": "c22",
+      "line1": "Was für ein Bluff!",
+      "line2": "",
+      "jp": "ハッタリをかませすぎだ。"
+    },
+    {
+      "id": "c23",
+      "line1": "Es war amüsant.",
+      "line2": "",
+      "jp": "楽しかったよ。"
+    },
+    {
+      "id": "c24",
+      "line1": "Welch gutes Training! Das",
+      "line2": "ist wirklich lange her.",
+      "jp": "こんなに運動したのは本当に久しぶりだった。"
+    }
+  ]
+}

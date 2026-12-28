@@ -1,0 +1,58 @@
+{
+  "scene": "namek_ss_goku_vs_freeza_3",
+  "abs_sec": 20779,
+  "n_sec": 59,
+  "adpcm_sec": 29618,
+  "title": "Namek: SS Goku vs Freeza 3",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Alors, bien fait !",
+      "line2": "",
+      "jp": "どうだ、ざまあみろ!"
+    },
+    {
+      "id": "c01",
+      "line1": "Jamais un être tel que toi ne",
+      "line2": "pouvait vaincre le grand Freeza !",
+      "jp": "貴様ごときがこのフリーザ様に勝てるわけがなかったんだ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Espèce de vermine tenace !",
+      "line2": "",
+      "jp": "このしつこいくたばりぞこないめ!"
+    },
+    {
+      "id": "c03",
+      "line1": "Très bien, je vais te réduire",
+      "line2": "en miettes !",
+      "jp": "いいだろう、木端微塵にしてやる。"
+    },
+    {
+      "id": "c04",
+      "line1": "Comme ce Terrien !",
+      "line2": "",
+      "jp": "あの地球人のようにだ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Comme ce Terrien... ?",
+      "line2": "",
+      "jp": "あの地球人のように。"
+    },
+    {
+      "id": "c06",
+      "line1": "Tu parles de Kuririn...",
+      "line2": "",
+      "jp": "クリリンのことか。"
+    },
+    {
+      "id": "c07",
+      "line1": "Tu parles de Kuririn ?!",
+      "line2": "",
+      "jp": "クリリンのことかー!!"
+    }
+  ]
+}

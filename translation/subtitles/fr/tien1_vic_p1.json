@@ -1,0 +1,39 @@
+{
+  "scene": "tien1_vic_p1",
+  "abs_sec": 8907,
+  "adpcm_sec": 26290,
+  "title": "22nd Budokai: Victory (Part 1)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Je te préviens.",
+      "line2": "",
+      "jp": "忠告しておく。"
+    },
+    {
+      "id": "c01",
+      "line1": "Si tu encaisses cette attaque de",
+      "line2": "plein fouet, même toi, tu mourras.",
+      "jp": "この技をまともに喰らえば、さすがの貴様も間違いなく死ぬ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Je ne veux pas te tuer.",
+      "line2": "",
+      "jp": "貴様は殺したくない。"
+    },
+    {
+      "id": "c03",
+      "line1": "Alors esquive ! Compris ?!",
+      "line2": "",
+      "jp": "だからよけろ!いいな!"
+    },
+    {
+      "id": "c04",
+      "line1": "Tu dois l'esquiver !!",
+      "line2": "",
+      "jp": "避けるんだぞ!"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "scene": "daimao1_intro_p2",
+  "abs_sec": 14091,
+  "adpcm_sec": 35936,
+  "title": "Daimao: Fight 1 Intro (Part 2)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Sigillato in un cuociriso dal",
+      "line2": "Mafuba del Maestro Mutaito,",
+      "jp": "武天老師様の師匠である武泰斗様の魔封波で電子ジャーの中に封印されていた"
+    },
+    {
+      "id": "c01",
+      "line1": "Piccolo Daimao è risorto e cercava",
+      "line2": "le Sfere del Drago per ringiovanire.",
+      "jp": "ピッコロ大魔王が復活し、ドラゴンボールを集めて永遠の若さを手に入れようとしたんだ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Così Goku e Piccolo Daimao",
+      "line2": "si sono finalmente affrontati!",
+      "jp": "ついに悟空とピッコロ大魔王が戦うことになったんだ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Appena vedo un artista marziale,",
+      "line2": "mi viene voglia di ucciderlo...",
+      "jp": "わしは武道家を見ると、つい殺してみたくなってな。"
+    },
+    {
+      "id": "c04",
+      "line1": "anche un moccioso da nulla come te,",
+      "line2": "piccolo come una cacca di formica!",
+      "jp": "お前のようなアリのフンほどのクソガキでもだ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Sta' zitto, cacca di lumaca!",
+      "line2": "",
+      "jp": "うるせー!ナメクジのフン!"
+    }
+  ]
+}

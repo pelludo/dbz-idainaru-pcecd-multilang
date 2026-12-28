@@ -1,0 +1,93 @@
+{
+  "scene": "daimao2_intro_p2",
+  "abs_sec": 14347,
+  "adpcm_sec": 36220,
+  "title": "Daimao: Fight 2 Intro (Part 2)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Goku fue derrotado.",
+      "line2": "",
+      "jp": "悟空はやられてしまった。"
+    },
+    {
+      "id": "c01",
+      "line1": "Piccolo Daimao recuperó su juventud",
+      "line2": "y hasta mató a Shenlong.",
+      "jp": "ピッコロ大魔王は永遠の若さを手に入れ、その上シェンロンまでが殺されてしまったんだ。"
+    },
+    {
+      "id": "c02",
+      "line1": "¡El mundo corría un grave peligro!",
+      "line2": "",
+      "jp": "世界は大ピンチに陥った。"
+    },
+    {
+      "id": "c03",
+      "line1": "¡¿Papá murió?!",
+      "line2": "",
+      "jp": "お父さん、死んじゃったの?"
+    },
+    {
+      "id": "c04",
+      "line1": "¡No! Yajirobe lo cargó hasta la",
+      "line2": "cima de la torre Karin,",
+      "jp": "いや、ヤジロベーに担がれて、カリン塔へ登り、"
+    },
+    {
+      "id": "c05",
+      "line1": "donde una Semilla lo curó",
+      "line2": "¡antes de beber el Agua Ultra Sagrada!",
+      "jp": "仙豆を食べさせてもらって元気を回復し、超神水を飲んだんだ。"
+    },
+    {
+      "id": "c06",
+      "line1": "¿El Agua Ultra Sagrada?",
+      "line2": "",
+      "jp": "超神水?"
+    },
+    {
+      "id": "c07",
+      "line1": "Revela toda la fuerza oculta,",
+      "line2": "un agua prodigiosa, pero...",
+      "jp": "超神水は隠れた自分のパワーを全部出すことができる素晴らしい水なんだけど、"
+    },
+    {
+      "id": "c08",
+      "line1": "las 14 personas que la habían",
+      "line2": "bebido antes habían muerto.",
+      "jp": "それまで飲んだ14人は全員死んでしまったくらい危険な水だった。"
+    },
+    {
+      "id": "c09",
+      "line1": "Pero Goku soportó ese atroz",
+      "line2": "sufrimiento mortal,",
+      "jp": "だけど悟空は超神水を飲んで死ぬほどの苦しみに耐え、"
+    },
+    {
+      "id": "c10",
+      "line1": "¡y obtuvo una fuerza desbordante!",
+      "line2": "",
+      "jp": "ついに溢れるほどのパワーを得たんだ。"
+    },
+    {
+      "id": "c11",
+      "line1": "¡Luego enfrentó a Piccolo Daimao",
+      "line2": "una vez más!",
+      "jp": "そして再びピッコロ大魔王に相対したんだ。"
+    },
+    {
+      "id": "c12",
+      "line1": "¡Así se hace, papá!",
+      "line2": "",
+      "jp": "さすがです、父さん。"
+    },
+    {
+      "id": "c13",
+      "line1": "¡¡Ánimo, papá!!",
+      "line2": "",
+      "jp": "お父さん、頑張れー!"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "scene": "budokai23_intro_p3",
+  "abs_sec": 14987,
+  "n_sec": 115,
+  "adpcm_sec": 37276,
+  "title": "23rd Budokai: Intro (Part 3)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.5,
+      "end_sec": 1.5,
+      "line1": "Hey!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "おーい! [?]"
+    },
+    {
+      "id": "c01",
+      "start_sec": 1.7,
+      "end_sec": 4.1,
+      "line1": "Everyone, you all look",
+      "line2": "great!",
+      "vram_sub_spr": 31360,
+      "jp": "よーみんな、元気そうだなぁ。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 7.8,
+      "end_sec": 9.3,
+      "line1": "Now everyone's here.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "これでみんな揃ったな。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 11.2,
+      "end_sec": 14.1,
+      "line1": "Goku and the others breezed",
+      "line2": "through the preliminaries",
+      "vram_sub_spr": 31360,
+      "jp": "悟空さたちは軽く予選を勝ち抜いて"
+    },
+    {
+      "id": "c04",
+      "start_sec": 14.3,
+      "end_sec": 17.2,
+      "line1": "and entered the Tenkaichi",
+      "line2": "Budokai main tournament.",
+      "vram_sub_spr": 31360,
+      "jp": "天下一武道会本選に突入しただ。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 17.5,
+      "end_sec": 20.6,
+      "line1": "In Match 1, Tenshinhan faced",
+      "line2": "his fated rival,",
+      "vram_sub_spr": 31360,
+      "jp": "第1試合は天津飯が因縁の相手。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 20.9,
+      "end_sec": 23.3,
+      "line1": "beating Tao Pai Pai in",
+      "line2": "a single blow.",
+      "vram_sub_spr": 31360,
+      "jp": "タオパイパイを一撃で倒しただ。"
+    },
+    {
+      "id": "c07",
+      "start_sec": 25.0,
+      "end_sec": 26.1,
+      "line1": "That's Mom!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "お母さんだ!"
+    },
+    {
+      "id": "c08",
+      "start_sec": 27.1,
+      "end_sec": 30.2,
+      "line1": "Goku and I got engaged",
+      "line2": "in that very match!",
+      "vram_sub_spr": 31360,
+      "jp": "悟空さんとオラが結婚したのもこの試合だった。"
+    },
+    {
+      "id": "c09",
+      "start_sec": 30.5,
+      "end_sec": 33.3,
+      "line1": "My heart still flutters",
+      "line2": "just remembering it!",
+      "vram_sub_spr": 31360,
+      "jp": "今思い出しても胸がときめくべ。"
+    },
+    {
+      "id": "c10",
+      "start_sec": 35.1,
+      "end_sec": 37.1,
+      "line1": "That's so like Mom and Dad!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "お父さんとお母さんらしいや。"
+    },
+    {
+      "id": "c11",
+      "start_sec": 38.7,
+      "end_sec": 44.1,
+      "line1": "Ma Junior won Match 3, and",
+      "line2": "Shen - Kami-sama - won Match 4.",
+      "vram_sub_spr": 31360,
+      "jp": "第3試合はマジュニアが、第4試合は神様が乗り移ったシェンが勝って。"
+    },
+    {
+      "id": "c12",
+      "start_sec": 44.5,
+      "end_sec": 48.5,
+      "line1": "At last, the match between",
+      "line2": "Goku and Tenshinhan began!",
+      "vram_sub_spr": 31360,
+      "jp": "いよいよ悟空さと天津飯の戦いが始まったんだ。"
+    }
+  ]
+}

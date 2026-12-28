@@ -1,0 +1,13 @@
+1
+00:00:00,300 --> 00:00:02,800
+This game won't run
+on this card!
+
+2
+00:00:03,500 --> 00:00:05,400
+Turn off the power and
+swap it right now!
+
+3
+00:00:06,200 --> 00:00:07,500
+Got that?!

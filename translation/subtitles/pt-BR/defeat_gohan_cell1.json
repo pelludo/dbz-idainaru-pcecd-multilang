@@ -1,0 +1,22 @@
+{
+  "scene": "defeat_gohan_cell1",
+  "abs_sec": 19627,
+  "n_sec": 44,
+  "adpcm_sec": 42936,
+  "title": "Defeat: Gohan vs Cell 1",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Ahahaha! Que grande erro de",
+      "line2": "cálculo, Son Goku!",
+      "jp": "ハッハッハッハ、とんだ見当違いだったな、孫悟空。"
+    },
+    {
+      "id": "c01",
+      "line1": "Pai e filho, vão para o inferno!",
+      "line2": "",
+      "jp": "親子揃って地獄へ行け!"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "scene": "namek_freeza_air_ev_p2",
+  "abs_sec": 20523,
+  "n_sec": 72,
+  "adpcm_sec": 28578,
+  "title": "Namek: Freeza Air Event (Part 2)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Luftkampf oder Bodenkampf,",
+      "line2": "was liegt Ihnen mehr?",
+      "jp": "空中戦と地上戦、どっちがお得意だ?"
+    },
+    {
+      "id": "c01",
+      "line1": "Wenn ich wählen muss... eher",
+      "line2": "der Bodenkampf, schätze ich.",
+      "jp": "どっちかっちゅうと、地上戦かな。"
+    },
+    {
+      "id": "c02",
+      "line1": "Oh, du kämpfst am Boden,",
+      "line2": "wo ich am besten bin?",
+      "jp": "へぇ、オラの得意の地上戦で戦ってくれるっちゅうわけか。"
+    },
+    {
+      "id": "c03",
+      "line1": "Nett von dir... oder bist du",
+      "line2": "dir einfach zu sicher?",
+      "jp": "サービスがいいな。それとも余裕ってやつか?"
+    },
+    {
+      "id": "c04",
+      "line1": "Auch wenn es nicht so wirkt,",
+      "line2": "bin ich sehr freundlich.",
+      "jp": "こう見えても僕はとても優しいんだ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Also... Darf ich zuerst",
+      "line2": "angreifen?",
+      "jp": "さて、こっちから仕掛けてもいいか?"
+    },
+    {
+      "id": "c06",
+      "line1": "Aber natürlich.",
+      "line2": "",
+      "jp": "もちろんだよ。"
+    },
+    {
+      "id": "c07",
+      "line1": "Ganz wie Sie wünschen.",
+      "line2": "",
+      "jp": "お好きなように。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "scene": "vegeta_ev2",
+  "abs_sec": 10443,
+  "n_sec": 23,
+  "adpcm_sec": 28167,
+  "title": "Saiyan: Vegeta Event 2",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "I-impossibile!",
+      "line2": "",
+      "jp": "バ、バカなっ!"
+    },
+    {
+      "id": "c01",
+      "line1": "Ha superato la mia forza",
+      "line2": "combattiva!",
+      "jp": "お、俺の戦闘力を超えやがった。"
+    },
+    {
+      "id": "c02",
+      "line1": "C-com'è possibile",
+      "line2": "una cosa del genere?!",
+      "jp": "こ、こ、こんなことが、こんなことがあってたまるか!"
+    },
+    {
+      "id": "c03",
+      "line1": "Io sono un super élite!",
+      "line2": "",
+      "jp": "お、俺は超エリートだ。"
+    },
+    {
+      "id": "c04",
+      "line1": "Un guerriero di infimo livello",
+      "line2": "non può battermi!",
+      "jp": "あんな下級戦士にやられるわけがない!"
+    },
+    {
+      "id": "c05",
+      "line1": "Sono il numero uno",
+      "line2": "dell'universo!",
+      "jp": "俺が宇宙一なんだ!"
+    },
+    {
+      "id": "c06",
+      "line1": "Al diavolo questo pianeta!",
+      "line2": "",
+      "jp": "もうこんな星などいるもんか。"
+    },
+    {
+      "id": "c07",
+      "line1": "Ti ridurrò in polvere",
+      "line2": "insieme a tutta la Terra!",
+      "jp": "地球もろとも、粉々に打ち砕いてくれるぞー!"
+    }
+  ]
+}

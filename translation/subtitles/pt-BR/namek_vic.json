@@ -1,0 +1,58 @@
+{
+  "scene": "namek_vic",
+  "abs_sec": 17707,
+  "n_sec": 84,
+  "adpcm_sec": 40345,
+  "title": "Namek: Victory Ending",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Impossível!!",
+      "line2": "",
+      "jp": "[?]"
+    },
+    {
+      "id": "c01",
+      "line1": "Você mereceu, mas que fim",
+      "line2": "miserável para você.",
+      "jp": "自業自得とはいえ、貴様らしくない惨めな最後だったな。"
+    },
+    {
+      "id": "c02",
+      "line1": "Droga! Droga!!",
+      "line2": "",
+      "jp": "[?]"
+    },
+    {
+      "id": "c03",
+      "line1": "É incrível, mas agora",
+      "line2": "o meu papai é o mais forte!",
+      "jp": "すごいけど、でも今はパパの方が強いぞ。"
+    },
+    {
+      "id": "c04",
+      "line1": "O meu papai é o mais forte!",
+      "line2": "",
+      "jp": "お父さんの方が強いよ。"
+    },
+    {
+      "id": "c05",
+      "line1": "O meu papai!",
+      "line2": "",
+      "jp": "パパのほう。"
+    },
+    {
+      "id": "c06",
+      "line1": "Papai!",
+      "line2": "",
+      "jp": "お父さん!"
+    },
+    {
+      "id": "c07",
+      "line1": "Ufa... Parem de discutir.",
+      "line2": "Vamos para a próxima!",
+      "jp": "ふぅー、口喧嘩はやめて次のステージだ。"
+    }
+  ]
+}

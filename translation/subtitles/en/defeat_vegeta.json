@@ -1,0 +1,47 @@
+{
+  "scene": "defeat_vegeta",
+  "abs_sec": 12555,
+  "n_sec": 81,
+  "adpcm_sec": 42222,
+  "title": "Defeat: Vegeta",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 7.2,
+      "end_sec": 12.8,
+      "line1": "Now you see the gap between",
+      "line2": "the genius Vegeta and trash!",
+      "vram_sub_spr": 31360,
+      "jp": "思い知ったか?これが天才ベジータ様と貴様らザコとの差だ!"
+    },
+    {
+      "id": "c01",
+      "start_sec": 13.2,
+      "end_sec": 14.6,
+      "line1": "Die!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "死ねえ!"
+    },
+    {
+      "id": "c02",
+      "start_sec": 18.5,
+      "end_sec": 21.0,
+      "line1": "D-Dad, we lost...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "お、お父さん、負けちゃった…"
+    },
+    {
+      "id": "c03",
+      "start_sec": 21.7,
+      "end_sec": 25.4,
+      "line1": "The battle's far from over.",
+      "line2": "Don't give up! Keep trying!",
+      "vram_sub_spr": 31360,
+      "jp": "戦いはまだまだこれからだ。諦めないで頑張ってくれ!"
+    }
+  ]
+}

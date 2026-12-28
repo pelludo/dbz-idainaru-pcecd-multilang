@@ -1,0 +1,88 @@
+{
+  "scene": "budokai23_intro_p2",
+  "abs_sec": 14859,
+  "n_sec": 118,
+  "adpcm_sec": 37029,
+  "title": "23rd Budokai: Intro (Part 2)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Ouah, M. Tenshinhan et",
+      "line2": "M. Piccolo sont incroyables !",
+      "jp": "天津飯さんもピッコロさんもすごいなぁ。"
+    },
+    {
+      "id": "c01",
+      "line1": "C'est le premier combat de papa",
+      "line2": "une fois devenu grand.",
+      "jp": "成長したお父さんの初めての戦いだ。"
+    },
+    {
+      "id": "c02",
+      "line1": "J'ai trop hâte !",
+      "line2": "",
+      "jp": "楽しみだな。"
+    },
+    {
+      "id": "c03",
+      "line1": "Gohan ! Goten !",
+      "line2": "Qu'est-ce que vous faites ?!",
+      "jp": "悟飯、悟天、何やってるだ?"
+    },
+    {
+      "id": "c04",
+      "line1": "Qu'est-ce que vous fabriquez",
+      "line2": "dans un endroit pareil ?!",
+      "jp": "二人ともこんなところで何やってるだ?"
+    },
+    {
+      "id": "c05",
+      "line1": "Gohan, tes examens approchent",
+      "line2": "pas bientôt ?!",
+      "jp": "悟飯、おめえ学校の試験も近いんでねえのか?"
+    },
+    {
+      "id": "c06",
+      "line1": "Euh, ben, c'est-à-dire...",
+      "line2": "",
+      "jp": "いや、あのその"
+    },
+    {
+      "id": "c07",
+      "line1": "C'est ce que je voudrais dire,",
+      "line2": "mais...",
+      "jp": "と、言いてえとこだが。"
+    },
+    {
+      "id": "c08",
+      "line1": "on peut enfin revoir le visage",
+      "line2": "de Goku après tout ce temps !",
+      "jp": "まあ久しぶりに悟空さんの顔が見れるんだ。"
+    },
+    {
+      "id": "c09",
+      "line1": "Je passe l'éponge pour cette fois !",
+      "line2": "",
+      "jp": "勘弁してやるべ。"
+    },
+    {
+      "id": "c10",
+      "line1": "Ouf, tant mieux !",
+      "line2": "",
+      "jp": "よかったー。"
+    },
+    {
+      "id": "c11",
+      "line1": "Le 23e Tenkaichi Budokai...",
+      "line2": "",
+      "jp": "第23回天下一武道会は"
+    },
+    {
+      "id": "c12",
+      "line1": "c'était un tournoi vraiment",
+      "line2": "incroyable !",
+      "jp": "そりゃあすげえ大会だったぞ。"
+    }
+  ]
+}

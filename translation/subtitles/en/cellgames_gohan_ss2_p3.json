@@ -1,0 +1,74 @@
+{
+  "scene": "cellgames_gohan_ss2_p3",
+  "abs_sec": 18859,
+  "n_sec": 98,
+  "adpcm_sec": 41498,
+  "title": "Cell Games: Gohan SS2! (Part 3)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.4,
+      "end_sec": 1.2,
+      "line1": "This is bad!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "まずい!"
+    },
+    {
+      "id": "c01",
+      "start_sec": 3.2,
+      "end_sec": 6.3,
+      "line1": "Ahahaha! Twenty seconds left!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "あははははっ! あと20秒だ!"
+    },
+    {
+      "id": "c02",
+      "start_sec": 6.4,
+      "end_sec": 8.3,
+      "line1": "This match ends in a draw!",
+      "line2": "",
+      "vram_sub_spr": 28352,
+      "jp": "この勝負、引き分けだ!"
+    },
+    {
+      "id": "c03",
+      "start_sec": 9.6,
+      "end_sec": 11.0,
+      "line1": "Bye-bye, everyone...",
+      "line2": "",
+      "vram_sub_spr": 28352,
+      "jp": "バイバイ、みんな。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 14.8,
+      "end_sec": 18.0,
+      "line1": "You've done so well, Gohan.",
+      "line2": "You were amazing!",
+      "vram_sub_spr": 23744,
+      "jp": "ここまでよくやったな、悟飯。すごかったぞ。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 19.4,
+      "end_sec": 20.5,
+      "line1": "D-Dad!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "お、お父さん!"
+    },
+    {
+      "id": "c06",
+      "start_sec": 22.1,
+      "end_sec": 24.6,
+      "line1": "Tell Mom I'm sorry...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "母さんにすまねって言っといてくれ。"
+    }
+  ]
+}

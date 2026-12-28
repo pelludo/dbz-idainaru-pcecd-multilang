@@ -1,0 +1,52 @@
+{
+  "scene": "vegeta_intro_p2",
+  "abs_sec": 15755,
+  "adpcm_sec": 38316,
+  "title": "Saiyan: Vegeta Intro (Part 2)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Raditz, o irmão mais velho",
+      "line2": "de Son Goku,",
+      "jp": "孫悟空の兄であるラディッツが、"
+    },
+    {
+      "id": "c01",
+      "line1": "veio conquistar a Terra,",
+      "line2": "",
+      "jp": "地球を支配しようとやってきて"
+    },
+    {
+      "id": "c02",
+      "line1": "e a nossa luta começou.",
+      "line2": "",
+      "jp": "俺たちとの戦いが始まった。"
+    },
+    {
+      "id": "c03",
+      "line1": "À custa da vida de Son,",
+      "line2": "derrotamos Raditz primeiro.",
+      "jp": "孫の命と引き換えに、はじめはラディッツを倒した。"
+    },
+    {
+      "id": "c04",
+      "line1": "Depois, Nappa e Vegeta",
+      "line2": "vieram pelas Dragon Balls.",
+      "jp": "続いてナッパとベジータがドラゴンボールを狙ってやってきた。"
+    },
+    {
+      "id": "c05",
+      "line1": "Diante da força absurda deles,",
+      "line2": "fomos caindo um a um,",
+      "jp": "桁外れな奴らの戦闘力に、俺たちは次々と倒され、"
+    },
+    {
+      "id": "c06",
+      "line1": "e a Terra ficou à beira",
+      "line2": "da destruição.",
+      "jp": "地球は滅亡寸前まで追い込まれた。"
+    }
+  ],
+  "n_sec": 100
+}

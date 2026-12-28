@@ -1,0 +1,92 @@
+{
+  "scene": "piccolojr_ev3",
+  "abs_sec": 10187,
+  "n_sec": 65,
+  "adpcm_sec": 27771,
+  "title": "23rd: Piccolo Jr Event 3",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 3.1,
+      "end_sec": 4.5,
+      "line1": "I-it's over...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "お、終わった。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 8.6,
+      "end_sec": 10.6,
+      "line1": "Whoa... G-Goku?!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "うわー、ご、悟空?!"
+    },
+    {
+      "id": "c02",
+      "start_sec": 22.9,
+      "end_sec": 25.0,
+      "line1": "Ah! Goku!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "あっ、悟空!!"
+    },
+    {
+      "id": "c03",
+      "start_sec": 25.7,
+      "end_sec": 26.6,
+      "line1": "What?!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "なにっ!?"
+    },
+    {
+      "id": "c04",
+      "start_sec": 33.6,
+      "end_sec": 34.8,
+      "line1": "How's that?!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "どうだ?!"
+    },
+    {
+      "id": "c05",
+      "start_sec": 35.1,
+      "end_sec": 37.2,
+      "line1": "I somehow managed to",
+      "line2": "hang on!",
+      "vram_sub_spr": 31360,
+      "jp": "なんとかこらえちゃったもんね。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 38.1,
+      "end_sec": 40.5,
+      "line1": "I-impossible!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ば、ばかなー! [?]"
+    },
+    {
+      "id": "c07",
+      "start_sec": 41.0,
+      "end_sec": 42.2,
+      "line1": "N-no way!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "くっ、そんな!"
+    },
+    {
+      "id": "c08",
+      "start_sec": 43.4,
+      "end_sec": 44.9,
+      "line1": "The title is mine!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "優勝いただき!"
+    }
+  ]
+}

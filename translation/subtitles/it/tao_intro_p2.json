@@ -1,0 +1,99 @@
+{
+  "scene": "tao_intro_p2",
+  "abs_sec": 12939,
+  "adpcm_sec": 34513,
+  "title": "RR Army: Tao Pai Pai Intro (Part 2 - The Assassin)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Partito a cercare la sfera a 4 stelle",
+      "line2": "di suo nonno, Goku ha incontrato",
+      "jp": "じいちゃんの形見の四星球を探して旅に出た孫くんが出会ったのが"
+    },
+    {
+      "id": "c01",
+      "line1": "il peggiore e più temibile esercito",
+      "line2": "del mondo: il Red Ribbon!",
+      "jp": "世界最強、最悪の軍隊、レッドリボン軍だったのよ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Contro il Red Ribbon che bramava",
+      "line2": "le Sfere del Drago, Goku dominava.",
+      "jp": "ドラゴンボールを狙うレッドリボン軍と孫くんの戦いは断然孫くんが優勢だったわ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Così, come ultima carta,",
+      "line2": "l'esercito del Red Ribbon ha inviato",
+      "jp": "それでレッドリボン軍が最後の切り札として差し向けてきたのが"
+    },
+    {
+      "id": "c04",
+      "line1": "il più grande killer del mondo:",
+      "line2": "Tao Pai Pai!",
+      "jp": "世界一の殺し屋、タオパイパイだったのよ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Dodonpa!!",
+      "line2": "",
+      "jp": "どどん波ーッ!!!"
+    },
+    {
+      "id": "c06",
+      "line1": "Persino Goku non ha potuto nulla",
+      "line2": "contro la forza di Tao Pai Pai.",
+      "jp": "タオパイパイの強さの前に、流石の孫君も負けてしまったの。"
+    },
+    {
+      "id": "c07",
+      "line1": "Scampato per miracolo, Goku ha seguito",
+      "line2": "un duro allenamento da Karin,",
+      "jp": "でも、なんとか命が助かった孫くんは、カリン塔でカリン様から"
+    },
+    {
+      "id": "c08",
+      "line1": "in cima alla Torre di Karin, prima",
+      "line2": "di andare a prendersi la rivincita!",
+      "jp": "猛特訓を受け、再びタオパイパイに戦いを挑んだのよ。"
+    },
+    {
+      "id": "c09",
+      "line1": "Tao Pai Pai era davvero",
+      "line2": "così forte?!",
+      "jp": "タオパイパイってそんなに強いやつだったのか。"
+    },
+    {
+      "id": "c10",
+      "line1": "Forza, papà!!",
+      "line2": "",
+      "jp": "お父さん、がんばれー!"
+    },
+    {
+      "id": "c11",
+      "line1": "Consegna le Sfere del Drago da bravo.",
+      "line2": "",
+      "jp": "おとなしくドラゴンボールを渡せ。"
+    },
+    {
+      "id": "c12",
+      "line1": "O preferisci morire",
+      "line2": "sul serio stavolta?",
+      "jp": "それとも今度こそ本当に死にたいか?"
+    },
+    {
+      "id": "c13",
+      "line1": "Non te le darò mai!",
+      "line2": "",
+      "jp": "オラは渡さねえぞ! おめえなんかに"
+    },
+    {
+      "id": "c14",
+      "line1": "Non perderò più contro di te!",
+      "line2": "",
+      "jp": "もうやらねえかんな。"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "scene": "tien2_ev1",
+  "abs_sec": 9675,
+  "n_sec": 23,
+  "adpcm_sec": 26942,
+  "title": "23rd Budokai: Tenshinhan Event 1",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Son, du bist wirklich ein",
+      "line2": "unglaublicher Kerl...",
+      "jp": "孫よ、お前は全く凄いやつだ。"
+    },
+    {
+      "id": "c01",
+      "line1": "doch eines hat sich in drei",
+      "line2": "Jahren kaum verändert.",
+      "jp": "だがな、たった一つだけお前が3年前とあまり変わっていないものがある。"
+    },
+    {
+      "id": "c02",
+      "line1": "Das Allerwichtigste in",
+      "line2": "einem Kampf...",
+      "jp": "それは戦いにとって最も重要なこと。"
+    },
+    {
+      "id": "c03",
+      "line1": "Geschwindigkeit!",
+      "line2": "",
+      "jp": "スピードだ!"
+    }
+  ]
+}

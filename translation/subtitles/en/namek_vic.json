@@ -1,0 +1,83 @@
+{
+  "scene": "namek_vic",
+  "abs_sec": 17707,
+  "n_sec": 84,
+  "adpcm_sec": 40345,
+  "title": "Namek: Victory Ending",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 7.6,
+      "end_sec": 10.3,
+      "line1": "No way!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "[?]"
+    },
+    {
+      "id": "c01",
+      "start_sec": 12.2,
+      "end_sec": 16.5,
+      "line1": "You brought it on yourself, yet",
+      "line2": "what a pathetic end for you.",
+      "vram_sub_spr": 31360,
+      "jp": "自業自得とはいえ、貴様らしくない惨めな最後だったな。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 19.0,
+      "end_sec": 21.6,
+      "line1": "Dammit! Dammit!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "[?]"
+    },
+    {
+      "id": "c03",
+      "start_sec": 22.9,
+      "end_sec": 26.0,
+      "line1": "That's awesome, but my dad",
+      "line2": "is stronger right now!",
+      "vram_sub_spr": 31360,
+      "jp": "すごいけど、でも今はパパの方が強いぞ。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 26.4,
+      "end_sec": 28.5,
+      "line1": "My dad is way stronger!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "お父さんの方が強いよ。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 28.7,
+      "end_sec": 29.4,
+      "line1": "My dad is!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "パパのほう。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 29.4,
+      "end_sec": 30.5,
+      "line1": "Dad!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "お父さん!"
+    },
+    {
+      "id": "c07",
+      "start_sec": 32.0,
+      "end_sec": 35.7,
+      "line1": "Sigh... Quit bickering.",
+      "line2": "On to the next story!",
+      "vram_sub_spr": 31360,
+      "jp": "ふぅー、口喧嘩はやめて次のステージだ。"
+    }
+  ]
+}

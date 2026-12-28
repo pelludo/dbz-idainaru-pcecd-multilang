@@ -1,0 +1,34 @@
+{
+  "scene": "defeat_vegeta",
+  "abs_sec": 12555,
+  "n_sec": 81,
+  "adpcm_sec": 42222,
+  "title": "Defeat: Vegeta",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Entendeu? Essa é a diferença",
+      "line2": "entre o gênio Vegeta e lixos!",
+      "jp": "思い知ったか?これが天才ベジータ様と貴様らザコとの差だ!"
+    },
+    {
+      "id": "c01",
+      "line1": "Morra!!",
+      "line2": "",
+      "jp": "死ねえ!"
+    },
+    {
+      "id": "c02",
+      "line1": "P-papai, nós perdemos...",
+      "line2": "",
+      "jp": "お、お父さん、負けちゃった…"
+    },
+    {
+      "id": "c03",
+      "line1": "A luta está só começando.",
+      "line2": "Não desista, siga em frente!",
+      "jp": "戦いはまだまだこれからだ。諦めないで頑張ってくれ!"
+    }
+  ]
+}

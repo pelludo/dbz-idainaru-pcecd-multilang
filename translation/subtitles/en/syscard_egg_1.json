@@ -1,0 +1,47 @@
+{
+  "scene": "syscard_egg_1",
+  "abs_sec": 44260,
+  "n_sec": 16,
+  "adpcm_sec": 44115,
+  "title": "Wrong SysCard Egg #4 (Piccolo)",
+  "style": "dialogue",
+  "vram_sub_spr": 31744,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.9,
+      "end_sec": 2.2,
+      "line1": "Dragon Ball Z:",
+      "line2": "",
+      "vram_sub_spr": 31744,
+      "jp": "ドラゴンボールZ。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 2.7,
+      "end_sec": 5.4,
+      "line1": "The Legend of Son Goku",
+      "line2": "begins!",
+      "vram_sub_spr": 31744,
+      "jp": "偉大なる孫悟空伝説の始まり。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 6.0,
+      "end_sec": 7.2,
+      "line1": "Just kidding.",
+      "line2": "",
+      "vram_sub_spr": 31744,
+      "jp": "なんちゃって。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 8.1,
+      "end_sec": 8.9,
+      "line1": "Won't boot.",
+      "line2": "",
+      "vram_sub_spr": 31744,
+      "jp": "動かん!"
+    }
+  ]
+}

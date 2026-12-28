@@ -1,0 +1,65 @@
+{
+  "scene": "namek_ss_goku_vs_freeza_2",
+  "abs_sec": 11083,
+  "n_sec": 23,
+  "adpcm_sec": 29518,
+  "title": "Namek: SS Goku vs Freeza 2",
+  "style": "dialogue",
+  "vram_sub_spr": 27840,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 1.1,
+      "end_sec": 5.0,
+      "line1": "Then I'll show you 100 percent!",
+      "line2": "You can't beat me!",
+      "vram_sub_spr": 27840,
+      "jp": "こうなったら見せてやるぞ。100%の力を。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 5.2,
+      "end_sec": 8.4,
+      "line1": "No one can defeat me!",
+      "line2": "Brace yourself!",
+      "vram_sub_spr": 27840,
+      "jp": "俺を倒せるわけがないんだ。覚悟しろ!"
+    },
+    {
+      "id": "c02",
+      "start_sec": 9.1,
+      "end_sec": 12.8,
+      "line1": "Why full power now...?",
+      "line2": "I know why.",
+      "vram_sub_spr": 27840,
+      "jp": "なぜ今になってフルパワーを? わかってるぞ。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 13.3,
+      "end_sec": 17.0,
+      "line1": "Your body can't endure fighting",
+      "line2": "at full power for long.",
+      "vram_sub_spr": 27840,
+      "jp": "全力を使うとおめえの体そのもんが耐えらんねえからだ。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 18.5,
+      "end_sec": 20.5,
+      "line1": "I can't let you stall for time.",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "時間を稼がせるわけにはいかねえ。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 21.6,
+      "end_sec": 23.1,
+      "line1": "I'll finish this right now!!",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "決着をつけてやるぞ!"
+    }
+  ]
+}

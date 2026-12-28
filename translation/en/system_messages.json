@@ -1,0 +1,20 @@
+{
+  "system_messages": [
+    {
+      "id": "backup_ram_full_warning",
+      "sector_abs": 235,
+      "offset_in_sector": 462,
+      "max_bytes": 128,
+      "original_jp": "　　　＊　注意　＊　　　　　　　バックアップメモリ−の容量　　不足の為　ＳＡＶＥができません　　　　Ｐｕｓｈ　Ｒｕｎ！！　　",
+      "english": "  * WARNING! *   BACKUP  MEMORY IS FULL! NO SAVE PUSH RUN BUTTON"
+    },
+    {
+      "id": "super_system_card_warning",
+      "sector_abs": 235,
+      "offset_in_sector": 1141,
+      "max_bytes": 108,
+      "original_jp": "宇宙戦艦ヤマトはスーパーＣＤロムロム専用ソフトです。動作させるにはＳＵＰＥＲＳＹＳＴＥＭＣＡＲＤが必要です。",
+      "english": "DRAGON BALL Z REQUIRES SUPER SYSTEM CARD 3.0 TO RUN.  "
+    }
+  ]
+}

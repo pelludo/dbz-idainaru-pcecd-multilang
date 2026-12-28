@@ -1,0 +1,64 @@
+{
+  "scene": "daimao1_intro_p2",
+  "abs_sec": 14091,
+  "adpcm_sec": 35936,
+  "title": "Daimao: Fight 1 Intro (Part 2)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 2.3,
+      "end_sec": 8.5,
+      "line1": "Sealed in an electric rice cooker",
+      "line2": "by Master Mutaito's Mafuba,",
+      "vram_sub_spr": 31360,
+      "jp": "武天老師様の師匠である武泰斗様の魔封波で電子ジャーの中に封印されていた"
+    },
+    {
+      "id": "c01",
+      "start_sec": 8.5,
+      "end_sec": 14.6,
+      "line1": "Piccolo Daimao revived and sought",
+      "line2": "the Dragon Balls for eternal youth.",
+      "vram_sub_spr": 31360,
+      "jp": "ピッコロ大魔王が復活し、ドラゴンボールを集めて永遠の若さを手に入れようとしたんだ。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 17.1,
+      "end_sec": 21.1,
+      "line1": "At last, Goku and Piccolo Daimao",
+      "line2": "clashed in battle!",
+      "vram_sub_spr": 31360,
+      "jp": "ついに悟空とピッコロ大魔王が戦うことになったんだ。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 23.7,
+      "end_sec": 27.6,
+      "line1": "Whenever I see a martial artist,",
+      "line2": "I just have to kill them...",
+      "vram_sub_spr": 31360,
+      "jp": "わしは武道家を見ると、つい殺してみたくなってな。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 27.6,
+      "end_sec": 31.3,
+      "line1": "even a worthless little brat",
+      "line2": "like you!",
+      "vram_sub_spr": 31360,
+      "jp": "お前のようなアリのフンほどのクソガキでもだ。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 32.7,
+      "end_sec": 35.5,
+      "line1": "Shut up, slug droppings!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "うるせー!ナメクジのフン!"
+    }
+  ]
+}

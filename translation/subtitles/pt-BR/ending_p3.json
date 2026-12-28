@@ -1,0 +1,52 @@
+{
+  "scene": "ending_p3",
+  "abs_sec": 19243,
+  "n_sec": 123,
+  "adpcm_sec": 41817,
+  "title": "Final Ending (Part 3)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Ka-me-ha-me-ha!!",
+      "line2": "",
+      "jp": "かーめーはーめー波ー!"
+    },
+    {
+      "id": "c01",
+      "line1": "Acabou! Vou dar fim em você!",
+      "line2": "",
+      "jp": "さあ、終わりだ。終わりにしてやる!"
+    },
+    {
+      "id": "c02",
+      "line1": "Aguente firme, Gohan!",
+      "line2": "",
+      "jp": "こらえるんだ、悟飯!"
+    },
+    {
+      "id": "c03",
+      "line1": "Você ainda não liberou todo",
+      "line2": "o seu poder!",
+      "jp": "まだおめえは力を出し切ってねえぞ!"
+    },
+    {
+      "id": "c04",
+      "line1": "Faça a sua força explodir!",
+      "line2": "",
+      "jp": "力を爆発させろ!"
+    },
+    {
+      "id": "c05",
+      "line1": "Não se preocupe!",
+      "line2": "",
+      "jp": "気にすんな!"
+    },
+    {
+      "id": "c06",
+      "line1": "As Dragon Balls vão reparar",
+      "line2": "os danos na Terra!",
+      "jp": "地球へのダメージはドラゴンボールで元に戻る!"
+    }
+  ]
+}

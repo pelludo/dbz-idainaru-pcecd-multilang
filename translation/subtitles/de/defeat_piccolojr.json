@@ -1,0 +1,40 @@
+{
+  "scene": "defeat_piccolojr",
+  "abs_sec": 12427,
+  "n_sec": 61,
+  "adpcm_sec": 42557,
+  "title": "Defeat: Piccolo Jr",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Die Rache für Piccolo Daimao",
+      "line2": "vollstreckt Piccolo Daimao!",
+      "jp": "ピッコロ大魔王の仇は、ピッコロ大魔王が討っただ!"
+    },
+    {
+      "id": "c01",
+      "line1": "Jetzt mache ich dir den Garaus!!",
+      "line2": "",
+      "jp": "とどめだー!"
+    },
+    {
+      "id": "c02",
+      "line1": "Wir haben verloren, was...",
+      "line2": "",
+      "jp": "負けちゃったねー。"
+    },
+    {
+      "id": "c03",
+      "line1": "Gib nicht auf! Deine wahre",
+      "line2": "Kraft ist viel größer als das!",
+      "jp": "諦めるな。君の力はまだまだこんなもんじゃない。"
+    },
+    {
+      "id": "c04",
+      "line1": "Gib alles!",
+      "line2": "",
+      "jp": "頑張ってくれよ。"
+    }
+  ]
+}

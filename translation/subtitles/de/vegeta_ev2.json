@@ -1,0 +1,58 @@
+{
+  "scene": "vegeta_ev2",
+  "abs_sec": 10443,
+  "n_sec": 23,
+  "adpcm_sec": 28167,
+  "title": "Saiyan: Vegeta Event 2",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "U-Unmöglich!",
+      "line2": "",
+      "jp": "バ、バカなっ!"
+    },
+    {
+      "id": "c01",
+      "line1": "Er hat meine Kampfkraft",
+      "line2": "übertroffen!",
+      "jp": "お、俺の戦闘力を超えやがった。"
+    },
+    {
+      "id": "c02",
+      "line1": "W-Wie kann so etwas",
+      "line2": "nur passieren?!",
+      "jp": "こ、こ、こんなことが、こんなことがあってたまるか!"
+    },
+    {
+      "id": "c03",
+      "line1": "I-Ich bin ein Elite-Krieger!",
+      "line2": "",
+      "jp": "お、俺は超エリートだ。"
+    },
+    {
+      "id": "c04",
+      "line1": "Ein niederer Krieger kann",
+      "line2": "mich niemals besiegen!",
+      "jp": "あんな下級戦士にやられるわけがない!"
+    },
+    {
+      "id": "c05",
+      "line1": "Ich bin der Stärkste",
+      "line2": "im ganzen Universum!",
+      "jp": "俺が宇宙一なんだ!"
+    },
+    {
+      "id": "c06",
+      "line1": "Zur Hölle mit diesem Planeten!",
+      "line2": "",
+      "jp": "もうこんな星などいるもんか。"
+    },
+    {
+      "id": "c07",
+      "line1": "Ich pulverisiere dich",
+      "line2": "samt der ganzen Erde!",
+      "jp": "地球もろとも、粉々に打ち砕いてくれるぞー!"
+    }
+  ]
+}

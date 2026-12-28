@@ -1,0 +1,47 @@
+{
+  "scene": "namek_ss_goku_vs_freeza_1",
+  "abs_sec": 10955,
+  "n_sec": 24,
+  "adpcm_sec": 29421,
+  "title": "Namek: SS Goku vs Freeza 1",
+  "style": "dialogue",
+  "vram_sub_spr": 27840,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 1.5,
+      "end_sec": 4.3,
+      "line1": "Wh-who are you?!",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "な、な、何者だ!"
+    },
+    {
+      "id": "c01",
+      "start_sec": 5.4,
+      "end_sec": 11.8,
+      "line1": "You already know! I'm the Saiyan",
+      "line2": "who came from Earth to defeat you.",
+      "vram_sub_spr": 27840,
+      "jp": "とっくにご存知なんだろう?俺は地球から貴様を倒すためにやってきたサイヤ人。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 12.2,
+      "end_sec": 18.5,
+      "line1": "A gentle heart awakened by rage,",
+      "line2": "the legendary warrior...",
+      "vram_sub_spr": 27840,
+      "jp": "穏やかな心を持ちながら、激しい怒りによって目覚めた伝説の戦士。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 19.2,
+      "end_sec": 22.1,
+      "line1": "the Super Saiyan, Son Goku!",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "スーパーサイヤ人、孫悟空だ。"
+    }
+  ]
+}

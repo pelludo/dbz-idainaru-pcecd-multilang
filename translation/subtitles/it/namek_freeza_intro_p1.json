@@ -1,0 +1,82 @@
+{
+  "scene": "namek_freeza_intro_p1",
+  "abs_sec": 16811,
+  "n_sec": 74,
+  "adpcm_sec": 39091,
+  "title": "Namek: Freeza Intro (Part 1)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "È lui Freeza?",
+      "line2": "",
+      "jp": "あれがフリーザなの?"
+    },
+    {
+      "id": "c01",
+      "line1": "Sì. Il peggiore dell'universo,",
+      "line2": "amante del caos e del male.",
+      "jp": "ああ、宇宙最強最悪。破壊と暴力を愛する悪の戦士だ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Eccomi!",
+      "line2": "",
+      "jp": "到着!"
+    },
+    {
+      "id": "c03",
+      "line1": "Eh?!",
+      "line2": "",
+      "jp": "うわっ!"
+    },
+    {
+      "id": "c04",
+      "line1": "Trunks!",
+      "line2": "",
+      "jp": "トランクス君!"
+    },
+    {
+      "id": "c05",
+      "line1": "Non è giusto, Goten!",
+      "line2": "Mi hai lasciato fuori!",
+      "jp": "ずるいぞ、ゴテン。俺を仲間外れにして。"
+    },
+    {
+      "id": "c06",
+      "line1": "Trunks!",
+      "line2": "",
+      "jp": "トランクス!"
+    },
+    {
+      "id": "c07",
+      "line1": "Ah!",
+      "line2": "",
+      "jp": "あ!"
+    },
+    {
+      "id": "c08",
+      "line1": "Signor Vegeta...",
+      "line2": "",
+      "jp": "ベジータさん。"
+    },
+    {
+      "id": "c09",
+      "line1": "Dai, ci racconti del tuo",
+      "line2": "scontro con Freeza?",
+      "jp": "ねえねえフリーザってやつとの戦い話してくれない?"
+    },
+    {
+      "id": "c10",
+      "line1": "Moccioso... A chi credi",
+      "line2": "di parlare così?!",
+      "jp": "このガキ、誰に口を聞いているんだ?"
+    },
+    {
+      "id": "c11",
+      "line1": "Papà! Se non lo fai,",
+      "line2": "lo dico alla mamma!",
+      "jp": "パパ、話してくれないとママに言っちゃうよ。"
+    }
+  ]
+}

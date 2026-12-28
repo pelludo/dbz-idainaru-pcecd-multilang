@@ -1,0 +1,74 @@
+{
+  "scene": "piccolojr_intro_p1",
+  "abs_sec": 15243,
+  "n_sec": 26,
+  "adpcm_sec": 37565,
+  "title": "23rd: Piccolo Jr Intro (Part 1)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.1,
+      "end_sec": 2.2,
+      "line1": "Dad is so awesome!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "お父さん、すごいやー。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 3.0,
+      "end_sec": 5.9,
+      "line1": "Tenshinhan-san trained so hard,",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "天津飯さん、一生懸命修行したけど、"
+    },
+    {
+      "id": "c02",
+      "start_sec": 6.3,
+      "end_sec": 8.7,
+      "line1": "yet he still couldn't",
+      "line2": "beat Dad.",
+      "vram_sub_spr": 31360,
+      "jp": "やっぱりお父さんには勝てなかったですね。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 8.9,
+      "end_sec": 13.4,
+      "line1": "Goku beat Tenshinhan and",
+      "line2": "paid him back from 3 years ago.",
+      "vram_sub_spr": 31360,
+      "jp": "そういうことだ。悟空さが天津飯に勝って3年前のお返しをしたわけだべ。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 13.6,
+      "end_sec": 16.5,
+      "line1": "But the real battle is",
+      "line2": "only just beginning!",
+      "vram_sub_spr": 31360,
+      "jp": "でも本当の戦いはこれから始まるだ。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 16.8,
+      "end_sec": 19.4,
+      "line1": "He's fighting Piccolo-san",
+      "line2": "next, right?",
+      "vram_sub_spr": 31360,
+      "jp": "ピッコロさんと戦うんですね。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 21.2,
+      "end_sec": 22.1,
+      "line1": "Exactly!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "んだ!"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "scene": "ending_p4",
+  "abs_sec": 19371,
+  "n_sec": 87,
+  "adpcm_sec": 41982,
+  "title": "Final Ending (Part 4)",
+  "style": "dialogue",
+  "vram_sub_spr": 19648,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.1,
+      "end_sec": 1.1,
+      "line1": "Farewell!!",
+      "line2": "",
+      "vram_sub_spr": 19648,
+      "jp": "さらばだー!"
+    },
+    {
+      "id": "c01",
+      "start_sec": 5.8,
+      "end_sec": 7.3,
+      "line1": "Now!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "今だー!"
+    }
+  ]
+}

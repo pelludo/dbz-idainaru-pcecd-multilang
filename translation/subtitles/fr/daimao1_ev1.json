@@ -1,0 +1,39 @@
+{
+  "scene": "daimao1_ev1",
+  "abs_sec": 9163,
+  "adpcm_sec": 26415,
+  "title": "Daimao: Fight 1 Event",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Dire qu'il existe quelqu'un capable",
+      "line2": "de me mettre le dos au sol...",
+      "jp": "わしの背中を地につけさせる奴がこの世におるとはな。"
+    },
+    {
+      "id": "c01",
+      "line1": "Je comprends pourquoi mes minables",
+      "line2": "sbires n'ont rien pu faire.",
+      "jp": "なるほど。あの程度の手下どもでは手に負えなかったわけだ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Un gêneur comme toi doit tout",
+      "line2": "simplement disparaître !",
+      "jp": "お前のような奴は、当然消し去るしかあるまい。"
+    },
+    {
+      "id": "c03",
+      "line1": "Je vais te montrer la terreur",
+      "line2": "du grand Piccolo Daimao !",
+      "jp": "とくと見せてやろう、このピッコロ大魔王様の凄まじさを。"
+    },
+    {
+      "id": "c04",
+      "line1": "Pff ! Jamais je ne perdrai",
+      "line2": "contre un type comme toi !",
+      "jp": "ふん、絶対オラお前なんかに負けねえぞ。"
+    }
+  ]
+}

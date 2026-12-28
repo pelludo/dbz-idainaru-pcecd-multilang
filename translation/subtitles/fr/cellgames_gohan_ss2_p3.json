@@ -1,0 +1,52 @@
+{
+  "scene": "cellgames_gohan_ss2_p3",
+  "abs_sec": 18859,
+  "n_sec": 98,
+  "adpcm_sec": 41498,
+  "title": "Cell Games: Gohan SS2! (Part 3)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "C'est mauvais !",
+      "line2": "",
+      "jp": "まずい!"
+    },
+    {
+      "id": "c01",
+      "line1": "Ahahaha ! Encore 20 secondes !",
+      "line2": "",
+      "jp": "あははははっ! あと20秒だ!"
+    },
+    {
+      "id": "c02",
+      "line1": "Ce combat finit par un nul !",
+      "line2": "",
+      "jp": "この勝負、引き分けだ!"
+    },
+    {
+      "id": "c03",
+      "line1": "Au revoir, tout le monde...",
+      "line2": "",
+      "jp": "バイバイ、みんな。"
+    },
+    {
+      "id": "c04",
+      "line1": "Tu t'es bien battu, Gohan.",
+      "line2": "Tu as été formidable !",
+      "jp": "ここまでよくやったな、悟飯。すごかったぞ。"
+    },
+    {
+      "id": "c05",
+      "line1": "P-Papa !!",
+      "line2": "",
+      "jp": "お、お父さん!"
+    },
+    {
+      "id": "c06",
+      "line1": "Dis à maman que je suis désolé...",
+      "line2": "",
+      "jp": "母さんにすまねって言っといてくれ。"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "scene": "namek_freeza_intro_p2",
+  "abs_sec": 16939,
+  "n_sec": 62,
+  "adpcm_sec": 39283,
+  "title": "Namek: Freeza Intro (Part 2)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Nach dem Kampf gegen mich",
+      "line2": "",
+      "jp": "俺との戦いが終わった後。"
+    },
+    {
+      "id": "c01",
+      "line1": "flogen Bulma und die anderen",
+      "line2": "im Raumschiff nach Namek.",
+      "jp": "ブルマたちは宇宙船でナメック星へ向かった。"
+    },
+    {
+      "id": "c02",
+      "line1": "Mit Nameks Dragon Balls wollten",
+      "line2": "sie Piccolo wiederbeleben.",
+      "jp": "ナメック星のドラゴンボールでピッコロたちを生き返らせようとした。"
+    },
+    {
+      "id": "c03",
+      "line1": "Doch auch ich, geheilt auf",
+      "line2": "Planet Freeza Nr. 79,",
+      "jp": "そしてそこには惑星フリーザナンバー79で傷の手当てを受けたこの俺と"
+    },
+    {
+      "id": "c04",
+      "line1": "und Freeza, der alles über",
+      "line2": "Scouter belauscht hatte,",
+      "jp": "スカウターで会話を盗み聞きしやがったフリーザたちも永遠の若さと命を手に入れるために"
+    },
+    {
+      "id": "c05",
+      "line1": "jagten die Dragon Balls",
+      "line2": "für das ewige Leben.",
+      "jp": "ドラゴンボールを求めていた。"
+    }
+  ]
+}

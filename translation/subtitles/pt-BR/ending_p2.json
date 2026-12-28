@@ -1,0 +1,136 @@
+{
+  "scene": "ending_p2",
+  "abs_sec": 22059,
+  "n_sec": 57,
+  "adpcm_sec": 31671,
+  "title": "Final Ending (Part 2)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "P-papai?! Onde você está?!",
+      "line2": "",
+      "jp": "お、お父さん、まさか、どこ?"
+    },
+    {
+      "id": "c01",
+      "line1": "No Outro Mundo.",
+      "line2": "",
+      "jp": "あの世さ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Kaio-sama está me ajudando a",
+      "line2": "falar com você agora.",
+      "jp": "界王様に手伝ってもらって、今だけ特別に喋ってんだ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Mande um Kamehameha com tudo",
+      "line2": "contra Cell também!",
+      "jp": "おめえもセルみてえに、思いっきりかめはめ波をぶちかましてやれ。"
+    },
+    {
+      "id": "c04",
+      "line1": "Assim você vai vencer!",
+      "line2": "Com certeza absoluta!",
+      "jp": "そうすりゃ必ず勝てるさ。絶対に!"
+    },
+    {
+      "id": "c05",
+      "line1": "Mas agora eu só consigo usar",
+      "line2": "um braço...",
+      "jp": "だけど今の僕は片腕しか使えないし。"
+    },
+    {
+      "id": "c06",
+      "line1": "e meu ki já caiu pela metade...",
+      "line2": "",
+      "jp": "気だって、もう半分以下に。"
+    },
+    {
+      "id": "c07",
+      "line1": "Fique tranquilo, você vence!",
+      "line2": "",
+      "jp": "大丈夫だ、勝てる。"
+    },
+    {
+      "id": "c08",
+      "line1": "Acredite na sua própria força!",
+      "line2": "",
+      "jp": "自分の力を信じろ。"
+    },
+    {
+      "id": "c09",
+      "line1": "Mostre a todos a força que",
+      "line2": "nós dois criamos juntos!",
+      "jp": "最後に見せてくれよ。俺たち二人で作った力を。"
+    },
+    {
+      "id": "c10",
+      "line1": "Entendido!",
+      "line2": "",
+      "jp": "わかりました。"
+    },
+    {
+      "id": "c11",
+      "line1": "Vou dar tudo de mim!",
+      "line2": "",
+      "jp": "やれるだけのことはやってみます。"
+    },
+    {
+      "id": "c12",
+      "line1": "Aguente firme! Se perder agora,",
+      "line2": "",
+      "jp": "頑張れ、このまんまやられたんじゃ。"
+    },
+    {
+      "id": "c13",
+      "line1": "nós teremos morrido em vão!",
+      "line2": "",
+      "jp": "オラたちはただの犬死にだ。"
+    },
+    {
+      "id": "c14",
+      "line1": "Vingue a minha morte!",
+      "line2": "",
+      "jp": "仇を討ってくれ。"
+    },
+    {
+      "id": "c15",
+      "line1": "Me desculpe, papai...",
+      "line2": "",
+      "jp": "ごめんなさい、お父さん。"
+    },
+    {
+      "id": "c16",
+      "line1": "Foi por minha arrogância que",
+      "line2": "você acabou morrendo...",
+      "jp": "僕が調子に乗ってしまったせいで、死なせてしまって。"
+    },
+    {
+      "id": "c17",
+      "line1": "Não se preocupe com isso!",
+      "line2": "",
+      "jp": "気にすんな。"
+    },
+    {
+      "id": "c18",
+      "line1": "Eu vou me divertir muito aqui",
+      "line2": "com Kaio-sama e os outros.",
+      "jp": "オラはこっちで界王様とかと楽しくやっからよ。"
+    },
+    {
+      "id": "c19",
+      "line1": "E você, viva feliz na Terra!",
+      "line2": "",
+      "jp": "おめえは地球で楽しく生きるんだ。"
+    },
+    {
+      "id": "c20",
+      "line1": "Sim!",
+      "line2": "",
+      "jp": "はい。"
+    }
+  ]
+}

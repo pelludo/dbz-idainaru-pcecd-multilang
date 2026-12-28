@@ -1,0 +1,93 @@
+{
+  "scene": "tien1_intro_p1",
+  "abs_sec": 13451,
+  "adpcm_sec": 35055,
+  "title": "22nd Budokai: Story Intro (Part 1)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "É a primeira luta do papai",
+      "line2": "contra o Sr. Tenshinhan!",
+      "jp": "天津飯さんと父さんの初対決だ。"
+    },
+    {
+      "id": "c01",
+      "line1": "Essa luta vai ser incrível!",
+      "line2": "",
+      "jp": "きっとすごい戦いだぞ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Ei, ei! Quem é o Sr. Tenshinhan?",
+      "line2": "",
+      "jp": "ねえねえ、天津飯さんって誰?"
+    },
+    {
+      "id": "c03",
+      "line1": "Ah é, verdade que você não o",
+      "line2": "conhece, Goten.",
+      "jp": "そうか、悟天は知らないんだよなぁ。"
+    },
+    {
+      "id": "c04",
+      "line1": "Ei... hã? O que é isso?",
+      "line2": "",
+      "jp": "あの、あれ?何だ?"
+    },
+    {
+      "id": "c05",
+      "line1": "Eba! Garotas lindas de todo",
+      "line2": "o país, vocês estão bem?!",
+      "jp": "イエーイ!全国のピチピチギャルたち元気かの?"
+    },
+    {
+      "id": "c06",
+      "line1": "Eu sou o grande Muten Roshi,",
+      "line2": "também chamado de Kamesennin!",
+      "jp": "わしが天下無敵の武天老師、またの名を亀仙人じゃ。"
+    },
+    {
+      "id": "c07",
+      "line1": "Com... com licença...",
+      "line2": "",
+      "jp": "あ、あのー。"
+    },
+    {
+      "id": "c08",
+      "line1": "Como, Gohan? Ah, entendi,",
+      "line2": "entendi!",
+      "jp": "なんじゃと悟飯。ああ、そうかそうか。"
+    },
+    {
+      "id": "c09",
+      "line1": "Quer que EU seja o comentarista?",
+      "line2": "Bom, se você insiste...",
+      "jp": "ぜひこのわしに解説をしてほしいとな。しょうがないの。"
+    },
+    {
+      "id": "c10",
+      "line1": "Sou tímido e sensível, mas",
+      "line2": "vou assumir o papel com prazer!",
+      "jp": "シャイでナイーブなワシじゃが、解説役を務めさせてもらおうかの。"
+    },
+    {
+      "id": "c11",
+      "line1": "Nossa, essa vai longe...",
+      "line2": "",
+      "jp": "まいったなぁ。"
+    },
+    {
+      "id": "c12",
+      "line1": "Foi três anos após a batalha",
+      "line2": "contra o Exército Red Ribbon...",
+      "jp": "あれはレッドリボン軍との戦いから3年がたって。"
+    },
+    {
+      "id": "c13",
+      "line1": "no vigésimo segundo Tenkaichi Budokai!",
+      "line2": "",
+      "jp": "第22回、天下一武道会が開かれた時じゃ。"
+    }
+  ]
+}

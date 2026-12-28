@@ -1,0 +1,100 @@
+{
+  "scene": "daimao2_vic",
+  "abs_sec": 14603,
+  "adpcm_sec": 36650,
+  "title": "Daimao: Victory Ending",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 3.5,
+      "end_sec": 6.7,
+      "line1": "I'm putting everything I have",
+      "line2": "into this one punch!",
+      "vram_sub_spr": 31360,
+      "jp": "オラのすべてをこの拳にかける!"
+    },
+    {
+      "id": "c01",
+      "start_sec": 7.3,
+      "end_sec": 9.9,
+      "line1": "I'll blast you right back!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "弾き返してくれるわー!"
+    },
+    {
+      "id": "c02",
+      "start_sec": 10.3,
+      "end_sec": 12.3,
+      "line1": "Pierce right through!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "貫けー!"
+    },
+    {
+      "id": "c03",
+      "start_sec": 23.6,
+      "end_sec": 26.0,
+      "line1": "I won!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "勝ったぞー!"
+    },
+    {
+      "id": "c04",
+      "start_sec": 27.4,
+      "end_sec": 32.6,
+      "line1": "Don't think the Demon Clan",
+      "line2": "will just vanish like this!",
+      "vram_sub_spr": 31360,
+      "jp": "こ、このまま、魔族が消えてなくなると思うな。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 36.4,
+      "end_sec": 41.3,
+      "line1": "My child... one day, avenge",
+      "line2": "your father's grudge!",
+      "vram_sub_spr": 31360,
+      "jp": "我が子よ、いつの日か父の恨みを晴らしてくれ。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 41.4,
+      "end_sec": 45.5,
+      "line1": "Never let the roots of evil",
+      "line2": "die out... Ugh...",
+      "vram_sub_spr": 31360,
+      "jp": "悪の根を絶やしてはならんぞ。"
+    },
+    {
+      "id": "c07",
+      "start_sec": 47.4,
+      "end_sec": 52.5,
+      "line1": "So Dad's fight with Piccolo",
+      "line2": "Daimao was really that intense...",
+      "vram_sub_spr": 31360,
+      "jp": "ピッコロ大魔王と父さんとの戦いはこんなにすごかったのか。"
+    },
+    {
+      "id": "c08",
+      "start_sec": 52.7,
+      "end_sec": 57.4,
+      "line1": "Hey, big bro! What's next?!",
+      "line2": "Let's hurry and go!",
+      "vram_sub_spr": 31360,
+      "jp": "ねえねえ兄ちゃん、次は、次は?早く行こうよ!"
+    },
+    {
+      "id": "c09",
+      "start_sec": 57.9,
+      "end_sec": 62.4,
+      "line1": "Y-yeah... All right, let's head",
+      "line2": "to the next story!",
+      "vram_sub_spr": 31360,
+      "jp": "そ、そうだな。じゃ、次のステージにゴーだ!"
+    }
+  ]
+}

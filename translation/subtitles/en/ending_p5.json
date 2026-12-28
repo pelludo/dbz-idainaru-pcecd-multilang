@@ -1,0 +1,209 @@
+{
+  "scene": "ending_p5",
+  "abs_sec": 20267,
+  "n_sec": 99,
+  "adpcm_sec": 43635,
+  "title": "Final Ending (Part 5)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 1.3,
+      "end_sec": 5.2,
+      "line1": "We did it! Awesome!",
+      "line2": "That was the best!!",
+      "vram_sub_spr": 31360,
+      "jp": "やったやったー!すごい、最高だわ。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 5.6,
+      "end_sec": 8.4,
+      "line1": "I was only able to win",
+      "line2": "with Dad's power.",
+      "vram_sub_spr": 31360,
+      "jp": "父さんのパワーを借りて、僕は勝つことができたんだ。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 9.2,
+      "end_sec": 13.3,
+      "line1": "Seriously, my dad told",
+      "line2": "such a huge lie...",
+      "vram_sub_spr": 31360,
+      "jp": "パパったら、とんでもない嘘ついて。まったく…"
+    },
+    {
+      "id": "c03",
+      "start_sec": 14.6,
+      "end_sec": 18.3,
+      "line1": "It's fine! Mr. Satan is",
+      "line2": "Earth's champ, after all.",
+      "vram_sub_spr": 31360,
+      "jp": "別にいいよ。ミスターサタンは人間のチャンピオンなんだしね。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 18.8,
+      "end_sec": 20.2,
+      "line1": "It's natural he couldn't win.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "勝てなくても仕方ないよ。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 21.4,
+      "end_sec": 24.6,
+      "line1": "Still, you and your dad",
+      "line2": "were the ones who beat Cell.",
+      "vram_sub_spr": 31360,
+      "jp": "でも、悟飯くんとお父さんがセルを倒したんじゃない。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 25.0,
+      "end_sec": 26.8,
+      "line1": "Why didn't you tell the truth?",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "なんで本当のことを言わなかったの?"
+    },
+    {
+      "id": "c07",
+      "start_sec": 27.4,
+      "end_sec": 30.3,
+      "line1": "As long as the Z Fighters",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "父さんの偉大さは、僕とZ戦士のみんな。"
+    },
+    {
+      "id": "c08",
+      "start_sec": 30.7,
+      "end_sec": 33.5,
+      "line1": "and Bulma know how great",
+      "line2": "Dad is, that's enough.",
+      "vram_sub_spr": 31360,
+      "jp": "それにブルマさんたちが分かっててくれればそれでいいんだ。"
+    },
+    {
+      "id": "c09",
+      "start_sec": 34.3,
+      "end_sec": 36.2,
+      "line1": "That's the kind of man Dad is.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "僕の父さん、そういう男なんだ。"
+    },
+    {
+      "id": "c10",
+      "start_sec": 36.4,
+      "end_sec": 40.2,
+      "line1": "Son Goku really is amazing.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "本当にすごい人なのね。孫悟空って、ただ…"
+    },
+    {
+      "id": "c11",
+      "start_sec": 40.4,
+      "end_sec": 43.7,
+      "line1": "Not just strong... Truly",
+      "line2": "the greatest man in the world.",
+      "vram_sub_spr": 31360,
+      "jp": "ただ強いだけじゃない。本当に世界一の男ね。"
+    },
+    {
+      "id": "c12",
+      "start_sec": 44.4,
+      "end_sec": 45.2,
+      "line1": "Yeah!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "そうだよ。"
+    },
+    {
+      "id": "c13",
+      "start_sec": 46.2,
+      "end_sec": 48.5,
+      "line1": "Aw, stop it! You're making",
+      "line2": "me blush!",
+      "vram_sub_spr": 31360,
+      "jp": "ほめすぎだ。オラ照れっちまうぞ。"
+    },
+    {
+      "id": "c14",
+      "start_sec": 51.7,
+      "end_sec": 53.2,
+      "line1": "It's Dad!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "お、お父さんだー!"
+    },
+    {
+      "id": "c15",
+      "start_sec": 55.8,
+      "end_sec": 57.6,
+      "line1": "Hey! How've you been?",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "どう?元気か?"
+    },
+    {
+      "id": "c16",
+      "start_sec": 59.2,
+      "end_sec": 60.8,
+      "line1": "Dad...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "お父さん。"
+    },
+    {
+      "id": "c17",
+      "start_sec": 61.2,
+      "end_sec": 62.9,
+      "line1": "Listen, Gohan, Goten.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "いいか、悟飯、悟天。"
+    },
+    {
+      "id": "c18",
+      "start_sec": 63.3,
+      "end_sec": 66.5,
+      "line1": "From now on, you two will",
+      "line2": "forge a brand-new legend.",
+      "vram_sub_spr": 31360,
+      "jp": "これからはおめえたちが新しい伝説を作っていくんだ。"
+    },
+    {
+      "id": "c19",
+      "start_sec": 67.1,
+      "end_sec": 67.8,
+      "line1": "Got it?!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "分かったな。"
+    },
+    {
+      "id": "c20",
+      "start_sec": 69.2,
+      "end_sec": 69.9,
+      "line1": "Yes!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "はーい!"
+    },
+    {
+      "id": "c21",
+      "start_sec": 73.2,
+      "end_sec": 74.9,
+      "line1": "See you around, everyone!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "じゃあみんな、また会おうな!"
+    }
+  ]
+}

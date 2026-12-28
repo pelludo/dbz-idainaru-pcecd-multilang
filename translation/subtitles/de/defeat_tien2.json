@@ -1,0 +1,28 @@
+{
+  "scene": "defeat_tien2",
+  "abs_sec": 12299,
+  "n_sec": 16,
+  "adpcm_sec": 42516,
+  "title": "Defeat: Tenshinhan 2",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Mist... Papa hat verloren...",
+      "line2": "",
+      "jp": "うーん、お父さん負けちゃった。"
+    },
+    {
+      "id": "c01",
+      "line1": "Der Kampf fängt erst an.",
+      "line2": "",
+      "jp": "まだまだ戦いはこれからだ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Kopf hoch, nicht aufgeben!",
+      "line2": "",
+      "jp": "めげないで、頑張ってくれ。"
+    }
+  ]
+}

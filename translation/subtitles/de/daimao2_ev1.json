@@ -1,0 +1,63 @@
+{
+  "scene": "daimao2_ev1",
+  "abs_sec": 9291,
+  "adpcm_sec": 26547,
+  "title": "Daimao: Fight 2 Event 1",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Dafür wirst du büßen...",
+      "line2": "",
+      "jp": "やってくれたな。"
+    },
+    {
+      "id": "c01",
+      "line1": "Noch nie hat jemand den Stolz",
+      "line2": "von Piccolo Daimao so verletzt...",
+      "jp": "このピッコロ大魔王のプライドをこれほどまで傷つけた奴は、"
+    },
+    {
+      "id": "c02",
+      "line1": "Du bist der Allererste!",
+      "line2": "",
+      "jp": "お前が初めてだ!"
+    },
+    {
+      "id": "c03",
+      "line1": "Komm mit voller Kraft! Gib",
+      "line2": "alles, was du hast!",
+      "jp": "思いっきり来るんだ。力を全部出すんだ。"
+    },
+    {
+      "id": "c04",
+      "line1": "Zeig mir deine wahre Stärke!",
+      "line2": "",
+      "jp": "おめえの本当の力を見せてみろ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Heh, du hast es durchschaut.",
+      "line2": "Nicht schlecht.",
+      "jp": "おお、よくわかったな。さすがだ。"
+    },
+    {
+      "id": "c06",
+      "line1": "Mit voller Kraft zu kämpfen",
+      "line2": "verkürzt mein Leben.",
+      "jp": "フルパワーで戦うと、わしの寿命が縮まるんでな。"
+    },
+    {
+      "id": "c07",
+      "line1": "Ich wollte es vermeiden, doch",
+      "line2": "du lässt mir keine Wahl!",
+      "jp": "できれば使いたくなかったのだが、そうは言っておれんようだな。"
+    },
+    {
+      "id": "c08",
+      "line1": "Bist du bereit?!",
+      "line2": "",
+      "jp": "覚悟はいいだろうな。"
+    }
+  ]
+}

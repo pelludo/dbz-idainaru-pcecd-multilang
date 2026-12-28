@@ -1,0 +1,88 @@
+{
+  "scene": "namek_ss_goku_vs_freeza_4",
+  "abs_sec": 20907,
+  "n_sec": 24,
+  "adpcm_sec": 29759,
+  "title": "Namek: SS Goku vs Freeza 4",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Ich höre auf.",
+      "line2": "",
+      "jp": "やめだ。"
+    },
+    {
+      "id": "c01",
+      "line1": "W-Was?! Wie meinst du das,",
+      "line2": "du hörst auf?!",
+      "jp": "な、なんだ?や、やめとはどういうことだ?"
+    },
+    {
+      "id": "c02",
+      "line1": "Deine 100 Prozent haben dich",
+      "line2": "erschöpft. Dein Ki sinkt rapide.",
+      "jp": "貴様は100%のパワーを使った反動でピークを過ぎ、気がどんどん減っている。"
+    },
+    {
+      "id": "c03",
+      "line1": "Weiterzukämpfen hat keinen",
+      "line2": "Sinn mehr.",
+      "jp": "これ以上戦っても無駄だと俺は思い始めた。"
+    },
+    {
+      "id": "c04",
+      "line1": "Mir reicht es. Dein Stolz",
+      "line2": "liegt schon in Trümmern.",
+      "jp": "もう俺の気は済んだ。貴様のプライドはすでにズタズタだ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Du hieltest dich für unbesiegbar,",
+      "line2": "doch jemand übertraf dich.",
+      "jp": "この世で誰も超えるはずのねえ自分を超える者が現れてしまった。"
+    },
+    {
+      "id": "c06",
+      "line1": "Und es war nur ein Saiyajin.",
+      "line2": "",
+      "jp": "しかもそいつは、たかがサイヤ人だった。"
+    },
+    {
+      "id": "c07",
+      "line1": "Dich jetzt voller Angst zu",
+      "line2": "besiegen, bringt nichts.",
+      "jp": "今の怯え始めた貴様を倒しても意味はねえ。"
+    },
+    {
+      "id": "c08",
+      "line1": "Leb weiter mit diesem Schock,",
+      "line2": "still im Verborgenen.",
+      "jp": "ショックを受けたまま生き続けるがいい。ひっそりとな。"
+    },
+    {
+      "id": "c09",
+      "line1": "W-Was...",
+      "line2": "",
+      "jp": "な、うわっ。"
+    },
+    {
+      "id": "c10",
+      "line1": "Tu nie wieder Böses. Ich will",
+      "line2": "dein Gesicht nie mehr sehen!",
+      "jp": "二度と悪さすんじゃねえぞ。おめえの面はもう見たくねえ!"
+    },
+    {
+      "id": "c11",
+      "line1": "Mach dich nicht lustig...!",
+      "line2": "",
+      "jp": "ふざけるなっ…!"
+    },
+    {
+      "id": "c12",
+      "line1": "Niemals werde ich verlieren!!",
+      "line2": "",
+      "jp": "俺が負けるかー!"
+    }
+  ]
+}

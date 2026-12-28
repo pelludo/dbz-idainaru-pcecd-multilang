@@ -1,0 +1,64 @@
+{
+  "scene": "daimao2_ev2",
+  "abs_sec": 9419,
+  "adpcm_sec": 26755,
+  "title": "Daimao: Fight 2 Event 2",
+  "style": "dialogue",
+  "vram_sub_spr": 23552,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 1.5,
+      "end_sec": 5.2,
+      "line1": "Come on, that barely even",
+      "line2": "scratched you!",
+      "vram_sub_spr": 23552,
+      "jp": "待て、大して効いてねえはずだぞ。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 5.3,
+      "end_sec": 8.2,
+      "line1": "That Kamehameha was just",
+      "line2": "a warning shot!",
+      "vram_sub_spr": 23552,
+      "jp": "今のかめはめ波はただの脅しだぞ。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 8.4,
+      "end_sec": 12.8,
+      "line1": "Y-you... Are you a monster?!",
+      "line2": "",
+      "vram_sub_spr": 23552,
+      "jp": "き、貴様、化け物か?"
+    },
+    {
+      "id": "c03",
+      "start_sec": 14.0,
+      "end_sec": 15.8,
+      "line1": "Speak for yourself!",
+      "line2": "",
+      "vram_sub_spr": 23552,
+      "jp": "それはお互い様だ!"
+    },
+    {
+      "id": "c04",
+      "start_sec": 16.6,
+      "end_sec": 21.6,
+      "line1": "This fight isn't over until",
+      "line2": "one of us is blown to bits!",
+      "vram_sub_spr": 23552,
+      "jp": "この勝負はどっちかがバラバラにならなきゃ終わんねえぞ。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 22.6,
+      "end_sec": 25.7,
+      "line1": "And of course, that'll be YOU!",
+      "line2": "",
+      "vram_sub_spr": 23552,
+      "jp": "無論、貴様だ!"
+    }
+  ]
+}

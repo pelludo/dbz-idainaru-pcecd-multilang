@@ -1,0 +1,28 @@
+{
+  "scene": "piccolojr_ev2",
+  "abs_sec": 10059,
+  "n_sec": 25,
+  "adpcm_sec": 27675,
+  "title": "23rd: Piccolo Jr Event 2",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "U-Unverzeihlich!",
+      "line2": "",
+      "jp": "ゆ、許せんぞ。"
+    },
+    {
+      "id": "c01",
+      "line1": "Mich so in die Enge zu",
+      "line2": "treiben!",
+      "jp": "この俺をここまで追い詰めるとは!"
+    },
+    {
+      "id": "c02",
+      "line1": "Spüre den letzten Trumpf des",
+      "line2": "großen Piccolo Daimao!",
+      "jp": "ピッコロ大魔王様の最後の賭けを受けてみるがいい!"
+    }
+  ]
+}

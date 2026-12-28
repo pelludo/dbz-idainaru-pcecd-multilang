@@ -1,0 +1,40 @@
+{
+  "scene": "namek_freeza_intro_p4",
+  "abs_sec": 17195,
+  "n_sec": 81,
+  "adpcm_sec": 39524,
+  "title": "Namek: Freeza Intro (Part 4)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "La force de Freeza transformé",
+      "line2": "était inhumaine.",
+      "jp": "変身したフリーザの強さは、この世のものとは思えないほどだった。"
+    },
+    {
+      "id": "c01",
+      "line1": "Rageant... Ni moi plus fort,",
+      "line2": "ni Piccolo ressuscité",
+      "jp": "悔しいが、パワーアップした俺も、ドラゴンボールで復活したピッコロも"
+    },
+    {
+      "id": "c02",
+      "line1": "n'avons pu le toucher.",
+      "line2": "",
+      "jp": "全く手が出なかった。"
+    },
+    {
+      "id": "c03",
+      "line1": "Alors que je tombais, Kakarot",
+      "line2": "enfin rétabli apparut.",
+      "jp": "この俺が倒れた時、やっと回復したカカロットが現れやがった。"
+    },
+    {
+      "id": "c04",
+      "line1": "Et ainsi commença",
+      "line2": "la bataille finale.",
+      "jp": "そして、最終決戦が始まったんだ。"
+    }
+  ]
+}

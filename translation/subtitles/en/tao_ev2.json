@@ -1,0 +1,73 @@
+{
+  "scene": "tao_ev2",
+  "abs_sec": 8651,
+  "adpcm_sec": 26085,
+  "title": "RR Army: Tao Pai Pai Event 2",
+  "style": "dialogue",
+  "vram_sub_spr": 27840,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 2.8,
+      "end_sec": 5.1,
+      "line1": "So you're finally dead, eh?",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "やっと死におったか。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 5.3,
+      "end_sec": 7.9,
+      "line1": "By the time you realized how",
+      "line2": "terrifying a pro assassin is...",
+      "vram_sub_spr": 27840,
+      "jp": "殺しのプロの恐ろしさに気づいた時には、"
+    },
+    {
+      "id": "c02",
+      "start_sec": 8.0,
+      "end_sec": 10.6,
+      "line1": "...it was already far too late.",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "もうすでに手遅れだったわけだ。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 13.6,
+      "end_sec": 17.3,
+      "line1": "You really are tough...",
+      "line2": "That actually hurt!",
+      "vram_sub_spr": 27840,
+      "jp": "さすがにやるなぁ。結構効いたぞ。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 18.3,
+      "end_sec": 20.4,
+      "line1": "Wh-what are you, a monster?!",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "バケモンか、貴様。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 21.9,
+      "end_sec": 23.4,
+      "line1": "I've read all your moves!",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "手の内は読んだ。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 23.7,
+      "end_sec": 26.4,
+      "line1": "Now my counterattack begins!",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "今度は俺の反撃開始だ!"
+    }
+  ]
+}

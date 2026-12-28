@@ -1,0 +1,45 @@
+{
+  "scene": "daimao2_ev2",
+  "abs_sec": 9419,
+  "adpcm_sec": 26755,
+  "title": "Daimao: Fight 2 Event 2",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Hey, das hat dir wohl kaum",
+      "line2": "etwas ausgemacht!",
+      "jp": "待て、大して効いてねえはずだぞ。"
+    },
+    {
+      "id": "c01",
+      "line1": "Das Kamehameha war nur eine",
+      "line2": "Warnung!",
+      "jp": "今のかめはめ波はただの脅しだぞ。"
+    },
+    {
+      "id": "c02",
+      "line1": "D-Du... Bist du ein Monster?!",
+      "line2": "",
+      "jp": "き、貴様、化け物か?"
+    },
+    {
+      "id": "c03",
+      "line1": "Das sagst ausgerechnet du!",
+      "line2": "",
+      "jp": "それはお互い様だ!"
+    },
+    {
+      "id": "c04",
+      "line1": "Dieser Kampf endet erst, wenn",
+      "line2": "einer von uns in Stücken liegt!",
+      "jp": "この勝負はどっちかがバラバラにならなきゃ終わんねえぞ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Und natürlich bist DU das!",
+      "line2": "",
+      "jp": "無論、貴様だ!"
+    }
+  ]
+}

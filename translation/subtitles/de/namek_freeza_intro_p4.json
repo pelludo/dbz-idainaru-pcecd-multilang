@@ -1,0 +1,40 @@
+{
+  "scene": "namek_freeza_intro_p4",
+  "abs_sec": 17195,
+  "n_sec": 81,
+  "adpcm_sec": 39524,
+  "title": "Namek: Freeza Intro (Part 4)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Freezas verwandelte Kraft",
+      "line2": "war nicht von dieser Welt.",
+      "jp": "変身したフリーザの強さは、この世のものとは思えないほどだった。"
+    },
+    {
+      "id": "c01",
+      "line1": "Verflucht... Weder ich noch",
+      "line2": "der wiederbelebte Piccolo",
+      "jp": "悔しいが、パワーアップした俺も、ドラゴンボールで復活したピッコロも"
+    },
+    {
+      "id": "c02",
+      "line1": "konnten ihm etwas anhaben.",
+      "line2": "",
+      "jp": "全く手が出なかった。"
+    },
+    {
+      "id": "c03",
+      "line1": "Als ich fiel, tauchte endlich",
+      "line2": "der geheilte Kakarot auf.",
+      "jp": "この俺が倒れた時、やっと回復したカカロットが現れやがった。"
+    },
+    {
+      "id": "c04",
+      "line1": "Und so begann der",
+      "line2": "letzte Kampf.",
+      "jp": "そして、最終決戦が始まったんだ。"
+    }
+  ]
+}

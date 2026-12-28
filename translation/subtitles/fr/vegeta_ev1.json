@@ -1,0 +1,64 @@
+{
+  "scene": "vegeta_ev1",
+  "abs_sec": 10315,
+  "n_sec": 51,
+  "adpcm_sec": 27953,
+  "title": "Saiyan: Vegeta Event 1",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "On dirait que c'est ta limite.",
+      "line2": "",
+      "jp": "そこまでが限界らしいな。"
+    },
+    {
+      "id": "c01",
+      "line1": "Laisse-moi t'offrir un cadeau",
+      "line2": "avant de mourir...",
+      "jp": "ではこの俺が貴様の死に土産に見せてやろう。"
+    },
+    {
+      "id": "c02",
+      "line1": "la puissance écrasante d'un",
+      "line2": "Saiyan super élite !",
+      "jp": "超エリートサイヤ人の圧倒的パワーを!"
+    },
+    {
+      "id": "c03",
+      "line1": "Q-quel ki incroyable !",
+      "line2": "",
+      "jp": "な、なんて気だ!"
+    },
+    {
+      "id": "c04",
+      "line1": "On dirait que la Terre",
+      "line2": "entière tremble !",
+      "jp": "ま、まるで地球全体が揺れてるみてえだ!"
+    },
+    {
+      "id": "c05",
+      "line1": "C'est terrible, on dirait",
+      "line2": "un typhon...",
+      "jp": "大変だ、まるで台風… [?]"
+    },
+    {
+      "id": "c06",
+      "line1": "L'air ne tremble plus !",
+      "line2": "",
+      "jp": "大気の震えが止まった。"
+    },
+    {
+      "id": "c07",
+      "line1": "Tous les nuages ont disparu !",
+      "line2": "",
+      "jp": "雲も全部吹き飛んだ。"
+    },
+    {
+      "id": "c08",
+      "line1": "C'est fini.",
+      "line2": "",
+      "jp": "終わりだ。"
+    }
+  ]
+}

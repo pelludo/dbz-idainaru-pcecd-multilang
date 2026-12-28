@@ -1,0 +1,16 @@
+{
+  "scene": "defeat_freeza1",
+  "abs_sec": 17835,
+  "n_sec": 43,
+  "adpcm_sec": 42680,
+  "title": "Defeat: Freeza 1",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "C'était fort amusant.",
+      "line2": "Adieu, maintenant.",
+      "jp": "まあ結構面白かったよ。じゃあさよならだね。"
+    }
+  ]
+}

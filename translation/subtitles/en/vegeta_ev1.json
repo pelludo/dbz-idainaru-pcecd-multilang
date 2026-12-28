@@ -1,0 +1,92 @@
+{
+  "scene": "vegeta_ev1",
+  "abs_sec": 10315,
+  "n_sec": 51,
+  "adpcm_sec": 27953,
+  "title": "Saiyan: Vegeta Event 1",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 1.1,
+      "end_sec": 3.2,
+      "line1": "Looks like that's your limit.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "そこまでが限界らしいな。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 3.9,
+      "end_sec": 8.0,
+      "line1": "Then I'll give you a parting",
+      "line2": "gift before you die...",
+      "vram_sub_spr": 31360,
+      "jp": "ではこの俺が貴様の死に土産に見せてやろう。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 8.4,
+      "end_sec": 12.4,
+      "line1": "the overwhelming power of a",
+      "line2": "super elite Saiyan!",
+      "vram_sub_spr": 31360,
+      "jp": "超エリートサイヤ人の圧倒的パワーを!"
+    },
+    {
+      "id": "c03",
+      "start_sec": 23.8,
+      "end_sec": 27.4,
+      "line1": "W-what incredible ki...!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "な、なんて気だ!"
+    },
+    {
+      "id": "c04",
+      "start_sec": 28.0,
+      "end_sec": 32.1,
+      "line1": "It feels like the entire",
+      "line2": "Earth is shaking!",
+      "vram_sub_spr": 31360,
+      "jp": "ま、まるで地球全体が揺れてるみてえだ!"
+    },
+    {
+      "id": "c05",
+      "start_sec": 33.1,
+      "end_sec": 38.4,
+      "line1": "It's like a typhoon...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "大変だ、まるで台風… [?]"
+    },
+    {
+      "id": "c06",
+      "start_sec": 46.2,
+      "end_sec": 47.9,
+      "line1": "The air stopped trembling!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "大気の震えが止まった。"
+    },
+    {
+      "id": "c07",
+      "start_sec": 48.6,
+      "end_sec": 50.5,
+      "line1": "All the clouds blew away too!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "雲も全部吹き飛んだ。"
+    },
+    {
+      "id": "c08",
+      "start_sec": 51.9,
+      "end_sec": 53.2,
+      "line1": "It's over!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "終わりだ。"
+    }
+  ]
+}

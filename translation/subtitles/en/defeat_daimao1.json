@@ -1,0 +1,38 @@
+{
+  "scene": "defeat_daimao1",
+  "abs_sec": 12043,
+  "n_sec": 69,
+  "adpcm_sec": 42326,
+  "title": "Defeat: Piccolo Daimao 1",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 6.0,
+      "end_sec": 8.5,
+      "line1": "Die, you worthless insect!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ゴミ虫め、くたばれ!"
+    },
+    {
+      "id": "c01",
+      "start_sec": 17.2,
+      "end_sec": 20.1,
+      "line1": "Dad... We lost...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "お父さん、負けちゃったー。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 22.0,
+      "end_sec": 24.3,
+      "line1": "We're waiting for your",
+      "line2": "fierce rematch!",
+      "vram_sub_spr": 31360,
+      "jp": "君の熱い再挑戦を待ってるぞ。"
+    }
+  ]
+}

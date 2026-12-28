@@ -1,0 +1,34 @@
+{
+  "scene": "defeat_gohan_cell2",
+  "abs_sec": 19755,
+  "n_sec": 34,
+  "adpcm_sec": 43008,
+  "title": "Defeat: Gohan vs Cell 2",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Siehst du die Macht des perfekten",
+      "line2": "Cell? Ich bin der Stärkste!",
+      "jp": "見たか?これが完全体セルの威力だ。私が史上最強なのだ。"
+    },
+    {
+      "id": "c01",
+      "line1": "Großer Bruder hat verloren...",
+      "line2": "",
+      "jp": "兄ちゃんが負けた。"
+    },
+    {
+      "id": "c02",
+      "line1": "Das ist der letzte Kampf.",
+      "line2": "",
+      "jp": "これが最後の戦いだ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Halt durch!",
+      "line2": "",
+      "jp": "がんばれ!"
+    }
+  ]
+}

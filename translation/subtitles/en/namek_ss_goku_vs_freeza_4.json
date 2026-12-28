@@ -1,0 +1,128 @@
+{
+  "scene": "namek_ss_goku_vs_freeza_4",
+  "abs_sec": 20907,
+  "n_sec": 24,
+  "adpcm_sec": 29759,
+  "title": "Namek: SS Goku vs Freeza 4",
+  "style": "dialogue",
+  "vram_sub_spr": 27840,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 1.3,
+      "end_sec": 2.1,
+      "line1": "I'm done.",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "やめだ。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 3.3,
+      "end_sec": 8.1,
+      "line1": "Wh-what?! What do you mean,",
+      "line2": "you're done?!",
+      "vram_sub_spr": 27840,
+      "jp": "な、なんだ?や、やめとはどういうことだ?"
+    },
+    {
+      "id": "c02",
+      "start_sec": 8.5,
+      "end_sec": 14.8,
+      "line1": "Using 100 percent wore you out.",
+      "line2": "Your ki is dropping fast.",
+      "vram_sub_spr": 27840,
+      "jp": "貴様は100%のパワーを使った反動でピークを過ぎ、気がどんどん減っている。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 16.0,
+      "end_sec": 19.1,
+      "line1": "I'm starting to see there's",
+      "line2": "no point in fighting anymore.",
+      "vram_sub_spr": 27840,
+      "jp": "これ以上戦っても無駄だと俺は思い始めた。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 20.4,
+      "end_sec": 25.0,
+      "line1": "I'm satisfied. Your pride is",
+      "line2": "already shattered to pieces.",
+      "vram_sub_spr": 27840,
+      "jp": "もう俺の気は済んだ。貴様のプライドはすでにズタズタだ。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 26.5,
+      "end_sec": 30.7,
+      "line1": "Someone appeared who surpassed you,",
+      "line2": "when you thought none ever could.",
+      "vram_sub_spr": 27840,
+      "jp": "この世で誰も超えるはずのねえ自分を超える者が現れてしまった。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 31.9,
+      "end_sec": 34.9,
+      "line1": "And he was just a Saiyan.",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "しかもそいつは、たかがサイヤ人だった。"
+    },
+    {
+      "id": "c07",
+      "start_sec": 36.5,
+      "end_sec": 40.1,
+      "line1": "There's no point beating you",
+      "line2": "now that you're terrified.",
+      "vram_sub_spr": 27840,
+      "jp": "今の怯え始めた貴様を倒しても意味はねえ。"
+    },
+    {
+      "id": "c08",
+      "start_sec": 41.5,
+      "end_sec": 45.8,
+      "line1": "Live on with that shock,",
+      "line2": "quietly in hiding.",
+      "vram_sub_spr": 27840,
+      "jp": "ショックを受けたまま生き続けるがいい。ひっそりとな。"
+    },
+    {
+      "id": "c09",
+      "start_sec": 46.1,
+      "end_sec": 47.5,
+      "line1": "Wh-what...",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "な、うわっ。"
+    },
+    {
+      "id": "c10",
+      "start_sec": 49.9,
+      "end_sec": 55.2,
+      "line1": "Don't ever do evil again.",
+      "line2": "I never want to see your face!",
+      "vram_sub_spr": 27840,
+      "jp": "二度と悪さすんじゃねえぞ。おめえの面はもう見たくねえ!"
+    },
+    {
+      "id": "c11",
+      "start_sec": 57.4,
+      "end_sec": 59.2,
+      "line1": "Don't mock me...!",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "ふざけるなっ…!"
+    },
+    {
+      "id": "c12",
+      "start_sec": 60.1,
+      "end_sec": 62.0,
+      "line1": "Like hell I'll lose to you!!",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "俺が負けるかー!"
+    }
+  ]
+}

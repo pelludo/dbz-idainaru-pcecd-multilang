@@ -1,0 +1,28 @@
+{
+  "scene": "defeat_daimao1",
+  "abs_sec": 12043,
+  "n_sec": 69,
+  "adpcm_sec": 42326,
+  "title": "Defeat: Piccolo Daimao 1",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Stirb, elendes Insekt!",
+      "line2": "",
+      "jp": "ゴミ虫め、くたばれ!"
+    },
+    {
+      "id": "c01",
+      "line1": "Papa... Wir haben verloren...",
+      "line2": "",
+      "jp": "お父さん、負けちゃったー。"
+    },
+    {
+      "id": "c02",
+      "line1": "Wir warten schon gespannt",
+      "line2": "auf deine Revanche!",
+      "jp": "君の熱い再挑戦を待ってるぞ。"
+    }
+  ]
+}

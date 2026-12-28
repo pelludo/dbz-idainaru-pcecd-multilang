@@ -1,0 +1,33 @@
+{
+  "scene": "daimao2_intro_p3",
+  "abs_sec": 14475,
+  "adpcm_sec": 36500,
+  "title": "Daimao: Fight 2 Intro (Part 3)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Ti finirò in soli",
+      "line2": "cinque secondi!",
+      "jp": "たったの5秒で貴様の息の根を止めてやる。"
+    },
+    {
+      "id": "c01",
+      "line1": "Non morirò prima",
+      "line2": "di averti schiacciato!",
+      "jp": "おめえをぶっ倒すまで、オラ死なねえぞ!"
+    },
+    {
+      "id": "c02",
+      "line1": "I cinque secondi sono già passati!",
+      "line2": "",
+      "jp": "とっくに5秒は経ったぞ!"
+    },
+    {
+      "id": "c03",
+      "line1": "Preparati!!",
+      "line2": "",
+      "jp": "覚悟はできておるだろうな!"
+    }
+  ]
+}

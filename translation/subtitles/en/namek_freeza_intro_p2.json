@@ -1,0 +1,65 @@
+{
+  "scene": "namek_freeza_intro_p2",
+  "abs_sec": 16939,
+  "n_sec": 62,
+  "adpcm_sec": 39283,
+  "title": "Namek: Freeza Intro (Part 2)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.0,
+      "end_sec": 1.7,
+      "line1": "After our battle ended,",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "俺との戦いが終わった後。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 2.2,
+      "end_sec": 4.8,
+      "line1": "Bulma and the others headed",
+      "line2": "for Planet Namek by spaceship.",
+      "vram_sub_spr": 31360,
+      "jp": "ブルマたちは宇宙船でナメック星へ向かった。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 5.8,
+      "end_sec": 9.6,
+      "line1": "They meant to revive Piccolo",
+      "line2": "and the rest with Namek's Dragon Balls.",
+      "vram_sub_spr": 28096,
+      "jp": "ナメック星のドラゴンボールでピッコロたちを生き返らせようとした。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 10.7,
+      "end_sec": 15.7,
+      "line1": "Meanwhile, I had my wounds treated",
+      "line2": "on Planet Freeza No. 79,",
+      "vram_sub_spr": 31360,
+      "jp": "そしてそこには惑星フリーザナンバー79で傷の手当てを受けたこの俺と"
+    },
+    {
+      "id": "c04",
+      "start_sec": 16.0,
+      "end_sec": 21.6,
+      "line1": "and Freeza's crew, who'd eavesdropped",
+      "line2": "over our scouters,",
+      "vram_sub_spr": 31360,
+      "jp": "スカウターで会話を盗み聞きしやがったフリーザたちも永遠の若さと命を手に入れるために"
+    },
+    {
+      "id": "c05",
+      "start_sec": 21.6,
+      "end_sec": 23.4,
+      "line1": "were also seeking the Dragon Balls",
+      "line2": "for eternal youth and life.",
+      "vram_sub_spr": 31360,
+      "jp": "ドラゴンボールを求めていた。"
+    }
+  ]
+}

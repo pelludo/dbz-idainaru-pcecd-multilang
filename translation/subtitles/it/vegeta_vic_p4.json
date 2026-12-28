@@ -1,0 +1,16 @@
+{
+  "scene": "vegeta_vic_p4",
+  "abs_sec": 16139,
+  "n_sec": 98,
+  "adpcm_sec": 38832,
+  "title": "Saiyan: Victory Ending (Part 4)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Fermati!!",
+      "line2": "",
+      "jp": "やめろー!"
+    }
+  ]
+}

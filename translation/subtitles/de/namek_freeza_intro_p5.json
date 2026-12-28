@@ -1,0 +1,76 @@
+{
+  "scene": "namek_freeza_intro_p5",
+  "abs_sec": 17323,
+  "n_sec": 120,
+  "adpcm_sec": 39663,
+  "title": "Namek: Freeza Intro (Part 5)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Vegeta... Dass du weinst,",
+      "line2": "dass du mich anflehen musst...",
+      "jp": "ベジータ、おめえが泣くなんて、おめえがオラに頼む…"
+    },
+    {
+      "id": "c01",
+      "line1": "Das muss dich zutiefst",
+      "line2": "gequält haben.",
+      "jp": "頼むなんて、よっぽど悔しかったんだろうな。"
+    },
+    {
+      "id": "c02",
+      "line1": "Ich weiß. Nicht nur der Tod",
+      "line2": "der Saiyajin schmerzt dich.",
+      "jp": "わかってるぜ。サイヤ人の仲間が殺されたのが悔しいんじゃねえんだろう。"
+    },
+    {
+      "id": "c03",
+      "line1": "Dass er dich benutzt hat,",
+      "line2": "macht dich rasend, oder?",
+      "jp": "あいつにいいようにされちまったのが悔しくてしょうがねえんだろ?"
+    },
+    {
+      "id": "c04",
+      "line1": "Ich hasste dich, aber du",
+      "line2": "hattest den Stolz der Saiyajin.",
+      "jp": "おめえのことは大嫌いだったけど、サイヤ人の誇りは持っていた。"
+    },
+    {
+      "id": "c05",
+      "line1": "Gib mir ein Stück von",
+      "line2": "diesem Stolz ab.",
+      "jp": "オラも少し分けてもらうぞ。その誇りを。"
+    },
+    {
+      "id": "c06",
+      "line1": "Ich bin ein Saiyajin,",
+      "line2": "aufgewachsen auf der Erde!",
+      "jp": "俺は地球育ちのサイヤ人だ。"
+    },
+    {
+      "id": "c07",
+      "line1": "Für all die Saiyajin,",
+      "line2": "die ihr ermordet habt,",
+      "jp": "おめえたちに殺されたサイヤ人のためにも。"
+    },
+    {
+      "id": "c08",
+      "line1": "und für die Namekianer hier...",
+      "line2": "",
+      "jp": "そしてここのナメック星人たちのためにも"
+    },
+    {
+      "id": "c09",
+      "line1": "Ich mache dich fertig!",
+      "line2": "",
+      "jp": "おめえをぶっ倒す!"
+    },
+    {
+      "id": "c10",
+      "line1": "Pff, welch albernes Gerede.",
+      "line2": "",
+      "jp": "ふん、そんなくだらないことを。"
+    }
+  ]
+}

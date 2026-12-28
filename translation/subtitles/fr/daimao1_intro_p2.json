@@ -1,0 +1,45 @@
+{
+  "scene": "daimao1_intro_p2",
+  "abs_sec": 14091,
+  "adpcm_sec": 35936,
+  "title": "Daimao: Fight 1 Intro (Part 2)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Scellé dans un autocuiseur par",
+      "line2": "le Mafuba de maître Mutaito,",
+      "jp": "武天老師様の師匠である武泰斗様の魔封波で電子ジャーの中に封印されていた"
+    },
+    {
+      "id": "c01",
+      "line1": "Piccolo Daimao a ressuscité et voulu",
+      "line2": "les Dragon Balls pour rester jeune.",
+      "jp": "ピッコロ大魔王が復活し、ドラゴンボールを集めて永遠の若さを手に入れようとしたんだ。"
+    },
+    {
+      "id": "c02",
+      "line1": "C'est ainsi que Goku et",
+      "line2": "Piccolo Daimao se sont affrontés !",
+      "jp": "ついに悟空とピッコロ大魔王が戦うことになったんだ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Dès que je vois un expert en arts",
+      "line2": "martiaux, j'ai envie de le tuer...",
+      "jp": "わしは武道家を見ると、つい殺してみたくなってな。"
+    },
+    {
+      "id": "c04",
+      "line1": "même un minable morveux comme toi,",
+      "line2": "pas plus gros qu'une crotte !",
+      "jp": "お前のようなアリのフンほどのクソガキでもだ。"
+    },
+    {
+      "id": "c05",
+      "line1": "La ferme, crotte de limace !",
+      "line2": "",
+      "jp": "うるせー!ナメクジのフン!"
+    }
+  ]
+}

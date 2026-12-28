@@ -1,0 +1,101 @@
+{
+  "scene": "syscard_egg_4",
+  "abs_sec": 44260,
+  "n_sec": 16,
+  "adpcm_sec": 43936,
+  "title": "Wrong SysCard Egg #1 (Son Family)",
+  "style": "dialogue",
+  "vram_sub_spr": 31744,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.3,
+      "end_sec": 1.1,
+      "line1": "Hey, Gohan!",
+      "line2": "",
+      "vram_sub_spr": 31744,
+      "jp": "悟飯よー。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 1.8,
+      "end_sec": 2.8,
+      "line1": "What is it, Dad?",
+      "line2": "",
+      "vram_sub_spr": 31744,
+      "jp": "何ですよ、お父さん。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 3.5,
+      "end_sec": 6.4,
+      "line1": "This game won't work",
+      "line2": "with this card!",
+      "vram_sub_spr": 31744,
+      "jp": "このゲーム、このカードじゃ動かねえぞ。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 7.3,
+      "end_sec": 8.5,
+      "line1": "Huh?!",
+      "line2": "",
+      "vram_sub_spr": 31744,
+      "jp": "へぇ?"
+    },
+    {
+      "id": "c04",
+      "start_sec": 9.3,
+      "end_sec": 11.0,
+      "line1": "Is that true, Big bro?",
+      "line2": "",
+      "vram_sub_spr": 31744,
+      "jp": "そうなの、兄ちゃん?"
+    },
+    {
+      "id": "c05",
+      "start_sec": 12.0,
+      "end_sec": 15.7,
+      "line1": "To meet us, you gotta insert",
+      "line2": "the special System Card!",
+      "vram_sub_spr": 31744,
+      "jp": "俺たちに会うには専用のカードを挿してくれねえとダメなんだ。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 16.8,
+      "end_sec": 18.1,
+      "line1": "Is that so?!",
+      "line2": "",
+      "vram_sub_spr": 31744,
+      "jp": "そうだったんですか。"
+    },
+    {
+      "id": "c07",
+      "start_sec": 19.2,
+      "end_sec": 21.2,
+      "line1": "You learned something new,",
+      "line2": "Big bro!",
+      "vram_sub_spr": 31744,
+      "jp": "勉強になったね兄ちゃん。"
+    },
+    {
+      "id": "c08",
+      "start_sec": 22.0,
+      "end_sec": 25.0,
+      "line1": "You don't know anything,",
+      "line2": "do you, Gohan?",
+      "vram_sub_spr": 31744,
+      "jp": "おめえ、なんにも知らねえんだなあ、悟飯。"
+    },
+    {
+      "id": "c09",
+      "start_sec": 25.5,
+      "end_sec": 27.6,
+      "line1": "Everyone! Swap it out quick!",
+      "line2": "",
+      "vram_sub_spr": 31744,
+      "jp": "みんな、早く差し替えろ!"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "scene": "defeat_piccolojr",
+  "abs_sec": 12427,
+  "n_sec": 61,
+  "adpcm_sec": 42557,
+  "title": "Defeat: Piccolo Jr",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "¡La venganza de Piccolo Daimao",
+      "line2": "le toca a Piccolo Daimao!",
+      "jp": "ピッコロ大魔王の仇は、ピッコロ大魔王が討っただ!"
+    },
+    {
+      "id": "c01",
+      "line1": "¡¡Te remataré!!",
+      "line2": "",
+      "jp": "とどめだー!"
+    },
+    {
+      "id": "c02",
+      "line1": "Perdimos, ¿eh...?",
+      "line2": "",
+      "jp": "負けちゃったねー。"
+    },
+    {
+      "id": "c03",
+      "line1": "¡No te rindas! ¡Tu verdadera",
+      "line2": "fuerza vale mucho más que eso!",
+      "jp": "諦めるな。君の力はまだまだこんなもんじゃない。"
+    },
+    {
+      "id": "c04",
+      "line1": "¡Ánimo!",
+      "line2": "",
+      "jp": "頑張ってくれよ。"
+    }
+  ]
+}

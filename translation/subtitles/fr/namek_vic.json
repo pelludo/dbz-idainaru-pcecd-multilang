@@ -1,0 +1,58 @@
+{
+  "scene": "namek_vic",
+  "abs_sec": 17707,
+  "n_sec": 84,
+  "adpcm_sec": 40345,
+  "title": "Namek: Victory Ending",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Impossible !!",
+      "line2": "",
+      "jp": "[?]"
+    },
+    {
+      "id": "c01",
+      "line1": "Tu l'as cherché, mais quelle",
+      "line2": "fin pitoyable pour toi.",
+      "jp": "自業自得とはいえ、貴様らしくない惨めな最後だったな。"
+    },
+    {
+      "id": "c02",
+      "line1": "Merde ! Merde !!",
+      "line2": "",
+      "jp": "[?]"
+    },
+    {
+      "id": "c03",
+      "line1": "C'est génial, mais maintenant",
+      "line2": "c'est mon papa le plus fort !",
+      "jp": "すごいけど、でも今はパパの方が強いぞ。"
+    },
+    {
+      "id": "c04",
+      "line1": "C'est mon papa le plus fort !",
+      "line2": "",
+      "jp": "お父さんの方が強いよ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Mon papa !",
+      "line2": "",
+      "jp": "パパのほう。"
+    },
+    {
+      "id": "c06",
+      "line1": "Papa !",
+      "line2": "",
+      "jp": "お父さん!"
+    },
+    {
+      "id": "c07",
+      "line1": "Pff... Arrêtez de vous disputer.",
+      "line2": "En route pour la suite !",
+      "jp": "ふぅー、口喧嘩はやめて次のステージだ。"
+    }
+  ]
+}

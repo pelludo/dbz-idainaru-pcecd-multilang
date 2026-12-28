@@ -1,0 +1,34 @@
+{
+  "scene": "defeat_daimao2",
+  "abs_sec": 12171,
+  "n_sec": 56,
+  "adpcm_sec": 42427,
+  "title": "Defeat: Piccolo Daimao 2",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "So oft du es auch versuchst,",
+      "line2": "Sinnloses bleibt sinnlos!",
+      "jp": "何度やっても無駄なものは無駄だ。"
+    },
+    {
+      "id": "c01",
+      "line1": "Stirb!!",
+      "line2": "",
+      "jp": "死ねえ!"
+    },
+    {
+      "id": "c02",
+      "line1": "Wir haben verloren...",
+      "line2": "",
+      "jp": "負けちゃったー。"
+    },
+    {
+      "id": "c03",
+      "line1": "Du gibst doch wegen so etwas",
+      "line2": "nicht auf, oder?",
+      "jp": "君はこのくらいで諦めたりしないよな。"
+    }
+  ]
+}

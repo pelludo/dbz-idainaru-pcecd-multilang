@@ -1,0 +1,56 @@
+{
+  "scene": "budokai23_intro_p4",
+  "abs_sec": 15115,
+  "n_sec": 45,
+  "adpcm_sec": 37477,
+  "title": "23rd Budokai: Intro (Part 4)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 1.0,
+      "end_sec": 3.2,
+      "line1": "You plan to go all out",
+      "line2": "from the start, right?",
+      "vram_sub_spr": 31360,
+      "jp": "はじめっから飛ばしていくつもりだろ?"
+    },
+    {
+      "id": "c01",
+      "start_sec": 3.6,
+      "end_sec": 4.4,
+      "line1": "Tenshinhan?",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "天津飯!"
+    },
+    {
+      "id": "c02",
+      "start_sec": 4.7,
+      "end_sec": 5.8,
+      "line1": "Of course!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "もちろんだ。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 10.6,
+      "end_sec": 14.5,
+      "line1": "Show me the results of",
+      "line2": "your training with Kami-sama!",
+      "vram_sub_spr": 31360,
+      "jp": "見せてもらうぞ。神様の修行の成果ってやつを。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 18.2,
+      "end_sec": 20.8,
+      "line1": "Now then, let the match",
+      "line2": "begin!",
+      "vram_sub_spr": 31360,
+      "jp": "それでは始めてください。"
+    }
+  ]
+}

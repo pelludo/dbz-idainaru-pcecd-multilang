@@ -1,0 +1,64 @@
+{
+  "scene": "tien1_vic_p3",
+  "abs_sec": 13707,
+  "adpcm_sec": 35423,
+  "title": "22nd Budokai: Victory (Part 3)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.5,
+      "end_sec": 2.1,
+      "line1": "What an incredible fight!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "すごい戦いじゃった。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 2.2,
+      "end_sec": 4.7,
+      "line1": "Goku dodged Tenshinhan's",
+      "line2": "Kikoho,",
+      "vram_sub_spr": 31360,
+      "jp": "天津飯の気功砲をかわした悟空が、"
+    },
+    {
+      "id": "c02",
+      "start_sec": 4.8,
+      "end_sec": 6.4,
+      "line1": "fired a Kamehameha behind him",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "まさか後ろにかめはめ波を放って、"
+    },
+    {
+      "id": "c02b",
+      "start_sec": 7.1,
+      "end_sec": 10.3,
+      "line1": "for a stunning comeback win...",
+      "line2": "",
+      "vram_sub_spr": 11520,
+      "jp": "飛んで見事な逆転勝ち"
+    },
+    {
+      "id": "c03",
+      "start_sec": 10.4,
+      "end_sec": 13.5,
+      "line1": "or so I'd like to say, but",
+      "line2": "luck wasn't on his side.",
+      "vram_sub_spr": 31360,
+      "jp": "と思ったのだが、ツキがなかったわい。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 13.6,
+      "end_sec": 17.8,
+      "line1": "Goku hit the ground first,",
+      "line2": "making Tenshinhan the champ!",
+      "vram_sub_spr": 31360,
+      "jp": "先に落下して悟空が負け、天津飯が優勝したのじゃよ。"
+    }
+  ]
+}

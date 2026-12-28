@@ -1,0 +1,88 @@
+{
+  "scene": "namek_ss_goku_vs_freeza_4",
+  "abs_sec": 20907,
+  "n_sec": 24,
+  "adpcm_sec": 29759,
+  "title": "Namek: SS Goku vs Freeza 4",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Me detengo.",
+      "line2": "",
+      "jp": "やめだ。"
+    },
+    {
+      "id": "c01",
+      "line1": "¡¿Q-Qué?! ¿Cómo que",
+      "line2": "te detienes?!",
+      "jp": "な、なんだ?や、やめとはどういうことだ?"
+    },
+    {
+      "id": "c02",
+      "line1": "Tu cien por ciento te agotó.",
+      "line2": "Tu ki cae rápidamente.",
+      "jp": "貴様は100%のパワーを使った反動でピークを過ぎ、気がどんどん減っている。"
+    },
+    {
+      "id": "c03",
+      "line1": "Seguir peleando ya no",
+      "line2": "tiene sentido.",
+      "jp": "これ以上戦っても無駄だと俺は思い始めた。"
+    },
+    {
+      "id": "c04",
+      "line1": "Estoy satisfecho. Tu orgullo",
+      "line2": "ya está hecho trizas.",
+      "jp": "もう俺の気は済んだ。貴様のプライドはすでにズタズタだ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Alguien te superó cuando",
+      "line2": "te creías invencible.",
+      "jp": "この世で誰も超えるはずのねえ自分を超える者が現れてしまった。"
+    },
+    {
+      "id": "c06",
+      "line1": "Y solo era un Saiyan.",
+      "line2": "",
+      "jp": "しかもそいつは、たかがサイヤ人だった。"
+    },
+    {
+      "id": "c07",
+      "line1": "No vale la pena vencerte ahora",
+      "line2": "que tienes miedo.",
+      "jp": "今の怯え始めた貴様を倒しても意味はねえ。"
+    },
+    {
+      "id": "c08",
+      "line1": "Vive con ese trauma, oculto",
+      "line2": "en las sombras.",
+      "jp": "ショックを受けたまま生き続けるがいい。ひっそりとな。"
+    },
+    {
+      "id": "c09",
+      "line1": "Q-Qué...",
+      "line2": "",
+      "jp": "な、うわっ。"
+    },
+    {
+      "id": "c10",
+      "line1": "No vuelvas a hacer el mal.",
+      "line2": "¡No quiero volver a verte!",
+      "jp": "二度と悪さすんじゃねえぞ。おめえの面はもう見たくねえ!"
+    },
+    {
+      "id": "c11",
+      "line1": "¡No te burles de mí...!",
+      "line2": "",
+      "jp": "ふざけるなっ…!"
+    },
+    {
+      "id": "c12",
+      "line1": "¡¡Jamás perderé!!",
+      "line2": "",
+      "jp": "俺が負けるかー!"
+    }
+  ]
+}

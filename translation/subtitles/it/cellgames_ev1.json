@@ -1,0 +1,94 @@
+{
+  "scene": "cellgames_ev1",
+  "abs_sec": 21035,
+  "n_sec": 23,
+  "adpcm_sec": 30010,
+  "title": "Cell Games: Goku vs Cell 1",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Perché? Quella Kamehameha",
+      "line2": "avrebbe dovuto colpirti di sicuro.",
+      "jp": "なぜだ?あのかめはめ波なら間違いなく当たっていた。"
+    },
+    {
+      "id": "c01",
+      "line1": "Anche prima eri apparso",
+      "line2": "e scomparso all'improvviso.",
+      "jp": "貴様以前にも突然現れ、消えたことがある。"
+    },
+    {
+      "id": "c02",
+      "line1": "È lo Shunkan Ido.",
+      "line2": "Padroneggio questa tecnica.",
+      "jp": "瞬間移動だ。オラ、そいつができる。"
+    },
+    {
+      "id": "c03",
+      "line1": "Lo Shunkan Ido? Capisco...",
+      "line2": "Una tecnica molto fastidiosa.",
+      "jp": "瞬間移動?そうか、そいつは厄介な技だな。"
+    },
+    {
+      "id": "c04",
+      "line1": "Ho una domanda anch'io. Se non",
+      "line2": "fossi saltato in cielo,",
+      "jp": "オラも聞きてえ。オラが空に飛び上がんなきゃ。"
+    },
+    {
+      "id": "c05",
+      "line1": "avresti lanciato la Kamehameha",
+      "line2": "distruggendo la Terra?",
+      "jp": "そのまんまかめはめ波を撃って地球を破壊していたか?"
+    },
+    {
+      "id": "c06",
+      "line1": "Chissà?",
+      "line2": "",
+      "jp": "さあ、どうかな。"
+    },
+    {
+      "id": "c07",
+      "line1": "Ma sapevo che non avresti",
+      "line2": "avuto altra scelta che saltare.",
+      "jp": "だが貴様は飛び上がるしかないとわかっていた。"
+    },
+    {
+      "id": "c08",
+      "line1": "Capisco...",
+      "line2": "",
+      "jp": "なるほどな。"
+    },
+    {
+      "id": "c09",
+      "line1": "Hai anche cervello.",
+      "line2": "",
+      "jp": "おめえは頭も良さそうだ。"
+    },
+    {
+      "id": "c10",
+      "line1": "Ma sappi una cosa.",
+      "line2": "",
+      "jp": "だがこれだけは言っておく。"
+    },
+    {
+      "id": "c11",
+      "line1": "Distruggere la Terra non mi",
+      "line2": "importa assolutamente nulla.",
+      "jp": "私は地球を破壊することなど何とも思っていない。"
+    },
+    {
+      "id": "c12",
+      "line1": "Però rovinerebbe il mio svago.",
+      "line2": "",
+      "jp": "ただ楽しみが減ってしまう。"
+    },
+    {
+      "id": "c13",
+      "line1": "Tutto qui.",
+      "line2": "",
+      "jp": "それだけだ。"
+    }
+  ]
+}

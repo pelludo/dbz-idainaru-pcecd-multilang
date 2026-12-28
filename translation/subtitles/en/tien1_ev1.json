@@ -1,0 +1,73 @@
+{
+  "scene": "tien1_ev1",
+  "abs_sec": 8779,
+  "adpcm_sec": 26195,
+  "title": "22nd Budokai: Tenshinhan Event",
+  "style": "dialogue",
+  "vram_sub_spr": 23552,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 2.9,
+      "end_sec": 5.2,
+      "line1": "You really are strong!",
+      "line2": "",
+      "vram_sub_spr": 23552,
+      "jp": "おめえ、本当に強えな。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 5.3,
+      "end_sec": 7.1,
+      "line1": "You totally blew me away!",
+      "line2": "",
+      "vram_sub_spr": 23552,
+      "jp": "オラ、たまげちゃったぞ。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 8.1,
+      "end_sec": 9.9,
+      "line1": "That's my line.",
+      "line2": "",
+      "vram_sub_spr": 23552,
+      "jp": "それはこっちのセリフだ。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 10.5,
+      "end_sec": 12.9,
+      "line1": "You're an unbelievably",
+      "line2": "tough guy.",
+      "vram_sub_spr": 23552,
+      "jp": "呆れたタフな野郎だぜ。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 13.7,
+      "end_sec": 17.2,
+      "line1": "Even at full power, you won't",
+      "line2": "die on me...",
+      "vram_sub_spr": 23552,
+      "jp": "おめえなら力を満々に出しても死なねえから。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 17.4,
+      "end_sec": 19.2,
+      "line1": "so I can really cut loose!",
+      "line2": "",
+      "vram_sub_spr": 23552,
+      "jp": "オラ、思いっきりやれそうだ。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 19.4,
+      "end_sec": 21.8,
+      "line1": "Here I come! Let's fight!",
+      "line2": "",
+      "vram_sub_spr": 23552,
+      "jp": "行くぞ!戦闘開始!"
+    }
+  ]
+}

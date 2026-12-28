@@ -1,0 +1,56 @@
+{
+  "scene": "cellgames_gohan_ss2_p2",
+  "abs_sec": 18731,
+  "n_sec": 53,
+  "adpcm_sec": 41425,
+  "title": "Cell Games: Gohan SS2! (Part 2)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.0,
+      "end_sec": 3.2,
+      "line1": "My attack made Cell spit",
+      "line2": "out Android 18,",
+      "vram_sub_spr": 31360,
+      "jp": "僕の攻撃でセルは18号を吐き出し、"
+    },
+    {
+      "id": "c01",
+      "start_sec": 3.8,
+      "end_sec": 5.5,
+      "line1": "stripping him of his",
+      "line2": "Perfect form.",
+      "vram_sub_spr": 31360,
+      "jp": "完全体ではなくなってしまった。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 6.2,
+      "end_sec": 8.6,
+      "line1": "And so, Cell resorted to",
+      "line2": "his final gambit.",
+      "vram_sub_spr": 31360,
+      "jp": "そして、セルが最後の手段を取った。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 9.6,
+      "end_sec": 11.3,
+      "line1": "He tried to self-destruct",
+      "line2": "along with the Earth.",
+      "vram_sub_spr": 31360,
+      "jp": "地球ごと自爆しようとしたんだ。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 12.2,
+      "end_sec": 16.4,
+      "line1": "There was nothing we could",
+      "line2": "do. Just then, Dad...",
+      "vram_sub_spr": 31360,
+      "jp": "僕たちにはどうすることもできなかった。その時お父さんが、"
+    }
+  ]
+}

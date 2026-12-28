@@ -1,0 +1,236 @@
+{
+  "scene": "namek_freeza_ground_ev",
+  "abs_sec": 10827,
+  "n_sec": 22,
+  "adpcm_sec": 28781,
+  "title": "Namek: Freeza Ground Event",
+  "style": "dialogue",
+  "vram_sub_spr": 27840,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 3.2,
+      "end_sec": 8.3,
+      "line1": "You're strong. Truly astonishing,",
+      "line2": "one might even say.",
+      "vram_sub_spr": 27840,
+      "jp": "君は強いよ。まさに驚異的と言っていいほどだね。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 9.7,
+      "end_sec": 11.6,
+      "line1": "Why, thank you.",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "そいつはどうも。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 12.9,
+      "end_sec": 16.2,
+      "line1": "Still, I'm growing bored of this.",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "でも、この戦いにも飽きてきたよ。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 17.0,
+      "end_sec": 19.6,
+      "line1": "It's about time I settled things.",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "そろそろ決着をつけようと思うのだけど。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 20.3,
+      "end_sec": 23.2,
+      "line1": "Let me ask one last thing. Well?",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "一応最後に聞いておこう。どうかな?"
+    },
+    {
+      "id": "c05",
+      "start_sec": 24.0,
+      "end_sec": 26.4,
+      "line1": "How about working under me?",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "僕の下で働いてみる気はないか?"
+    },
+    {
+      "id": "c06",
+      "start_sec": 27.3,
+      "end_sec": 29.9,
+      "line1": "It'd be a waste to erase that power.",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "それだけの力を消してしまうのは惜しいよ。"
+    },
+    {
+      "id": "c07",
+      "start_sec": 30.4,
+      "end_sec": 33.7,
+      "line1": "You'd do far better work than",
+      "line2": "Captain Ginyu ever did.",
+      "vram_sub_spr": 27840,
+      "jp": "ギニュー隊長より、よほどいい仕事をしてくれそうだからね。"
+    },
+    {
+      "id": "c08",
+      "start_sec": 34.2,
+      "end_sec": 35.7,
+      "line1": "Don't make me laugh.",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "冗談じゃねえって。"
+    },
+    {
+      "id": "c09",
+      "start_sec": 37.0,
+      "end_sec": 39.5,
+      "line1": "Think I'd ever take that offer?!",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "オラがそんな申し出受けると思うか?"
+    },
+    {
+      "id": "c10",
+      "start_sec": 41.1,
+      "end_sec": 42.8,
+      "line1": "I thought you'd say that.",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "そう言うと思ったよ。"
+    },
+    {
+      "id": "c11",
+      "start_sec": 43.6,
+      "end_sec": 46.7,
+      "line1": "You Saiyans are absurdly stubborn.",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "サイヤ人という連中はバカと言っていいほど頑固だから。"
+    },
+    {
+      "id": "c12",
+      "start_sec": 48.2,
+      "end_sec": 52.9,
+      "line1": "Then you have only one path left:",
+      "line2": "death.",
+      "vram_sub_spr": 27840,
+      "jp": "じゃ、君に残された道はたった一つ。死ぬしかない。"
+    },
+    {
+      "id": "c13",
+      "start_sec": 53.6,
+      "end_sec": 57.5,
+      "line1": "We'll see about that.",
+      "line2": "I won't go down so easily.",
+      "vram_sub_spr": 27840,
+      "jp": "どうかな?そう簡単にはいかねえぞ。"
+    },
+    {
+      "id": "c14",
+      "start_sec": 59.2,
+      "end_sec": 64.5,
+      "line1": "Quite confident! Yet I know",
+      "line2": "what you're up to.",
+      "vram_sub_spr": 27840,
+      "jp": "大した自信だね。だが僕は気づいてるよ。"
+    },
+    {
+      "id": "c15",
+      "start_sec": 64.9,
+      "end_sec": 70.5,
+      "line1": "You say you're fighting seriously,",
+      "line2": "yet you're still holding back.",
+      "vram_sub_spr": 27840,
+      "jp": "君は本気で戦うと言っておきながら。まだかなりのパワーを残していると。"
+    },
+    {
+      "id": "c16",
+      "start_sec": 72.5,
+      "end_sec": 73.8,
+      "line1": "Caught me, huh?",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "バレたか。"
+    },
+    {
+      "id": "c17",
+      "start_sec": 74.7,
+      "end_sec": 78.4,
+      "line1": "Even factoring that in,",
+      "line2": "by my calculations...",
+      "vram_sub_spr": 27840,
+      "jp": "そいつを考えに入れても、僕の計算では…"
+    },
+    {
+      "id": "c18",
+      "start_sec": 80.3,
+      "end_sec": 85.4,
+      "line1": "at 50 percent of my max power,",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "約50%、つまりマックスパワーの半分も出せば。"
+    },
+    {
+      "id": "c19",
+      "start_sec": 86.4,
+      "end_sec": 89.0,
+      "line1": "I can turn you into space dust!",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "君を宇宙の塵にすることができるんだ。"
+    },
+    {
+      "id": "c20",
+      "start_sec": 89.1,
+      "end_sec": 91.3,
+      "line1": "What?!",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "なに?!"
+    },
+    {
+      "id": "c21",
+      "start_sec": 92.4,
+      "end_sec": 94.7,
+      "line1": "That's a bit exaggerated!",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "そいつはちょっと大げさだぜ。"
+    },
+    {
+      "id": "c22",
+      "start_sec": 95.1,
+      "end_sec": 98.5,
+      "line1": "That's way too big a bluff!",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "ハッタリをかませすぎだ。"
+    },
+    {
+      "id": "c23",
+      "start_sec": 101.5,
+      "end_sec": 102.8,
+      "line1": "It was fun.",
+      "line2": "",
+      "vram_sub_spr": 27840,
+      "jp": "楽しかったよ。"
+    },
+    {
+      "id": "c24",
+      "start_sec": 104.1,
+      "end_sec": 107.5,
+      "line1": "It's been ages since I had",
+      "line2": "such a good workout!",
+      "vram_sub_spr": 27840,
+      "jp": "こんなに運動したのは本当に久しぶりだった。"
+    }
+  ]
+}

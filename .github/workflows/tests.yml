@@ -1,0 +1,29 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install pytest
+        run: python3 -m pip install pytest
+      - name: Run unit tests
+        run: python3 -m pytest tests/test_tools.py
+      - name: Validate translations (all 6 languages)
+        run: |
+          for lang in en fr es-419 pt-BR it de; do
+            python3 tools/validate_translation.py --lang "$lang" --strict --strict-words
+          done
+      - name: Run Battle Taunts VM tests
+        run: python3 tools/patch_battle_taunts.py --test
+      - name: Run Subtitle Engine VM tests
+        run: python3 tools/subtitle_engine.py

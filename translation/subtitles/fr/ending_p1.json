@@ -1,0 +1,22 @@
+{
+  "scene": "ending_p1",
+  "abs_sec": 21931,
+  "n_sec": 19,
+  "adpcm_sec": 31640,
+  "title": "Final Ending (Part 1)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Fini de jouer.",
+      "line2": "",
+      "jp": "お遊びはもうせんぞ。"
+    },
+    {
+      "id": "c01",
+      "line1": "Je vais en finir tout de suite !",
+      "line2": "",
+      "jp": "すぐに終わらせてやる。"
+    }
+  ]
+}

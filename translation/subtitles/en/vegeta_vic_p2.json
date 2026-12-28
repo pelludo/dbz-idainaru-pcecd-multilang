@@ -1,0 +1,74 @@
+{
+  "scene": "vegeta_vic_p2",
+  "abs_sec": 10571,
+  "n_sec": 24,
+  "adpcm_sec": 28400,
+  "title": "Saiyan: Victory Ending (Part 2)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 3.2,
+      "end_sec": 4.8,
+      "line1": "Damn it!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "くそっ!!"
+    },
+    {
+      "id": "c01",
+      "start_sec": 5.0,
+      "end_sec": 7.4,
+      "line1": "W-why?! Why?!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "な、なぜだ!?なぜなんだ!?"
+    },
+    {
+      "id": "c02",
+      "start_sec": 7.7,
+      "end_sec": 10.1,
+      "line1": "Why is Kakarot's power level",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "なぜカカロットの戦闘力の方が"
+    },
+    {
+      "id": "c03",
+      "start_sec": 10.5,
+      "end_sec": 13.4,
+      "line1": "higher than mine?!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "この俺様を上回るんだ!"
+    },
+    {
+      "id": "c04",
+      "start_sec": 14.4,
+      "end_sec": 15.8,
+      "line1": "Blast it!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ちくしょうめー!"
+    },
+    {
+      "id": "c05",
+      "start_sec": 16.2,
+      "end_sec": 17.8,
+      "line1": "I am a Saiyan!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "俺はサイヤ人だ!"
+    },
+    {
+      "id": "c06",
+      "start_sec": 18.0,
+      "end_sec": 24.1,
+      "line1": "I'm the strongest in the",
+      "line2": "entire world!!",
+      "vram_sub_spr": 31360,
+      "jp": "俺は全世界で一番強いんだぞー!"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "scene": "syscard_egg_3",
+  "abs_sec": 44260,
+  "n_sec": 16,
+  "adpcm_sec": 44049,
+  "title": "Wrong SysCard Egg #2 (Vegeta)",
+  "style": "dialogue",
+  "vram_sub_spr": 31744,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.3,
+      "end_sec": 2.8,
+      "line1": "This game won't run",
+      "line2": "on this card!",
+      "vram_sub_spr": 31744,
+      "jp": "このゲーム、このカードでは動かん。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 3.5,
+      "end_sec": 5.4,
+      "line1": "Turn off the power and",
+      "line2": "swap it right now!",
+      "vram_sub_spr": 31744,
+      "jp": "今すぐ電源を切って取り替えろ。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 6.2,
+      "end_sec": 7.5,
+      "line1": "Got that?!",
+      "line2": "",
+      "vram_sub_spr": 31744,
+      "jp": "わかったな。"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "scene": "tao_intro_p2",
+  "abs_sec": 12939,
+  "adpcm_sec": 34513,
+  "title": "RR Army: Tao Pai Pai Intro (Part 2 - The Assassin)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Ao sair atrás da esfera de 4 estrelas",
+      "line2": "do seu avô, Goku encontrou",
+      "jp": "じいちゃんの形見の四星球を探して旅に出た孫くんが出会ったのが"
+    },
+    {
+      "id": "c01",
+      "line1": "o pior e mais temível exército",
+      "line2": "do mundo: o Exército Red Ribbon!",
+      "jp": "世界最強、最悪の軍隊、レッドリボン軍だったのよ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Contra o Red Ribbon, que cobiçava",
+      "line2": "as Dragon Balls, Goku dominava.",
+      "jp": "ドラゴンボールを狙うレッドリボン軍と孫くんの戦いは断然孫くんが優勢だったわ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Então, como último recurso,",
+      "line2": "o Exército Red Ribbon enviou",
+      "jp": "それでレッドリボン軍が最後の切り札として差し向けてきたのが"
+    },
+    {
+      "id": "c04",
+      "line1": "o maior assassino do mundo:",
+      "line2": "Tao Pai Pai!",
+      "jp": "世界一の殺し屋、タオパイパイだったのよ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Dodonpa!!!",
+      "line2": "",
+      "jp": "どどん波ーッ!!!"
+    },
+    {
+      "id": "c06",
+      "line1": "Nem Goku conseguiu fazer nada",
+      "line2": "diante da força de Tao Pai Pai.",
+      "jp": "タオパイパイの強さの前に、流石の孫君も負けてしまったの。"
+    },
+    {
+      "id": "c07",
+      "line1": "Salvo por um triz, Goku passou por",
+      "line2": "um duro treinamento com Karin,",
+      "jp": "でも、なんとか命が助かった孫くんは、カリン塔でカリン様から"
+    },
+    {
+      "id": "c08",
+      "line1": "no topo da Torre Karin, antes",
+      "line2": "de partir para a sua revanche!",
+      "jp": "猛特訓を受け、再びタオパイパイに戦いを挑んだのよ。"
+    },
+    {
+      "id": "c09",
+      "line1": "Tao Pai Pai era realmente",
+      "line2": "tão forte assim?!",
+      "jp": "タオパイパイってそんなに強いやつだったのか。"
+    },
+    {
+      "id": "c10",
+      "line1": "Vai lá, papai!!",
+      "line2": "",
+      "jp": "お父さん、がんばれー!"
+    },
+    {
+      "id": "c11",
+      "line1": "Entregue as Dragon Balls sem reclamar.",
+      "line2": "",
+      "jp": "おとなしくドラゴンボールを渡せ。"
+    },
+    {
+      "id": "c12",
+      "line1": "Ou prefere morrer",
+      "line2": "de vez desta vez?",
+      "jp": "それとも今度こそ本当に死にたいか?"
+    },
+    {
+      "id": "c13",
+      "line1": "Não vou entregar nada a você!",
+      "line2": "",
+      "jp": "オラは渡さねえぞ! おめえなんかに"
+    },
+    {
+      "id": "c14",
+      "line1": "Não vou perder para você de novo!",
+      "line2": "",
+      "jp": "もうやらねえかんな。"
+    }
+  ]
+}

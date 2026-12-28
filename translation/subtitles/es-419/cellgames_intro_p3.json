@@ -1,0 +1,52 @@
+{
+  "scene": "cellgames_intro_p3",
+  "abs_sec": 18347,
+  "n_sec": 111,
+  "adpcm_sec": 40888,
+  "title": "Cell Games: Story Intro (Part 3)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Un remanente del Red Ribbon,",
+      "line2": "",
+      "jp": "レッドリボン軍の生き残り。"
+    },
+    {
+      "id": "c01",
+      "line1": "creado por el científico loco Dr. Gero:",
+      "line2": "el androide más temible.",
+      "jp": "狂気の科学者、ドクターゲロが作り上げた最強最悪の人造人間。"
+    },
+    {
+      "id": "c02",
+      "line1": "Ese es Cell.",
+      "line2": "",
+      "jp": "それがセルなんだ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Al absorber a los Androides 17 y 18,",
+      "line2": "",
+      "jp": "人造人間17号と18号を吸収し、"
+    },
+    {
+      "id": "c04",
+      "line1": "Cell perfecto venció al Sr. Vegeta,",
+      "line2": "que superaba al Super Saiyan,",
+      "jp": "完全体となったセルはスーパーサイヤ人を超えたベジータさんや"
+    },
+    {
+      "id": "c05",
+      "line1": "y a Trunks del futuro...",
+      "line2": "Luego anunció el Cell Game,",
+      "jp": "未来から来たトランクスさんを…セルゲームの開幕を宣言したんだ。"
+    },
+    {
+      "id": "c06",
+      "line1": "prometiendo exterminar a todos",
+      "line2": "si nuestros guerreros perdían.",
+      "jp": "代表戦士が負けたら、全人類を皆殺しにすると言ってね。"
+    }
+  ]
+}

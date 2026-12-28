@@ -1,0 +1,92 @@
+{
+  "scene": "cellgames_ev5_p1",
+  "abs_sec": 21419,
+  "n_sec": 85,
+  "adpcm_sec": 30802,
+  "title": "Cell Games: Gohan vs Cell 2 (Part 1)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 0.8,
+      "end_sec": 2.1,
+      "line1": "Stubborn kid.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "強情な奴だ。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 2.8,
+      "end_sec": 6.8,
+      "line1": "Looks like your own pain",
+      "line2": "alone won't make you snap.",
+      "vram_sub_spr": 31360,
+      "jp": "どうやら自分の痛みだけでは怒りが湧いてこんらしいな。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 12.8,
+      "end_sec": 16.7,
+      "line1": "Then I'll just have to pay",
+      "line2": "your friends a little visit.",
+      "vram_sub_spr": 31360,
+      "jp": "では、お前の仲間たちに相談してみるとするか。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 20.0,
+      "end_sec": 21.6,
+      "line1": "Stop it!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "やめろー!"
+    },
+    {
+      "id": "c04",
+      "start_sec": 30.2,
+      "end_sec": 34.8,
+      "line1": "To make me angry, Cell",
+      "line2": "attacked Dad and Kuririn.",
+      "vram_sub_spr": 31360,
+      "jp": "僕を怒らせるために、セルはお父さんやクリリンさんたちに襲いかかった。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 35.9,
+      "end_sec": 42.5,
+      "line1": "The Cell Juniors he spawned",
+      "line2": "were unbelievably strong.",
+      "vram_sub_spr": 31360,
+      "jp": "セルが作り出したセルジュニアは、その小さな体から考えられないくらい強力な化け物だった。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 43.8,
+      "end_sec": 48.1,
+      "line1": "Even Super Saiyan Dad and",
+      "line2": "Vegeta couldn't beat them.",
+      "vram_sub_spr": 31360,
+      "jp": "スーパーサイヤ人になったお父さんやベジータさんでさえ歯が立たなかった。"
+    },
+    {
+      "id": "c07",
+      "start_sec": 49.3,
+      "end_sec": 54.7,
+      "line1": "Not knowing how to free my",
+      "line2": "power, I watched them suffer,",
+      "vram_sub_spr": 31360,
+      "jp": "どうやって力を解放したらいいのかわからない僕は、みんなが苦しむ顔を見ながら、"
+    },
+    {
+      "id": "c08",
+      "start_sec": 55.2,
+      "end_sec": 56.7,
+      "line1": "completely helpless.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "どうすることもできなかった。"
+    }
+  ]
+}

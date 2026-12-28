@@ -1,0 +1,83 @@
+{
+  "scene": "namek_freeza_air_ev_p2",
+  "abs_sec": 20523,
+  "n_sec": 72,
+  "adpcm_sec": 28578,
+  "title": "Namek: Freeza Air Event (Part 2)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 3.3,
+      "end_sec": 7.0,
+      "line1": "Air combat or ground combat -",
+      "line2": "which is your specialty?",
+      "vram_sub_spr": 31360,
+      "jp": "空中戦と地上戦、どっちがお得意だ?"
+    },
+    {
+      "id": "c01",
+      "start_sec": 7.6,
+      "end_sec": 10.7,
+      "line1": "If I had to pick...",
+      "line2": "ground combat, I guess.",
+      "vram_sub_spr": 31360,
+      "jp": "どっちかっちゅうと、地上戦かな。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 30.7,
+      "end_sec": 34.0,
+      "line1": "Oh, so you'll fight me on the ground",
+      "line2": "where I'm best?",
+      "vram_sub_spr": 31360,
+      "jp": "へぇ、オラの得意の地上戦で戦ってくれるっちゅうわけか。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 34.5,
+      "end_sec": 38.0,
+      "line1": "How generous of you...",
+      "line2": "or are you just that confident?",
+      "vram_sub_spr": 31360,
+      "jp": "サービスがいいな。それとも余裕ってやつか?"
+    },
+    {
+      "id": "c04",
+      "start_sec": 39.4,
+      "end_sec": 42.0,
+      "line1": "Despite how I look,",
+      "line2": "I'm actually quite kind.",
+      "vram_sub_spr": 31360,
+      "jp": "こう見えても僕はとても優しいんだ。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 42.7,
+      "end_sec": 46.2,
+      "line1": "Now then...",
+      "line2": "Mind if I make the first move?",
+      "vram_sub_spr": 31360,
+      "jp": "さて、こっちから仕掛けてもいいか?"
+    },
+    {
+      "id": "c06",
+      "start_sec": 47.1,
+      "end_sec": 48.4,
+      "line1": "Of course.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "もちろんだよ。"
+    },
+    {
+      "id": "c07",
+      "start_sec": 48.8,
+      "end_sec": 49.9,
+      "line1": "Do as you please.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "お好きなように。"
+    }
+  ]
+}

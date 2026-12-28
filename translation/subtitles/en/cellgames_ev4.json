@@ -1,0 +1,191 @@
+{
+  "scene": "cellgames_ev4",
+  "abs_sec": 21291,
+  "n_sec": 25,
+  "adpcm_sec": 30418,
+  "title": "Cell Games: Gohan vs Cell 1",
+  "style": "dialogue",
+  "vram_sub_spr": 11264,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 9.6,
+      "end_sec": 14.5,
+      "line1": "Well, this is a surprise...",
+      "line2": "You're tougher than I thought.",
+      "vram_sub_spr": 11264,
+      "jp": "こいつは驚いた。ことのほかタフじゃないか。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 16.2,
+      "end_sec": 20.2,
+      "line1": "Let's stop this already.",
+      "line2": "This fight is meaningless.",
+      "vram_sub_spr": 11264,
+      "jp": "もうやめようよ。こんな戦い、意味がないよ。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 21.8,
+      "end_sec": 24.2,
+      "line1": "Heh, hahaha! Of all the things",
+      "line2": "to say...",
+      "vram_sub_spr": 11264,
+      "jp": "へっ、ははは! 何を言い出すかと思えば。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 24.7,
+      "end_sec": 28.6,
+      "line1": "Stop the Cell Games because",
+      "line2": "it's meaningless?",
+      "vram_sub_spr": 11264,
+      "jp": "このセルゲームは意味がないからやめろだと?意味はある!"
+    },
+    {
+      "id": "c04",
+      "start_sec": 29.0,
+      "end_sec": 33.2,
+      "line1": "It's my hobby, and for you,",
+      "line2": "it's to save the Earth!",
+      "vram_sub_spr": 11264,
+      "jp": "私にはこれが趣味だし、お前たちには地球人を救うため。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 34.8,
+      "end_sec": 37.4,
+      "line1": "I really don't want to fight...",
+      "line2": "",
+      "vram_sub_spr": 11264,
+      "jp": "僕は本当は戦いたくないんだ。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 38.2,
+      "end_sec": 39.6,
+      "line1": "I don't want to kill anyone.",
+      "line2": "",
+      "vram_sub_spr": 11264,
+      "jp": "殺したくないんだよ。"
+    },
+    {
+      "id": "c07",
+      "start_sec": 40.2,
+      "end_sec": 46.2,
+      "line1": "Even someone awful like you.",
+      "line2": "I don't enjoy fighting like Dad.",
+      "vram_sub_spr": 11264,
+      "jp": "たとえお前みたいなひどいやつでも、お父さんみたいに戦ったりするの好きじゃないんだ。"
+    },
+    {
+      "id": "c08",
+      "start_sec": 47.0,
+      "end_sec": 50.1,
+      "line1": "I see quite clearly that you",
+      "line2": "don't like fighting.",
+      "vram_sub_spr": 11264,
+      "jp": "貴様が戦いを好きじゃないのはよくわかった。"
+    },
+    {
+      "id": "c09",
+      "start_sec": 51.6,
+      "end_sec": 54.9,
+      "line1": "Yet I don't understand why",
+      "line2": "you wouldn't want to kill me.",
+      "vram_sub_spr": 11264,
+      "jp": "私を殺したくないという意味がよくわからないんだがね。"
+    },
+    {
+      "id": "c10",
+      "start_sec": 55.7,
+      "end_sec": 60.5,
+      "line1": "You couldn't kill me in a",
+      "line2": "hundred years! Well?",
+      "vram_sub_spr": 11264,
+      "jp": "貴様には百年経ってもこの私を殺すことはできぬ。どうだ?違うか!?"
+    },
+    {
+      "id": "c11",
+      "start_sec": 62.0,
+      "end_sec": 64.5,
+      "line1": "You're wrong! I'm starting",
+      "line2": "to understand now.",
+      "vram_sub_spr": 11264,
+      "jp": "僕にはだんだんわかってきたんだ。"
+    },
+    {
+      "id": "c12",
+      "start_sec": 65.2,
+      "end_sec": 68.7,
+      "line1": "Why Dad said I'm the only",
+      "line2": "one who can defeat Cell.",
+      "vram_sub_spr": 11264,
+      "jp": "お父さんがセルを倒せるのは僕だけだって言ったことが。"
+    },
+    {
+      "id": "c13",
+      "start_sec": 69.9,
+      "end_sec": 75.4,
+      "line1": "When rage takes over, I lose",
+      "line2": "control and unleash insane",
+      "vram_sub_spr": 11264,
+      "jp": "僕は昔から怒りでカッとなると、自分の意思を超え、とんでもない力で…"
+    },
+    {
+      "id": "c14",
+      "start_sec": 75.7,
+      "end_sec": 78.0,
+      "line1": "power, fighting recklessly.",
+      "line2": "",
+      "vram_sub_spr": 11264,
+      "jp": "めちゃくちゃな戦いを始めてしまうらしいんだ。"
+    },
+    {
+      "id": "c15",
+      "start_sec": 78.7,
+      "end_sec": 81.6,
+      "line1": "Dad must be counting on that...",
+      "line2": "",
+      "vram_sub_spr": 11264,
+      "jp": "だからきっとお父さんはそいつを計算して"
+    },
+    {
+      "id": "c16",
+      "start_sec": 82.5,
+      "end_sec": 84.4,
+      "line1": "Oh, what a miscalculation.",
+      "line2": "",
+      "vram_sub_spr": 11264,
+      "jp": "おお、失敗だったな。"
+    },
+    {
+      "id": "c17",
+      "start_sec": 85.5,
+      "end_sec": 86.0,
+      "line1": "Huh?!",
+      "line2": "",
+      "vram_sub_spr": 11264,
+      "jp": "え?"
+    },
+    {
+      "id": "c18",
+      "start_sec": 87.4,
+      "end_sec": 92.4,
+      "line1": "Did you think that'd scare me?",
+      "line2": "What a brat you are.",
+      "vram_sub_spr": 11264,
+      "jp": "そんな話を聞いておじけづくとでも思ったのか?やはりガキだな。"
+    },
+    {
+      "id": "c19",
+      "start_sec": 92.7,
+      "end_sec": 97.0,
+      "line1": "In fact, now I really want",
+      "line2": "to make you lose your temper!",
+      "vram_sub_spr": 11264,
+      "jp": "それどころか私はどうしても貴様を怒らせたくなった。"
+    }
+  ]
+}

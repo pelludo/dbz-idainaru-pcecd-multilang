@@ -1,0 +1,51 @@
+{
+  "scene": "tao_vic_p1",
+  "abs_sec": 13067,
+  "adpcm_sec": 34783,
+  "title": "RR Army: Victory Ending (Part 1)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "V-Verzeihung!",
+      "line2": "",
+      "jp": "す、すまん。"
+    },
+    {
+      "id": "c01",
+      "line1": "Es war mein Fehler! Vergib mir!",
+      "line2": "Ich flehe dich an!",
+      "jp": "私が悪かった。許してくれ。頼む。"
+    },
+    {
+      "id": "c02",
+      "line1": "Ich schwöre es! Ich tue nie",
+      "line2": "wieder etwas Böses!",
+      "jp": "この通りだ。もう二度と悪いことはしない。"
+    },
+    {
+      "id": "c03",
+      "line1": "W-Was machen wir jetzt?",
+      "line2": "",
+      "jp": "ど、どうする?"
+    },
+    {
+      "id": "c04",
+      "line1": "Hahaha! Reingefallen!",
+      "line2": "",
+      "jp": "ハッハッハ! 引っかかったな! [?]"
+    },
+    {
+      "id": "c05",
+      "line1": "Eine Bombe!!",
+      "line2": "",
+      "jp": "爆弾だー!"
+    },
+    {
+      "id": "c06",
+      "line1": "Leb wohl! Stirb!!",
+      "line2": "",
+      "jp": "さらばだ、死ねー!"
+    }
+  ]
+}

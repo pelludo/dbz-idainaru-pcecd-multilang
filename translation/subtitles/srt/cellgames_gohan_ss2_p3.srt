@@ -1,0 +1,28 @@
+1
+00:00:00,400 --> 00:00:01,200
+This is bad!
+
+2
+00:00:03,200 --> 00:00:06,300
+Ahahaha! Twenty seconds left!
+
+3
+00:00:06,400 --> 00:00:08,300
+This match ends in a draw!
+
+4
+00:00:09,600 --> 00:00:11,000
+Bye-bye, everyone...
+
+5
+00:00:14,800 --> 00:00:18,000
+You've done so well, Gohan.
+You were amazing!
+
+6
+00:00:19,400 --> 00:00:20,500
+Dad!!
+
+7
+00:00:22,100 --> 00:00:24,600
+Tell Mom I'm sorry...

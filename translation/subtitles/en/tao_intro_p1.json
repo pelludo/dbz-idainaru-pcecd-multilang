@@ -1,0 +1,64 @@
+{
+  "scene": "tao_intro_p1",
+  "abs_sec": 12811,
+  "adpcm_sec": 34362,
+  "title": "RR Army: Tao Pai Pai Intro (Part 1 - Dodonpa)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 5.6,
+      "end_sec": 7.6,
+      "line1": "Dodonpa!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "どどん波ー!"
+    },
+    {
+      "id": "c01",
+      "start_sec": 17.3,
+      "end_sec": 21.8,
+      "line1": "Big bro, 'Tao Pai Pai'",
+      "line2": "sounds like 'apple pie'!",
+      "vram_sub_spr": 31360,
+      "jp": "兄ちゃん、タオパイパイってなんだかオッパイみたいな名前だね。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 23.4,
+      "end_sec": 25.7,
+      "line1": "Yeah, it sure doesn't",
+      "line2": "sound very tough...",
+      "vram_sub_spr": 31360,
+      "jp": "確かにあんまり強そうじゃないな。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 25.8,
+      "end_sec": 27.3,
+      "line1": "Don't be ridiculous!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "とんでもないわ。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 29.9,
+      "end_sec": 34.0,
+      "line1": "You two have no idea how",
+      "line2": "strong Tao Pai Pai really is!",
+      "vram_sub_spr": 31360,
+      "jp": "あなたたち、タオパイパイの強さを全然わかってないよね。"
+    },
+    {
+      "id": "c05",
+      "start_sec": 34.3,
+      "end_sec": 36.8,
+      "line1": "Fine! I'll tell you all about him!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "いいわ、私が教えてあげる。"
+    }
+  ]
+}

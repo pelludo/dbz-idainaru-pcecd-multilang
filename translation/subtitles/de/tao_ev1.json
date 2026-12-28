@@ -1,0 +1,45 @@
+{
+  "scene": "tao_ev1",
+  "abs_sec": 8523,
+  "adpcm_sec": 25980,
+  "title": "RR Army: Tao Pai Pai Event 1",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Ich besiege dich",
+      "line2": "mit bloßen Händen!",
+      "jp": "おめえは素手で倒すぞ。"
+    },
+    {
+      "id": "c01",
+      "line1": "Mich, Tao Pai Pai, den besten",
+      "line2": "Auftragskiller der Welt...",
+      "jp": "この世界一の殺し屋、タオパイパイ様を"
+    },
+    {
+      "id": "c02",
+      "line1": "...mit bloßen Händen?!",
+      "line2": "",
+      "jp": "素手で倒してやるだと?"
+    },
+    {
+      "id": "c03",
+      "line1": "Ja! Einen Mistkerl wie dich...",
+      "line2": "",
+      "jp": "そうだ!おめえみてぇな悪い奴は…"
+    },
+    {
+      "id": "c04",
+      "line1": "...erledige ich mit eigenen",
+      "line2": "Händen, sonst hab ich keine Ruhe!",
+      "jp": "この手で直接倒さねえと気が済まねえんだ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Du machst dich über mich lustig!",
+      "line2": "Das wirst du bereuen!!",
+      "jp": "なめやがって、後悔させてやるぞー。"
+    }
+  ]
+}

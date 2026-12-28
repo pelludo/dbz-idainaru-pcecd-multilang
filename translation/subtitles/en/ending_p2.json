@@ -1,0 +1,200 @@
+{
+  "scene": "ending_p2",
+  "abs_sec": 22059,
+  "n_sec": 57,
+  "adpcm_sec": 31671,
+  "title": "Final Ending (Part 2)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 2.9,
+      "end_sec": 6.9,
+      "line1": "D-Dad?! Where are you?!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "お、お父さん、まさか、どこ?"
+    },
+    {
+      "id": "c01",
+      "start_sec": 8.5,
+      "end_sec": 9.3,
+      "line1": "The Other World.",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "あの世さ。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 10.1,
+      "end_sec": 13.9,
+      "line1": "Kaio-sama is helping me",
+      "line2": "talk to you just this once.",
+      "vram_sub_spr": 31360,
+      "jp": "界王様に手伝ってもらって、今だけ特別に喋ってんだ。"
+    },
+    {
+      "id": "c03",
+      "start_sec": 15.1,
+      "end_sec": 19.6,
+      "line1": "Blast Cell with a full-power",
+      "line2": "Kamehameha too!",
+      "vram_sub_spr": 31360,
+      "jp": "おめえもセルみてえに、思いっきりかめはめ波をぶちかましてやれ。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 20.3,
+      "end_sec": 23.4,
+      "line1": "If you do, you'll definitely",
+      "line2": "win! No doubt about it!",
+      "vram_sub_spr": 31360,
+      "jp": "そうすりゃ必ず勝てるさ。絶対に!"
+    },
+    {
+      "id": "c05",
+      "start_sec": 24.8,
+      "end_sec": 28.3,
+      "line1": "But I only have one arm left,",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "だけど今の僕は片腕しか使えないし。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 28.8,
+      "end_sec": 31.3,
+      "line1": "and my ki is under half...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "気だって、もう半分以下に。"
+    },
+    {
+      "id": "c07",
+      "start_sec": 32.7,
+      "end_sec": 34.1,
+      "line1": "You'll be fine! You can win!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "大丈夫だ、勝てる。"
+    },
+    {
+      "id": "c08",
+      "start_sec": 34.7,
+      "end_sec": 36.2,
+      "line1": "Believe in your own strength!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "自分の力を信じろ。"
+    },
+    {
+      "id": "c09",
+      "start_sec": 36.8,
+      "end_sec": 40.8,
+      "line1": "Show them the power",
+      "line2": "we forged together!",
+      "vram_sub_spr": 31360,
+      "jp": "最後に見せてくれよ。俺たち二人で作った力を。"
+    },
+    {
+      "id": "c10",
+      "start_sec": 41.7,
+      "end_sec": 42.9,
+      "line1": "Understood!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "わかりました。"
+    },
+    {
+      "id": "c11",
+      "start_sec": 44.0,
+      "end_sec": 46.2,
+      "line1": "I'll give it everything I have!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "やれるだけのことはやってみます。"
+    },
+    {
+      "id": "c12",
+      "start_sec": 47.1,
+      "end_sec": 49.6,
+      "line1": "Hang in there! If we lose now,",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "頑張れ、このまんまやられたんじゃ。"
+    },
+    {
+      "id": "c13",
+      "start_sec": 50.2,
+      "end_sec": 51.9,
+      "line1": "we'll have died for nothing!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "オラたちはただの犬死にだ。"
+    },
+    {
+      "id": "c14",
+      "start_sec": 52.4,
+      "end_sec": 53.7,
+      "line1": "Avenge me!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "仇を討ってくれ。"
+    },
+    {
+      "id": "c15",
+      "start_sec": 54.2,
+      "end_sec": 55.8,
+      "line1": "I'm sorry, Dad...",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ごめんなさい、お父さん。"
+    },
+    {
+      "id": "c16",
+      "start_sec": 56.2,
+      "end_sec": 59.9,
+      "line1": "It's because I got cocky",
+      "line2": "that you died...",
+      "vram_sub_spr": 31360,
+      "jp": "僕が調子に乗ってしまったせいで、死なせてしまって。"
+    },
+    {
+      "id": "c17",
+      "start_sec": 61.1,
+      "end_sec": 62.2,
+      "line1": "Don't sweat it!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "気にすんな。"
+    },
+    {
+      "id": "c18",
+      "start_sec": 63.0,
+      "end_sec": 66.3,
+      "line1": "I'll have a blast up here",
+      "line2": "with Kaio-sama and the rest.",
+      "vram_sub_spr": 31360,
+      "jp": "オラはこっちで界王様とかと楽しくやっからよ。"
+    },
+    {
+      "id": "c19",
+      "start_sec": 67.0,
+      "end_sec": 69.3,
+      "line1": "Go live a happy life on Earth!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "おめえは地球で楽しく生きるんだ。"
+    },
+    {
+      "id": "c20",
+      "start_sec": 70.7,
+      "end_sec": 71.4,
+      "line1": "Yes, sir!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "はい。"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "scene": "cellgames_intro_p4",
+  "abs_sec": 18475,
+  "n_sec": 119,
+  "adpcm_sec": 41010,
+  "title": "Cell Games: Story Intro (Part 4)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Ich weiß.",
+      "line2": "",
+      "jp": "知ってる。"
+    },
+    {
+      "id": "c01",
+      "line1": "Papa hat mir etwas vom",
+      "line2": "Cell Game erzählt.",
+      "jp": "セルゲームのことは一応パパに聞いた。"
+    },
+    {
+      "id": "c02",
+      "line1": "Wir trainierten im Raum von",
+      "line2": "Geist und Zeit,",
+      "jp": "僕たちは一日で一年の修行ができる精神と時の部屋というところで猛特訓して"
+    },
+    {
+      "id": "c03",
+      "line1": "und forderten Cell heraus.",
+      "line2": "",
+      "jp": "セルゲームに挑んだんだ。"
+    },
+    {
+      "id": "c04",
+      "line1": "Ganz anders als mein Vater...",
+      "line2": "",
+      "jp": "パパとはえらい違いね。まったく。"
+    },
+    {
+      "id": "c05",
+      "line1": "Der größte Kampf der",
+      "line2": "Geschichte begann.",
+      "jp": "史上最大の決戦が始まったんだ。"
+    },
+    {
+      "id": "c06",
+      "line1": "Gut, beginnen wir schnell",
+      "line2": "das Cell Game!",
+      "jp": "さあ、早くセルゲームを始めるぞ。"
+    },
+    {
+      "id": "c07",
+      "line1": "Wer fängt an? Bist du es,",
+      "line2": "Son Goku?",
+      "jp": "どいつからやるんだ。やはり孫悟空、お前からやるのか?"
+    },
+    {
+      "id": "c08",
+      "line1": "Ja, ich bin's.",
+      "line2": "",
+      "jp": "ああ、そうだ。"
+    },
+    {
+      "id": "c09",
+      "line1": "Gleich du? Das Beste wollte",
+      "line2": "ich mir bis zuletzt aufheben.",
+      "jp": "いきなり貴様からか。一番の楽しみは最後に取っておきたかったのだがな。"
+    }
+  ]
+}

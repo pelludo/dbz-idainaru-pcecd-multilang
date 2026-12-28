@@ -1,0 +1,28 @@
+{
+  "scene": "cellgames_gohan_ss2_p5",
+  "abs_sec": 19115,
+  "n_sec": 55,
+  "adpcm_sec": 41748,
+  "title": "Cell Games: Gohan SS2! (Part 5)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Cos'hai da ridere?",
+      "line2": "",
+      "jp": "何がおかしい。"
+    },
+    {
+      "id": "c01",
+      "line1": "Sono felice di vendicare papà,",
+      "line2": "morto per la mia arroganza!",
+      "jp": "僕の思い上がりで死んでしまったお父さんの仇が討てて嬉しいんだ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Non credere che stavolta",
+      "line2": "andrà allo stesso modo.",
+      "jp": "今度はそううまくいくとは思えんがな。"
+    }
+  ]
+}

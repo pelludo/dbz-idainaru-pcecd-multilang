@@ -1,0 +1,70 @@
+{
+  "scene": "syscard_egg_4",
+  "abs_sec": 44260,
+  "n_sec": 16,
+  "adpcm_sec": 43936,
+  "title": "Wrong SysCard Egg #1 (Son Family)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Ehi, Gohan!",
+      "line2": "",
+      "jp": "悟飯よー。"
+    },
+    {
+      "id": "c01",
+      "line1": "Che c'è, papà?",
+      "line2": "",
+      "jp": "何ですよ、お父さん。"
+    },
+    {
+      "id": "c02",
+      "line1": "Questo gioco non va",
+      "line2": "con questa scheda!",
+      "jp": "このゲーム、このカードじゃ動かねえぞ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Eh?",
+      "line2": "",
+      "jp": "へぇ?"
+    },
+    {
+      "id": "c04",
+      "line1": "È vero, fratellone?",
+      "line2": "",
+      "jp": "そうなの、兄ちゃん?"
+    },
+    {
+      "id": "c05",
+      "line1": "Per vederci, inserite",
+      "line2": "la scheda dedicata!",
+      "jp": "俺たちに会うには専用のカードを挿してくれねえとダメなんだ。"
+    },
+    {
+      "id": "c06",
+      "line1": "Ah sì, davvero?",
+      "line2": "",
+      "jp": "そうだったんですか。"
+    },
+    {
+      "id": "c07",
+      "line1": "Hai imparato qualcosa,",
+      "line2": "fratellone!",
+      "jp": "勉強になったね兄ちゃん。"
+    },
+    {
+      "id": "c08",
+      "line1": "Non ne sai davvero",
+      "line2": "niente, Gohan!",
+      "jp": "おめえ、なんにも知らねえんだなあ、悟飯。"
+    },
+    {
+      "id": "c09",
+      "line1": "Cambiate subito scheda!",
+      "line2": "",
+      "jp": "みんな、早く差し替えろ!"
+    }
+  ]
+}

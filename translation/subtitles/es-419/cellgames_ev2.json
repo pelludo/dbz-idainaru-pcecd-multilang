@@ -1,0 +1,64 @@
+{
+  "scene": "cellgames_ev2",
+  "abs_sec": 21163,
+  "n_sec": 33,
+  "adpcm_sec": 30204,
+  "title": "Cell Games: Goku vs Cell 2",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "¡Nada mal! De verdad no pensé",
+      "line2": "divertirme tanto.",
+      "jp": "やるじゃないか、本当に。ここまで楽しめるとは正直思わなかったぞ。"
+    },
+    {
+      "id": "c01",
+      "line1": "Qué lástima terminar este duelo",
+      "line2": "por salir del ring.",
+      "jp": "この戦いを場外負けなどで終わらせるのは惜しい。"
+    },
+    {
+      "id": "c02",
+      "line1": "Eliminemos la regla de",
+      "line2": "caída fuera del ring.",
+      "jp": "え? 場外負けというのは、ルールから外そう。"
+    },
+    {
+      "id": "c03",
+      "line1": "¿Qué? ¿Qué estás haciendo?",
+      "line2": "",
+      "jp": "なんだ?何をする気だ?"
+    },
+    {
+      "id": "c04",
+      "line1": "¡¡Todos, aléjense",
+      "line2": "del ring!!",
+      "jp": "みんな、リングから離れろー!"
+    },
+    {
+      "id": "c05",
+      "line1": "Ahora, toda la Tierra",
+      "line2": "es nuestro ring.",
+      "jp": "これで大地全てがリングになった。"
+    },
+    {
+      "id": "c06",
+      "line1": "La victoria se decide por",
+      "line2": "rendición o muerte.",
+      "jp": "勝敗は降参するか、死ぬだけで決まる。"
+    },
+    {
+      "id": "c07",
+      "line1": "Ya veo... Quieres pelear",
+      "line2": "hasta el final.",
+      "jp": "なるほど、とことんやりてえってことか。"
+    },
+    {
+      "id": "c08",
+      "line1": "¡Aprovechemos entonces al máximo",
+      "line2": "todo este espacio!",
+      "jp": "さて、さっそく広さを存分に使わせてもらうか。"
+    }
+  ]
+}

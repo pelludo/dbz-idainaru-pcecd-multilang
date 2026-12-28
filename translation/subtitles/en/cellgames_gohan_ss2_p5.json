@@ -1,0 +1,38 @@
+{
+  "scene": "cellgames_gohan_ss2_p5",
+  "abs_sec": 19115,
+  "n_sec": 55,
+  "adpcm_sec": 41748,
+  "title": "Cell Games: Gohan SS2! (Part 5)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 3.8,
+      "end_sec": 5.1,
+      "line1": "What's so funny?",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "何がおかしい。"
+    },
+    {
+      "id": "c01",
+      "start_sec": 8.1,
+      "end_sec": 12.3,
+      "line1": "I'm glad I can avenge Dad,",
+      "line2": "who died for my arrogance!",
+      "vram_sub_spr": 19648,
+      "jp": "僕の思い上がりで死んでしまったお父さんの仇が討てて嬉しいんだ。"
+    },
+    {
+      "id": "c02",
+      "start_sec": 13.0,
+      "end_sec": 16.0,
+      "line1": "I wouldn't count on things",
+      "line2": "going your way this time.",
+      "vram_sub_spr": 19648,
+      "jp": "今度はそううまくいくとは思えんがな。"
+    }
+  ]
+}

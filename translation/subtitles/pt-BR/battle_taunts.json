@@ -1,0 +1,3261 @@
+{
+  "description": "Battle move-selection taunt subtitles with per-pack vertical positioning (SATB_Y = screen_y + 64).",
+  "battles": {
+    "tien1": {
+      "title": "Goku vs Tenshinhan #1 (22nd Budokai)",
+      "packs": {
+        "4566": {
+          "player": {
+            "anchor_x": 138,
+            "satb_y": 192,
+            "align": "right",
+            "tail": "right_down"
+          },
+          "enemy": {
+            "anchor_x": 136,
+            "satb_y": 78,
+            "align": "left",
+            "tail": "left_down"
+          },
+          "label": "DEFAULT (Split)"
+        },
+        "22423": {
+          "player": {
+            "anchor_x": 232,
+            "satb_y": 178,
+            "align": "right",
+            "tail": "bottom_right"
+          },
+          "enemy": {
+            "anchor_x": 102,
+            "satb_y": 118,
+            "align": "left",
+            "tail": "left_up"
+          },
+          "label": "EV1 (Goku Down)"
+        },
+        "22455": {
+          "player": {
+            "anchor_x": 124,
+            "satb_y": 182,
+            "align": "left",
+            "tail": "left_down"
+          },
+          "enemy": {
+            "anchor_x": 140,
+            "satb_y": 88,
+            "align": "right",
+            "tail": "right_down"
+          },
+          "label": "HP8-16 (Face-off)"
+        },
+        "22487": {
+          "player": {
+            "anchor_x": 138,
+            "satb_y": 192,
+            "align": "right",
+            "tail": "right_down"
+          },
+          "enemy": {
+            "anchor_x": 136,
+            "satb_y": 78,
+            "align": "left",
+            "tail": "left_down"
+          },
+          "label": "DEFAULT (Dup)"
+        }
+      },
+      "modules": [
+        {
+          "abs_sec": 3958,
+          "pack": "4566",
+          "label": "Default"
+        },
+        {
+          "abs_sec": 22718,
+          "pack": "22423",
+          "label": "HP 24..32 (Tenshinhan Adv)"
+        },
+        {
+          "abs_sec": 22725,
+          "pack": "22455",
+          "label": "HP 8..16 (Tenshinhan Adv)"
+        },
+        {
+          "abs_sec": 22732,
+          "pack": "22487",
+          "label": "HP 2..7 (Tenshinhan Adv)"
+        },
+        {
+          "abs_sec": 32469,
+          "pack": "22487",
+          "label": "HP 16..23 (Tenshinhan Adv)"
+        }
+      ],
+      "clips": [
+        {
+          "id": "goku_s0_c0",
+          "bank": 0,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #1 (5.5s)",
+          "dur_sec": 5.51,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Você é bem resistente!",
+              "line2": "",
+              "jp": "おめえ、本当にタフだな。"
+            },
+            {
+              "id": "c01",
+              "line1": "Vou te derrubar de vez",
+              "line2": "com esta técnica!",
+              "jp": "ならこの技で本格的にダウンさせてやるぞ!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s0_c1",
+          "bank": 0,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #2 (3.4s)",
+          "dur_sec": 3.37,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Veja a força do meu",
+              "line2": "modo de combate!",
+              "jp": "オラの戦闘用パワーの凄さ見せてやるぞ!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s1_c0",
+          "bank": 1,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #3 (3.7s)",
+          "dur_sec": 3.7,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Mesmo forte, não vou",
+              "line2": "perder! Vamos lutar!",
+              "jp": "どんなにおめえが強くったって、俺は負けねえ。勝負だ!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s1_c1",
+          "bank": 1,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #4 (4.7s)",
+          "dur_sec": 4.68,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Estou adorando isso!",
+              "line2": "",
+              "jp": "オラ、すんごく楽しいぞ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Aguente este ataque!",
+              "line2": "",
+              "jp": "今度はこの攻撃、受けてみろー!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s3_c0",
+          "bank": 3,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #5 (6.0s)",
+          "dur_sec": 5.98,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Você é muito forte! Uau!",
+              "line2": "",
+              "jp": "おめえ強いな。びっくりだ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Certo, vou com tudo!",
+              "line2": "",
+              "jp": "よーし、オラも思いっきり行くぞー!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s3_c1",
+          "bank": 3,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #6 (4.1s)",
+          "dur_sec": 4.12,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Com você, posso lutar",
+              "line2": "com tudo!",
+              "jp": "おめえなら思いっきり戦っても良さそうだ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Não me faça rir!",
+              "line2": "",
+              "speaker": "enemy",
+              "jp": "笑わせるな!"
+            }
+          ]
+        },
+        {
+          "id": "tien_s4_c0",
+          "bank": 4,
+          "clip": 0,
+          "side": "tien",
+          "menu_label": "Tenshinhan #1 (4.2s)",
+          "dur_sec": 4.17,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Acha que vai me vencer",
+              "line2": "com isso?!",
+              "jp": "その程度の力で俺に勝てるものか。"
+            },
+            {
+              "id": "c01",
+              "line1": "Tome isso!",
+              "line2": "",
+              "jp": "これでも食らえ!"
+            }
+          ]
+        },
+        {
+          "id": "tien_s4_c1",
+          "bank": 4,
+          "clip": 1,
+          "side": "tien",
+          "menu_label": "Tenshinhan #2 (4.1s)",
+          "dur_sec": 4.06,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Que sujeito resistente...",
+              "line2": "",
+              "jp": "なんてタフな野郎だ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Mas este golpe vai",
+              "line2": "acabar com você!",
+              "jp": "だが、この技を喰らえばお前も終わりだ。"
+            }
+          ]
+        },
+        {
+          "id": "tien_s5_c0",
+          "bank": 5,
+          "clip": 0,
+          "side": "tien",
+          "menu_label": "Tenshinhan #3 (3.2s)",
+          "dur_sec": 3.22,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Acabo a luta aqui.",
+              "line2": "O título é meu!",
+              "jp": "この技で勝負を決める。優勝は俺のものだ!"
+            }
+          ]
+        },
+        {
+          "id": "tien_s5_c1",
+          "bank": 5,
+          "clip": 1,
+          "side": "tien",
+          "menu_label": "Tenshinhan #4 (4.4s)",
+          "dur_sec": 4.44,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Eu jamais vou perder!",
+              "line2": "",
+              "jp": "俺は絶対に負けられん。"
+            },
+            {
+              "id": "c01",
+              "line1": "Eu vou te derrotar!",
+              "line2": "Prepare-se!",
+              "jp": "必ずお前を倒す。行くぞ!"
+            }
+          ]
+        },
+        {
+          "id": "tien_s7_c0",
+          "bank": 7,
+          "clip": 0,
+          "side": "tien",
+          "menu_label": "Tenshinhan #5 (4.6s)",
+          "dur_sec": 4.64,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Um rival tão forte...",
+              "line2": "",
+              "jp": "お前のような強いやつがいるとはな。"
+            },
+            {
+              "id": "c01",
+              "line1": "A luta de verdade",
+              "line2": "começa agora!",
+              "jp": "だが本当の勝負はこれからだ。"
+            }
+          ]
+        },
+        {
+          "id": "tien_s7_c1",
+          "bank": 7,
+          "clip": 1,
+          "side": "tien",
+          "menu_label": "Tenshinhan #6 (4.4s)",
+          "dur_sec": 4.44,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "O título será meu!",
+              "line2": "",
+              "jp": "優勝は必ず俺様がいただく!"
+            },
+            {
+              "id": "c01",
+              "line1": "Nem pensar!",
+              "line2": "",
+              "speaker": "player",
+              "jp": "そうはさせねえぞ!"
+            }
+          ]
+        }
+      ]
+    },
+    "tao1": {
+      "title": "Goku vs Tao Pai Pai (Red Ribbon Army)",
+      "packs": {
+        "4502": {
+          "player": {
+            "anchor_x": 140,
+            "satb_y": 192,
+            "align": "right",
+            "tail": "right_down"
+          },
+          "enemy": {
+            "anchor_x": 136,
+            "satb_y": 86,
+            "align": "left",
+            "tail": "left_down"
+          },
+          "label": "SPLIT"
+        },
+        "22391": {
+          "player": {
+            "anchor_x": 122,
+            "satb_y": 192,
+            "align": "left",
+            "tail": "left_down"
+          },
+          "enemy": {
+            "anchor_x": 136,
+            "satb_y": 86,
+            "align": "right",
+            "tail": "right_down"
+          },
+          "label": "CLASH"
+        }
+      },
+      "modules": [
+        {
+          "abs_sec": 3830,
+          "pack": "4502",
+          "label": "Default (Split)"
+        },
+        {
+          "abs_sec": 22711,
+          "pack": "22391",
+          "label": "HP Variant 1 (Clash)"
+        },
+        {
+          "abs_sec": 23345,
+          "pack": "22391",
+          "label": "HP Variant 2 (Clash)"
+        },
+        {
+          "abs_sec": 32685,
+          "pack": "22391",
+          "label": "HP Variant 3 (Clash)"
+        }
+      ],
+      "clips": [
+        {
+          "id": "goku_s0_c0",
+          "bank": 0,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #1 (3.2s)",
+          "dur_sec": 3.22,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Vou vingar o pai",
+              "line2": "do Upa!",
+              "jp": "ウパの父ちゃんの仇を俺が取る!"
+            },
+            {
+              "id": "c01",
+              "line1": "Prepare-se!",
+              "line2": "",
+              "jp": "覚悟しろ!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s0_c1",
+          "bank": 0,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #2 (3.4s)",
+          "dur_sec": 3.44,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Eu treinei lá na",
+              "line2": "Torre Karin!",
+              "jp": "オラ、カリン塔で修行したんだ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Não vou perder!",
+              "line2": "",
+              "jp": "おめえなんかに負けねえ!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s1_c0",
+          "bank": 1,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #3 (3.6s)",
+          "dur_sec": 3.59,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Já entendi seus golpes!",
+              "line2": "",
+              "jp": "おめえの手の内はわかった。"
+            },
+            {
+              "id": "c01",
+              "line1": "Agora é minha vez!",
+              "line2": "",
+              "jp": "今度はこっちの攻撃だ。"
+            }
+          ]
+        },
+        {
+          "id": "goku_s1_c1",
+          "bank": 1,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #4 (3.5s)",
+          "dur_sec": 3.51,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "O que houve?",
+              "line2": "",
+              "jp": "どうした?"
+            },
+            {
+              "id": "c01",
+              "line1": "É só isso que você",
+              "line2": "sabe fazer?!",
+              "jp": "おめえの本気ってのはそんなもんなんか。"
+            }
+          ]
+        },
+        {
+          "id": "goku_s3_c0",
+          "bank": 3,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #5 (3.5s)",
+          "dur_sec": 3.5,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Você e o Exército",
+              "line2": "Red Ribbon,",
+              "jp": "おめえもレッドリボン軍も、"
+            },
+            {
+              "id": "c01",
+              "line1": "eu nunca vou",
+              "line2": "perdoar vocês!",
+              "jp": "オラってばぜってえ許さねえからな!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s3_c1",
+          "bank": 3,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #6 (5.4s)",
+          "dur_sec": 5.38,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Lute de forma justa!",
+              "line2": "",
+              "jp": "あ、堂々とかかってこい!"
+            },
+            {
+              "id": "c01",
+              "line1": "Está zombando de mim,",
+              "line2": "pirralho maldito?!",
+              "speaker": "enemy",
+              "jp": "なめやがって、このクソガキが!"
+            }
+          ]
+        },
+        {
+          "id": "tao_s4_c0",
+          "bank": 4,
+          "clip": 0,
+          "side": "tao",
+          "menu_label": "Tao Pai Pai #1 (3.0s)",
+          "dur_sec": 2.99,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Prove a força do maior",
+              "line2": "assassino do mundo!",
+              "jp": "世界一の殺し屋の力、とくと味わうがいい。"
+            }
+          ]
+        },
+        {
+          "id": "tao_s4_c1",
+          "bank": 4,
+          "clip": 1,
+          "side": "tao",
+          "menu_label": "Tao Pai Pai #2 (2.7s)",
+          "dur_sec": 2.71,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Se eu lutar a sério,",
+              "line2": "te esmago num segundo!",
+              "jp": "私が本気を出せば貴様など一ひねりだ。"
+            }
+          ]
+        },
+        {
+          "id": "tao_s5_c0",
+          "bank": 5,
+          "clip": 0,
+          "side": "tao",
+          "menu_label": "Tao Pai Pai #3 (3.1s)",
+          "dur_sec": 3.11,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Maldito! Sua sorte",
+              "line2": "acaba aqui!",
+              "jp": "おのれ、いい気になっていられるのもここまでだ。"
+            }
+          ]
+        },
+        {
+          "id": "tao_s5_c1",
+          "bank": 5,
+          "clip": 1,
+          "side": "tao",
+          "menu_label": "Tao Pai Pai #4 (4.6s)",
+          "dur_sec": 4.57,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Um garoto vencer o",
+              "line2": "grande Tao Pai Pai?!",
+              "jp": "貴様のようなガキが、このタオパイパイ様に勝てるものか。"
+            },
+            {
+              "id": "c01",
+              "line1": "Morra!!",
+              "line2": "",
+              "jp": "死ねえい!"
+            }
+          ]
+        },
+        {
+          "id": "tao_s7_c0",
+          "bank": 7,
+          "clip": 0,
+          "side": "tao",
+          "menu_label": "Tao Pai Pai #5 (4.3s)",
+          "dur_sec": 4.26,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Um só golpe!",
+              "line2": "",
+              "jp": "一撃だ!"
+            },
+            {
+              "id": "c01",
+              "line1": "Um só golpe para",
+              "line2": "tirar sua vida!",
+              "jp": "この一撃で貴様の息の根を止めてやる!"
+            }
+          ]
+        },
+        {
+          "id": "tao_s7_c1",
+          "bank": 7,
+          "clip": 1,
+          "side": "tao",
+          "menu_label": "Tao Pai Pai #6 (5.3s)",
+          "dur_sec": 5.31,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Desta vez, vou te matar!",
+              "line2": "",
+              "jp": "今度こそ殺してやるー!"
+            },
+            {
+              "id": "c01",
+              "line1": "Não vai mais me vencer!",
+              "line2": "",
+              "speaker": "player",
+              "jp": "お前なんかにもうやられねえ!"
+            }
+          ]
+        }
+      ]
+    },
+    "daimao1": {
+      "title": "Goku vs Piccolo Daimao #1",
+      "packs": {
+        "22187": {
+          "player": {
+            "anchor_x": 184,
+            "satb_y": 206,
+            "align": "right",
+            "tail": "right_up"
+          },
+          "enemy": {
+            "anchor_x": 86,
+            "satb_y": 192,
+            "align": "left",
+            "tail": "left_up"
+          },
+          "label": "DEFAULT (Top)"
+        }
+      },
+      "modules": [
+        {
+          "abs_sec": 4214,
+          "pack": "22187",
+          "label": "Default"
+        },
+        {
+          "abs_sec": 25309,
+          "pack": "22187",
+          "label": "HP Variant"
+        }
+      ],
+      "clips": [
+        {
+          "id": "goku_s0_c0",
+          "bank": 0,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #1 (4.2s)",
+          "dur_sec": 4.23,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "O quê? Não tem nada melhor?!",
+              "line2": "",
+              "jp": "どうした?そんなもんじゃねえだろ!"
+            },
+            {
+              "id": "c01",
+              "line1": "Não me subestime!",
+              "line2": "",
+              "jp": "オラをなめんなよ!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s0_c1",
+          "bank": 0,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #2 (4.8s)",
+          "dur_sec": 4.8,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Que força incrível!",
+              "line2": "",
+              "jp": "すげえパワーだ!"
+            },
+            {
+              "id": "c01",
+              "line1": "Então não tenho escolha,",
+              "line2": "vou com tudo!",
+              "jp": "そんなら俺も思いっきり行くしかねえな。"
+            }
+          ]
+        },
+        {
+          "id": "daimao_s4_c0",
+          "bank": 4,
+          "clip": 0,
+          "side": "daimao",
+          "menu_label": "Daimao #1 (3.9s)",
+          "dur_sec": 3.92,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Esse é mesmo o nível",
+              "line2": "dos humanos.",
+              "jp": "所詮人間のレベルはそんなものだ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Desapareça!",
+              "line2": "",
+              "jp": "消えるがいい。"
+            }
+          ]
+        },
+        {
+          "id": "daimao_s4_c1",
+          "bank": 4,
+          "clip": 1,
+          "side": "daimao",
+          "menu_label": "Daimao #2 (4.7s)",
+          "dur_sec": 4.66,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Este mundo logo estará",
+              "line2": "em minhas mãos.",
+              "jp": "わしはこの手に世界をつかむ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Ninguém vai me deter!",
+              "line2": "",
+              "jp": "誰にも邪魔はさせん。"
+            }
+          ]
+        }
+      ]
+    },
+    "daimao2": {
+      "title": "Goku vs Piccolo Daimao #2",
+      "packs": {
+        "4470": {
+          "player": {
+            "anchor_x": 250,
+            "satb_y": 172,
+            "align": "right",
+            "tail": "bottom_left"
+          },
+          "enemy": {
+            "anchor_x": 164,
+            "satb_y": 124,
+            "align": "left",
+            "tail": "left_up"
+          },
+          "label": "DEFAULT (Mid Band)"
+        }
+      },
+      "modules": [
+        {
+          "abs_sec": 3446,
+          "pack": "4470",
+          "label": "Default"
+        },
+        {
+          "abs_sec": 23473,
+          "pack": "4470",
+          "label": "HP Variant"
+        }
+      ],
+      "clips": [
+        {
+          "id": "goku_s0_c0",
+          "bank": 0,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #1 (3.9s)",
+          "dur_sec": 3.91,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Você me tirou tanta",
+              "line2": "gente querida!",
+              "jp": "おめえはオラの大事なものをたくさん奪った!"
+            },
+            {
+              "id": "c01",
+              "line1": "Nunca vou te perdoar!",
+              "line2": "",
+              "jp": "絶対に許さねえ!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s0_c1",
+          "bank": 0,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #2 (3.8s)",
+          "dur_sec": 3.76,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Prepare-se!",
+              "line2": "",
+              "jp": "覚悟しろよー。"
+            },
+            {
+              "id": "c01",
+              "line1": "Agora é minha vez de atacar!",
+              "line2": "",
+              "jp": "今度はオラが攻撃する番だ!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s1_c0",
+          "bank": 1,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #3 (3.9s)",
+          "dur_sec": 3.94,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Você ou eu, vamos acabar",
+              "line2": "com isso de uma vez!",
+              "jp": "俺が死ぬか、おめえが死ぬか、決着をつけてやるぞ!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s1_c1",
+          "bank": 1,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #4 (4.6s)",
+          "dur_sec": 4.64,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Eu jamais vou perder",
+              "line2": "para você!",
+              "jp": "おめえなんかに絶対負けるもんか!"
+            },
+            {
+              "id": "c01",
+              "line1": "Pirralho,",
+              "line2": "não se ache!",
+              "speaker": "enemy",
+              "jp": "ガキが、調子に乗るな!"
+            }
+          ]
+        },
+        {
+          "id": "daimao_s2_c0",
+          "bank": 2,
+          "clip": 0,
+          "side": "daimao",
+          "menu_label": "Daimao #1 (5.2s)",
+          "dur_sec": 5.19,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Veja o meu",
+              "line2": "poder total!",
+              "jp": "んははははははは。わしのフルパワーの恐ろしさを思い知るがいい!"
+            }
+          ]
+        },
+        {
+          "id": "daimao_s2_c1",
+          "bank": 2,
+          "clip": 1,
+          "side": "daimao",
+          "menu_label": "Daimao #2 (4.6s)",
+          "dur_sec": 4.58,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Ninguém pode vencer",
+              "line2": "Piccolo Daimao!",
+              "jp": "このピッコロ大魔王様を倒せる者など存在しない。"
+            },
+            {
+              "id": "c01",
+              "line1": "Morra!",
+              "line2": "",
+              "jp": "死ね!"
+            }
+          ]
+        },
+        {
+          "id": "daimao_s3_c0",
+          "bank": 3,
+          "clip": 0,
+          "side": "daimao",
+          "menu_label": "Daimao #3 (3.8s)",
+          "dur_sec": 3.8,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Está pronto?",
+              "line2": "",
+              "jp": "覚悟はいいだろうな。"
+            },
+            {
+              "id": "c01",
+              "line1": "Você não vai",
+              "line2": "desviar disso!",
+              "jp": "貴様にこの技は絶対避けられん!"
+            }
+          ]
+        },
+        {
+          "id": "daimao_s3_c1",
+          "bank": 3,
+          "clip": 1,
+          "side": "daimao",
+          "menu_label": "Daimao #4 (5.6s)",
+          "dur_sec": 5.62,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Quase morto e ousa",
+              "line2": "me desafiar?!",
+              "jp": "死にぞこないのくせにわしに逆らうとはな。"
+            },
+            {
+              "id": "c01",
+              "line1": "Não morro antes de",
+              "line2": "acabar com você!",
+              "speaker": "player",
+              "jp": "おめえをぶっ倒すまで、オラ死ぬもんか!"
+            }
+          ]
+        }
+      ]
+    },
+    "tien2": {
+      "title": "Goku vs Tenshinhan #2 (23rd Budokai)",
+      "packs": {
+        "6494": {
+          "player": {
+            "anchor_x": 134,
+            "satb_y": 192,
+            "align": "right",
+            "tail": "right_down"
+          },
+          "enemy": {
+            "anchor_x": 132,
+            "satb_y": 74,
+            "align": "left",
+            "tail": "left_down"
+          },
+          "label": "DEFAULT (Split)"
+        }
+      },
+      "modules": [
+        {
+          "abs_sec": 6334,
+          "pack": "6494",
+          "label": "Default"
+        },
+        {
+          "abs_sec": 32341,
+          "pack": "6494",
+          "label": "HP Variant"
+        }
+      ],
+      "clips": [
+        {
+          "id": "goku_s0_c0",
+          "bank": 0,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #1 (4.3s)",
+          "dur_sec": 4.26,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Vamos acelerar,",
+              "line2": "Tenshinhan!",
+              "jp": "さあ、もっと飛ばすぞ、天津飯!"
+            },
+            {
+              "id": "c01",
+              "line1": "O que acha disso?",
+              "line2": "",
+              "jp": "この技はどうだ?"
+            }
+          ]
+        },
+        {
+          "id": "goku_s0_c1",
+          "bank": 0,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #2 (4.7s)",
+          "dur_sec": 4.74,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Aprendi várias coisas",
+              "line2": "com Kami-sama!",
+              "jp": "オラ、神様のとこでいろいろ修行したんだ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Isso não é nada ainda!",
+              "line2": "",
+              "jp": "まだまだこんなもんじゃねえぞ!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s1_c0",
+          "bank": 1,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #3 (5.6s)",
+          "dur_sec": 5.55,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Você é incrível mesmo,",
+              "line2": "Tenshinhan!",
+              "jp": "おめえ、やっぱすげえよ。天津飯。"
+            },
+            {
+              "id": "c01",
+              "line1": "Mas não vou perder!",
+              "line2": "",
+              "jp": "だけど俺だって負けてねえぞ!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s1_c1",
+          "bank": 1,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #4 (5.0s)",
+          "dur_sec": 5.0,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Chega de me segurar!",
+              "line2": "",
+              "jp": "よし、今度は手加減なしだ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Venha com tudo,",
+              "line2": "Tenshinhan!",
+              "jp": "おめえも全力で来い、天津飯!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s3_c0",
+          "bank": 3,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #5 (4.5s)",
+          "dur_sec": 4.51,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Descobri o seu",
+              "line2": "ponto fraco!",
+              "jp": "おめえの弱点がわかったぞ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Essa luta é minha!",
+              "line2": "",
+              "jp": "この試合、オラがもらったー!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s3_c1",
+          "bank": 3,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #6 (5.0s)",
+          "dur_sec": 5.0,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Você também treinou",
+              "line2": "muito pesado!",
+              "jp": "おめえも相当修行したみてえだ。"
+            },
+            {
+              "id": "c01",
+              "line1": "É claro, não quero",
+              "line2": "perder.",
+              "speaker": "enemy",
+              "jp": "もちろんだ。負けたくないからな。"
+            }
+          ]
+        },
+        {
+          "id": "tien_s4_c0",
+          "bank": 4,
+          "clip": 0,
+          "side": "tien",
+          "menu_label": "Tenshinhan #1 (4.1s)",
+          "dur_sec": 4.05,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Mostre o treino",
+              "line2": "de Kami-sama!",
+              "jp": "神様の修行の成果とやら、見せてもらおうか。"
+            },
+            {
+              "id": "c01",
+              "line1": "Vamos, Son!",
+              "line2": "",
+              "jp": "行くぞ、孫!"
+            }
+          ]
+        },
+        {
+          "id": "tien_s4_c1",
+          "bank": 4,
+          "clip": 1,
+          "side": "tien",
+          "menu_label": "Tenshinhan #2 (4.5s)",
+          "dur_sec": 4.5,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Nada mal, Son!",
+              "line2": "",
+              "jp": "やるな、孫。"
+            },
+            {
+              "id": "c01",
+              "line1": "Mas não vai desviar",
+              "line2": "deste golpe!",
+              "jp": "だが、この必殺技は絶対に避けられんぞ!"
+            }
+          ]
+        },
+        {
+          "id": "tien_s5_c0",
+          "bank": 5,
+          "clip": 0,
+          "side": "tien",
+          "menu_label": "Tenshinhan #3 (3.3s)",
+          "dur_sec": 3.26,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "O próximo golpe",
+              "line2": "decide tudo!",
+              "jp": "次の攻撃で勝負を決める。"
+            },
+            {
+              "id": "c01",
+              "line1": "Força total!",
+              "line2": "",
+              "jp": "最大パワーで行くぞ!"
+            }
+          ]
+        },
+        {
+          "id": "tien_s5_c1",
+          "bank": 5,
+          "clip": 1,
+          "side": "tien",
+          "menu_label": "Tenshinhan #4 (5.0s)",
+          "dur_sec": 5.04,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Sinto muito, Son Goku,",
+              "line2": "essa luta é minha!",
+              "jp": "孫悟空、悪いがこの勝負、勝たせてもらう。"
+            },
+            {
+              "id": "c01",
+              "line1": "Aguente isso!",
+              "line2": "",
+              "jp": "この技を受けてみろ!"
+            }
+          ]
+        },
+        {
+          "id": "tien_s7_c0",
+          "bank": 7,
+          "clip": 0,
+          "side": "tien",
+          "menu_label": "Tenshinhan #5 (4.1s)",
+          "dur_sec": 4.13,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Não importa como",
+              "line2": "você treinou,",
+              "jp": "どんな修行をしたかは知らんが、"
+            },
+            {
+              "id": "c01",
+              "line1": "você não é páreo",
+              "line2": "para mim!",
+              "jp": "俺の敵ではない、お前の負けだ!"
+            }
+          ]
+        },
+        {
+          "id": "tien_s7_c1",
+          "bank": 7,
+          "clip": 1,
+          "side": "tien",
+          "menu_label": "Tenshinhan #6 (4.5s)",
+          "dur_sec": 4.48,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Esta luta é minha!",
+              "line2": "",
+              "jp": "この勝負、俺の勝ちだ!"
+            },
+            {
+              "id": "c01",
+              "line1": "Hehe, vamos ver!",
+              "line2": "",
+              "speaker": "player",
+              "jp": "へへ、そいつはどうかな。"
+            }
+          ]
+        }
+      ]
+    },
+    "piccolojr": {
+      "title": "Goku vs Piccolo Jr (23rd Budokai)",
+      "packs": {
+        "22219": {
+          "player": {
+            "anchor_x": 86,
+            "satb_y": 196,
+            "align": "left",
+            "tail": "left_up"
+          },
+          "enemy": {
+            "anchor_x": 186,
+            "satb_y": 208,
+            "align": "right",
+            "tail": "right_up"
+          },
+          "label": "DEFAULT (Face-Off)"
+        },
+        "22551": {
+          "player": {
+            "anchor_x": 130,
+            "satb_y": 192,
+            "align": "right",
+            "tail": "right_down"
+          },
+          "enemy": {
+            "anchor_x": 152,
+            "satb_y": 88,
+            "align": "left",
+            "tail": "left_down"
+          },
+          "label": "SPLIT SKY"
+        },
+        "22583": {
+          "player": {
+            "anchor_x": 86,
+            "satb_y": 196,
+            "align": "left",
+            "tail": "left_up"
+          },
+          "enemy": {
+            "anchor_x": 186,
+            "satb_y": 208,
+            "align": "right",
+            "tail": "right_up"
+          },
+          "label": "FACE-OFF 2"
+        },
+        "22615": {
+          "player": {
+            "anchor_x": 248,
+            "satb_y": 202,
+            "align": "right",
+            "tail": "none"
+          },
+          "enemy": {
+            "anchor_x": 118,
+            "satb_y": 76,
+            "align": "right",
+            "tail": "right_down"
+          },
+          "label": "PICCOLO ROAR"
+        }
+      },
+      "modules": [
+        {
+          "abs_sec": 6951,
+          "pack": "22219",
+          "label": "Default (Face-Off)"
+        },
+        {
+          "abs_sec": 22746,
+          "pack": "22551",
+          "label": "HP Variant 1 (Split Sky)"
+        },
+        {
+          "abs_sec": 22753,
+          "pack": "22583",
+          "label": "HP Variant 2 (Face-Off 2)"
+        },
+        {
+          "abs_sec": 22760,
+          "pack": "22615",
+          "label": "HP Variant 3 (Piccolo Roar)"
+        }
+      ],
+      "clips": [
+        {
+          "id": "goku_s0_c0",
+          "bank": 0,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #1 (4.8s)",
+          "dur_sec": 4.8,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Você é forte, mas",
+              "line2": "eu não vou",
+              "jp": "さすがに強えや。でもオラも"
+            },
+            {
+              "id": "c01",
+              "line1": "perder! Com tudo!",
+              "line2": "",
+              "jp": "負けねえぞ。全力で勝負だ!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s0_c1",
+          "bank": 0,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #2 (4.5s)",
+          "dur_sec": 4.52,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Não vou entregar",
+              "line2": "o mundo a você!",
+              "jp": "おめえなんかに天下を渡せねえ!"
+            },
+            {
+              "id": "c01",
+              "line1": "Eu vou vencer!",
+              "line2": "",
+              "jp": "俺は絶対に勝つ。行くぞ!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s1_c0",
+          "bank": 1,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #3 (4.5s)",
+          "dur_sec": 4.49,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Já li seus golpes!",
+              "line2": "",
+              "jp": "おめえの技は見切った。"
+            },
+            {
+              "id": "c01",
+              "line1": "Sem chance!",
+              "line2": "Desista!",
+              "jp": "勝ち目はねえぞ!もう降参しろ!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s1_c1",
+          "bank": 1,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #4 (5.9s)",
+          "dur_sec": 5.87,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Vou te vencer",
+              "line2": "de forma justa!",
+              "jp": "正々堂々と戦っておめえに勝つ!"
+            },
+            {
+              "id": "c01",
+              "line1": "É o meu orgulho",
+              "line2": "de lutador!",
+              "jp": "それがオラの武道家としての意地だ!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s3_c0",
+          "bank": 3,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #5 (5.1s)",
+          "dur_sec": 5.14,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "O quê? Você ainda",
+              "line2": "tem mais força!",
+              "jp": "どうした?まだまだ力は残っているはずだ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Não me subestime!",
+              "line2": "",
+              "jp": "オラを甘く見んなよ!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s3_c1",
+          "bank": 3,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #6 (4.3s)",
+          "dur_sec": 4.25,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Tenho certeza de",
+              "line2": "que vou te vencer!",
+              "jp": "俺はおめえに勝つ自信がある。"
+            },
+            {
+              "id": "c01",
+              "line1": "Não diga",
+              "line2": "bobagens!",
+              "speaker": "enemy",
+              "jp": "出まかせを言うな。"
+            }
+          ]
+        },
+        {
+          "id": "piccolojr_s4_c0",
+          "bank": 4,
+          "clip": 0,
+          "side": "piccolojr",
+          "menu_label": "Piccolo Jr #1 (4.7s)",
+          "dur_sec": 4.7,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Vou te mostrar o",
+              "line2": "verdadeiro terror!",
+              "jp": "たっぷりと恐怖の世界を見せてやるぞ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Prepare-se!",
+              "line2": "",
+              "jp": "覚悟するがいい!"
+            }
+          ]
+        },
+        {
+          "id": "piccolojr_s4_c1",
+          "bank": 4,
+          "clip": 1,
+          "side": "piccolojr",
+          "menu_label": "Piccolo Jr #2 (4.3s)",
+          "dur_sec": 4.3,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Me vencer?!",
+              "line2": "",
+              "jp": "勝てるものか。"
+            },
+            {
+              "id": "c01",
+              "line1": "Ninguém vence",
+              "line2": "Piccolo Daimao!",
+              "jp": "このピッコロ大魔王に勝てるわけがない!"
+            }
+          ]
+        },
+        {
+          "id": "piccolojr_s5_c0",
+          "bank": 5,
+          "clip": 0,
+          "side": "piccolojr",
+          "menu_label": "Piccolo Jr #3 (5.6s)",
+          "dur_sec": 5.63,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Este golpe vai",
+              "line2": "acabar com você!",
+              "jp": "この一撃で貴様の息の根を止める。"
+            },
+            {
+              "id": "c01",
+              "line1": "O mundo é meu!",
+              "line2": "",
+              "jp": "世界は俺様のものだ。"
+            }
+          ]
+        },
+        {
+          "id": "piccolojr_s5_c1",
+          "bank": 5,
+          "clip": 1,
+          "side": "piccolojr",
+          "menu_label": "Piccolo Jr #4 (6.7s)",
+          "dur_sec": 6.73,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Imperdoável!",
+              "line2": "",
+              "jp": "おのれ、もう許さんぞ!"
+            },
+            {
+              "id": "c01",
+              "line1": "Son Goku, vou te",
+              "line2": "fazer em pedaços!",
+              "jp": "孫悟空、貴様をバラバラに砕いてやる。"
+            }
+          ]
+        },
+        {
+          "id": "piccolojr_s7_c0",
+          "bank": 7,
+          "clip": 0,
+          "side": "piccolojr",
+          "menu_label": "Piccolo Jr #5 (6.2s)",
+          "dur_sec": 6.18,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Veja o terror do",
+              "line2": "Piccolo Daimao",
+              "jp": "生まれ変わったピッコロ大魔王の恐ろしさ。"
+            },
+            {
+              "id": "c01",
+              "line1": "renascido!",
+              "line2": "",
+              "jp": "今こそ思い知らせてやるぞ!"
+            }
+          ]
+        },
+        {
+          "id": "piccolojr_s7_c1",
+          "bank": 7,
+          "clip": 1,
+          "side": "piccolojr",
+          "menu_label": "Piccolo Jr #6 (6.1s)",
+          "dur_sec": 6.12,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Sou bem mais forte",
+              "line2": "que há 3 anos!",
+              "jp": "俺の実力は、三年前とは比べ物にならんぞ!"
+            },
+            {
+              "id": "c01",
+              "line1": "Eu também!",
+              "line2": "",
+              "speaker": "player",
+              "jp": "それはオラだってだ!"
+            }
+          ]
+        }
+      ]
+    },
+    "vegeta": {
+      "title": "Goku vs Vegeta (Saiyan Saga)",
+      "packs": {
+        "22251": {
+          "player": {
+            "anchor_x": 146,
+            "satb_y": 192,
+            "align": "left",
+            "tail": "left_down"
+          },
+          "enemy": {
+            "anchor_x": 136,
+            "satb_y": 82,
+            "align": "right",
+            "tail": "right_down"
+          },
+          "label": "DEFAULT (Split)"
+        }
+      },
+      "modules": [
+        {
+          "abs_sec": 7347,
+          "pack": "22251",
+          "label": "Default"
+        },
+        {
+          "abs_sec": 23601,
+          "pack": "22251",
+          "label": "HP Variant"
+        }
+      ],
+      "clips": [
+        {
+          "id": "goku_s0_c0",
+          "bank": 0,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #1 (6.3s)",
+          "dur_sec": 6.26,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Mesmo um fracassado",
+              "line2": "pode...",
+              "jp": "落ちこぼれだって努力すりゃ。"
+            },
+            {
+              "id": "c01",
+              "line1": "superar um elite",
+              "line2": "com esforço!",
+              "jp": "エリートを超えることもある。"
+            },
+            {
+              "id": "c02",
+              "line1": "Eu vou te mostrar!",
+              "line2": "",
+              "jp": "そいつを見せてやっぞ!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s0_c1",
+          "bank": 0,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #2 (5.9s)",
+          "dur_sec": 5.93,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Incrível... Você é",
+              "line2": "mesmo tão forte!",
+              "jp": "さすがだ。ここまで強えなんて。"
+            },
+            {
+              "id": "c01",
+              "line1": "Ei, estou ficando",
+              "line2": "empolgado!",
+              "jp": "へっ、なんだかワクワクしてきたぜ。"
+            }
+          ]
+        },
+        {
+          "id": "goku_s1_c0",
+          "bank": 1,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #3 (6.2s)",
+          "dur_sec": 6.23,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Não posso vencer",
+              "line2": "assim...",
+              "jp": "このままじゃ勝てねえ。仕方ねえ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Vou levar meu corpo",
+              "line2": "ao limite!",
+              "jp": "体の限界までやってやるー!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s1_c1",
+          "bank": 1,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #4 (6.7s)",
+          "dur_sec": 6.71,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Ele é tão resistente!",
+              "line2": "",
+              "jp": "なんてタフなんだ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Tenho que acabar",
+              "line2": "com isso logo!",
+              "jp": "こうなったら早めに決めるしかねえ。"
+            }
+          ]
+        },
+        {
+          "id": "goku_s3_c0",
+          "bank": 3,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #5 (6.9s)",
+          "dur_sec": 6.93,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Meu corpo todo",
+              "line2": "está doendo...",
+              "jp": "か、体中がいてえ…"
+            },
+            {
+              "id": "c01",
+              "line1": "Mas eu não posso",
+              "line2": "perder agora!",
+              "jp": "でもオラ、絶対に負けられないんだ。"
+            }
+          ]
+        },
+        {
+          "id": "goku_s3_c1",
+          "bank": 3,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #6 (5.7s)",
+          "dur_sec": 5.72,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "O quê?! Venha,",
+              "line2": "Kakarot!",
+              "speaker": "enemy",
+              "jp": "どうした!?かかってこい、カカロット!"
+            },
+            {
+              "id": "c01",
+              "line1": "Eu não vou perder!",
+              "line2": "",
+              "jp": "負けてたまるかー!"
+            }
+          ]
+        },
+        {
+          "id": "vegeta_s4_c0",
+          "bank": 4,
+          "clip": 0,
+          "side": "vegeta",
+          "menu_label": "Vegeta #1 (4.9s)",
+          "dur_sec": 4.92,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Um lixo não pode",
+              "line2": "vencer um elite!",
+              "jp": "貴様のようなクズが、超エリートに勝てるはずがない!"
+            },
+            {
+              "id": "c01",
+              "line1": "Morra!",
+              "line2": "",
+              "jp": "くたばれ!"
+            }
+          ]
+        },
+        {
+          "id": "vegeta_s4_c1",
+          "bank": 4,
+          "clip": 1,
+          "side": "vegeta",
+          "menu_label": "Vegeta #2 (6.0s)",
+          "dur_sec": 5.98,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "O quê? Isso já é",
+              "line2": "tudo o que tem?",
+              "jp": "どうした?もうそれで終わりか?"
+            },
+            {
+              "id": "c01",
+              "line1": "Mostre sua força",
+              "line2": "real, Kakarot!",
+              "jp": "本当の力を見せてみろ、カカロット!"
+            }
+          ]
+        },
+        {
+          "id": "vegeta_s5_c0",
+          "bank": 5,
+          "clip": 0,
+          "side": "vegeta",
+          "menu_label": "Vegeta #3 (6.2s)",
+          "dur_sec": 6.22,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Me irritar... Quer",
+              "line2": "tanto morrer assim?",
+              "jp": "俺を怒らせてそんなに死にたいか?"
+            },
+            {
+              "id": "c01",
+              "line1": "Então vou te matar,",
+              "line2": "seu lixo!",
+              "jp": "だったら殺してやる、ゴミめ!"
+            }
+          ]
+        },
+        {
+          "id": "vegeta_s5_c1",
+          "bank": 5,
+          "clip": 1,
+          "side": "vegeta",
+          "menu_label": "Vegeta #4 (5.3s)",
+          "dur_sec": 5.27,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Não vou te matar",
+              "line2": "tão rápido.",
+              "jp": "あっさりとは殺さんぞ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Vou te torturar",
+              "line2": "até a morte!",
+              "jp": "じわじわと、なぶり殺しにしてやるからな。"
+            }
+          ]
+        },
+        {
+          "id": "vegeta_s7_c0",
+          "bank": 7,
+          "clip": 0,
+          "side": "vegeta",
+          "menu_label": "Vegeta #5 (6.7s)",
+          "dur_sec": 6.68,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Nada mal!",
+              "line2": "",
+              "jp": "やるじゃないか!"
+            },
+            {
+              "id": "c01",
+              "line1": "Mas continua sendo",
+              "line2": "um fracassado!",
+              "jp": "だが所詮、貴様は落ちこぼれだ。"
+            },
+            {
+              "id": "c02",
+              "line1": "Vou provar isso!",
+              "line2": "",
+              "jp": "それを思い知らせてやる!"
+            }
+          ]
+        },
+        {
+          "id": "vegeta_s7_c1",
+          "bank": 7,
+          "clip": 1,
+          "side": "vegeta",
+          "menu_label": "Vegeta #6 (8.1s)",
+          "dur_sec": 8.08,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "De presente final,",
+              "line2": "",
+              "jp": "死に土産に見せてやろう。"
+            },
+            {
+              "id": "c01",
+              "line1": "veja a força de um",
+              "line2": "Saiyan super elite!",
+              "jp": "超エリートサイヤ人のパワーを!"
+            },
+            {
+              "id": "c02",
+              "line1": "Mostre logo!",
+              "line2": "",
+              "speaker": "player",
+              "jp": "みせて、みろよ。"
+            }
+          ]
+        }
+      ]
+    },
+    "freeza1a": {
+      "title": "Goku vs Freeza #1A (Namek)",
+      "packs": {
+        "6462": {
+          "player": {
+            "anchor_x": 144,
+            "satb_y": 190,
+            "align": "left",
+            "tail": "left_down"
+          },
+          "enemy": {
+            "anchor_x": 128,
+            "satb_y": 84,
+            "align": "right",
+            "tail": "right_down"
+          },
+          "label": "DEFAULT (Split)"
+        }
+      },
+      "modules": [
+        {
+          "abs_sec": 4878,
+          "pack": "6462",
+          "label": "Default"
+        }
+      ],
+      "clips": [
+        {
+          "id": "goku_s0_c0",
+          "bank": 0,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #1 (5.0s)",
+          "dur_sec": 4.99,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Logo vou começar",
+              "line2": "a lutar a sério!",
+              "jp": "そろそろ本気で行かせてもらうぞ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Venha com tudo",
+              "line2": "você também!",
+              "jp": "おめえも本気でかかってこい!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s0_c1",
+          "bank": 0,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #2 (5.1s)",
+          "dur_sec": 5.1,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Você confia demais",
+              "line2": "na própria força!",
+              "jp": "おめえは自分の強さに自信がありすぎるんだ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Cheio de brechas!",
+              "line2": "",
+              "jp": "隙だらけだぞ!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s2_c0",
+          "bank": 2,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #3 (8.0s)",
+          "dur_sec": 8.0,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Não pode ser...",
+              "line2": "",
+              "jp": "なんてこった…"
+            },
+            {
+              "id": "c01",
+              "line1": "Tanta diferença",
+              "line2": "de poder!",
+              "jp": "こんなに力の差があるなんて。"
+            },
+            {
+              "id": "c02",
+              "line1": "Não dá pra vencer!",
+              "line2": "",
+              "jp": "このままじゃ勝てねえ!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s2_c1",
+          "bank": 2,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #4 (7.3s)",
+          "dur_sec": 7.26,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Nada mal mesmo.",
+              "line2": "",
+              "speaker": "enemy",
+              "jp": "なかなかやるね。"
+            },
+            {
+              "id": "c01",
+              "line1": "Gostaria de trabalhar",
+              "line2": "sob minhas ordens?",
+              "speaker": "enemy",
+              "jp": "僕の下で働いてみる気はないか?"
+            },
+            {
+              "id": "c02",
+              "line1": "Pff! Está brincando!",
+              "line2": "",
+              "jp": "ふん!冗談じゃねえ!"
+            }
+          ]
+        },
+        {
+          "id": "freeza_s4_c0",
+          "bank": 4,
+          "clip": 0,
+          "side": "freeza",
+          "menu_label": "Freeza #1 (6.3s)",
+          "dur_sec": 6.28,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Não deixarei nenhum",
+              "line2": "Saiyan vivo.",
+              "jp": "サイヤ人は一匹たりとも生かしておかないよ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Simplesmente não",
+              "line2": "gosto de vocês.",
+              "jp": "なんとなく気に入らないんでね。"
+            }
+          ]
+        },
+        {
+          "id": "freeza_s4_c1",
+          "bank": 4,
+          "clip": 1,
+          "side": "freeza",
+          "menu_label": "Freeza #2 (5.9s)",
+          "dur_sec": 5.89,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Posso destruir este",
+              "line2": "planeta também.",
+              "jp": "いざとなれば星ごと破壊することだってできるんだ。"
+            },
+            {
+              "id": "c01",
+              "line1": "O senhor não tem",
+              "line2": "escapatória.",
+              "jp": "逃げ道はもうないよ。"
+            }
+          ]
+        },
+        {
+          "id": "freeza_s6_c0",
+          "bank": 6,
+          "clip": 0,
+          "side": "freeza",
+          "menu_label": "Freeza #3 (5.4s)",
+          "dur_sec": 5.4,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Onde foi parar todo",
+              "line2": "o seu ímpeto?",
+              "jp": "さっきまでの勢いはどうした。"
+            },
+            {
+              "id": "c01",
+              "line1": "Já esgotou todo o",
+              "line2": "seu poder?",
+              "jp": "もうパワーを使い果たしてしまったのか。"
+            }
+          ]
+        },
+        {
+          "id": "freeza_s6_c1",
+          "bank": 6,
+          "clip": 1,
+          "side": "freeza",
+          "menu_label": "Freeza #4 (8.2s)",
+          "dur_sec": 8.2,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Ainda não está",
+              "line2": "no máximo, não é?",
+              "speaker": "player",
+              "jp": "まだまだ本気じゃねえんだろ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Não preciso disso",
+              "line2": "para vencê-lo.",
+              "jp": "本気なんか出さなくても勝てるからね。"
+            }
+          ]
+        }
+      ]
+    },
+    "freeza1b": {
+      "title": "Goku vs Freeza #1B (Namek)",
+      "packs": {
+        "6462": {
+          "player": {
+            "anchor_x": 144,
+            "satb_y": 190,
+            "align": "left",
+            "tail": "left_down"
+          },
+          "enemy": {
+            "anchor_x": 128,
+            "satb_y": 84,
+            "align": "right",
+            "tail": "right_down"
+          },
+          "label": "DEFAULT (Split)"
+        }
+      },
+      "modules": [
+        {
+          "abs_sec": 24497,
+          "pack": "6462",
+          "label": "Default"
+        },
+        {
+          "abs_sec": 24849,
+          "pack": "6462",
+          "label": "HP Variant"
+        }
+      ],
+      "clips": [
+        {
+          "id": "goku_s0_c0",
+          "bank": 0,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #1 (5.2s)",
+          "dur_sec": 5.19,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Não é blefe!",
+              "line2": "",
+              "jp": "ハッタリじゃねえ!"
+            },
+            {
+              "id": "c01",
+              "line1": "Ele só está usando",
+              "line2": "metade da força!",
+              "jp": "あいつは本当に半分の力しか出してねえ。"
+            }
+          ]
+        },
+        {
+          "id": "goku_s0_c1",
+          "bank": 0,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #2 (8.5s)",
+          "dur_sec": 8.49,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Meus golpes não",
+              "line2": "fazem nada nele!",
+              "jp": "オラの攻撃がちっとも効いてねえぞ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Então, o que acha",
+              "line2": "disto aqui?!",
+              "jp": "よーし、そんならこれでどうだ。"
+            }
+          ]
+        },
+        {
+          "id": "freeza_s4_c0",
+          "bank": 4,
+          "clip": 0,
+          "side": "freeza",
+          "menu_label": "Freeza #1 (6.7s)",
+          "dur_sec": 6.73,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "O senhor é mais forte",
+              "line2": "do que eu pensava.",
+              "jp": "思っていたよりずっと強いようだね。"
+            },
+            {
+              "id": "c01",
+              "line1": "Mas ainda não está",
+              "line2": "à minha altura.",
+              "jp": "だけどまだまだ僕の敵じゃない。"
+            }
+          ]
+        },
+        {
+          "id": "freeza_s4_c1",
+          "bank": 4,
+          "clip": 1,
+          "side": "freeza",
+          "menu_label": "Freeza #2 (6.1s)",
+          "dur_sec": 6.1,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Não irei matá-lo",
+              "line2": "tão rápido.",
+              "jp": "一瞬で殺したりしないよ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Como será que vou",
+              "line2": "prepará-lo?",
+              "jp": "さて、どうやって料理してやろうか。"
+            }
+          ]
+        }
+      ]
+    },
+    "freeza1c": {
+      "title": "Goku vs Freeza #1C (Namek)",
+      "packs": {
+        "6462": {
+          "player": {
+            "anchor_x": 144,
+            "satb_y": 190,
+            "align": "left",
+            "tail": "left_down"
+          },
+          "enemy": {
+            "anchor_x": 128,
+            "satb_y": 84,
+            "align": "right",
+            "tail": "right_down"
+          },
+          "label": "DEFAULT (Split)"
+        }
+      },
+      "modules": [
+        {
+          "abs_sec": 23729,
+          "pack": "6462",
+          "label": "Default"
+        }
+      ],
+      "clips": [
+        {
+          "id": "goku_s0_c0",
+          "bank": 0,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #1 (6.1s)",
+          "dur_sec": 6.13,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Sem escolha,",
+              "line2": "último recurso!",
+              "jp": "こうなったら最後の手段だ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Tenho que usar",
+              "line2": "a Genkidama!",
+              "jp": "元気玉を使うしかねえ。"
+            }
+          ]
+        },
+        {
+          "id": "goku_s0_c1",
+          "bank": 0,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #1 Dup (6.1s)",
+          "dur_sec": 6.13,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Sem escolha,",
+              "line2": "último recurso!",
+              "jp": "こうなったら最後の手段だ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Tenho que usar",
+              "line2": "a Genkidama!",
+              "jp": "元気玉を使うしかねえ。"
+            }
+          ]
+        },
+        {
+          "id": "freeza_s4_c0",
+          "bank": 4,
+          "clip": 0,
+          "side": "freeza",
+          "menu_label": "Freeza #1 (6.3s)",
+          "dur_sec": 6.28,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Não deixarei nenhum",
+              "line2": "Saiyan vivo.",
+              "jp": "サイヤ人は一匹たりとも生かしておかないよ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Simplesmente não",
+              "line2": "gosto de vocês.",
+              "jp": "なんとなく気に入らないんでね。"
+            }
+          ]
+        },
+        {
+          "id": "freeza_s4_c1",
+          "bank": 4,
+          "clip": 1,
+          "side": "freeza",
+          "menu_label": "Freeza #2 (5.9s)",
+          "dur_sec": 5.89,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Posso destruir este",
+              "line2": "planeta também.",
+              "jp": "いざとなれば星ごと破壊することだってできるんだ。"
+            },
+            {
+              "id": "c01",
+              "line1": "O senhor não tem",
+              "line2": "escapatória.",
+              "jp": "逃げ道はもうないよ。"
+            }
+          ]
+        }
+      ]
+    },
+    "ffreeza": {
+      "title": "SSJ Goku vs Final Freeza (Namek)",
+      "packs": {
+        "22283": {
+          "player": {
+            "anchor_x": 250,
+            "satb_y": 172,
+            "align": "right",
+            "tail": "bottom_left"
+          },
+          "enemy": {
+            "anchor_x": 6,
+            "satb_y": 74,
+            "align": "left",
+            "tail": "bottom_right"
+          },
+          "label": "DEFAULT (Split H)"
+        }
+      },
+      "modules": [
+        {
+          "abs_sec": 7627,
+          "pack": "22283",
+          "label": "Default"
+        },
+        {
+          "abs_sec": 23857,
+          "pack": "22283",
+          "label": "HP Variant"
+        }
+      ],
+      "clips": [
+        {
+          "id": "goku_s0_c0",
+          "bank": 0,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #1 (6.8s)",
+          "dur_sec": 6.76,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Matar inocentes um",
+              "line2": "atrás do outro...",
+              "jp": "罪もねえもんを次々と殺しやがって。"
+            },
+            {
+              "id": "c01",
+              "line1": "A você, eu nunca",
+              "line2": "vou perdoar!",
+              "jp": "貴様だけは絶対に許さねえ!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s0_c1",
+          "bank": 0,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #2 (5.4s)",
+          "dur_sec": 5.41,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Venha com tudo, Freeza!",
+              "line2": "",
+              "jp": "全力で来い、フリーザ!"
+            },
+            {
+              "id": "c01",
+              "line1": "Vou te esmagar no",
+              "line2": "auge da sua força!",
+              "jp": "最高の貴様を叩きのめしてやる。"
+            }
+          ]
+        },
+        {
+          "id": "goku_s1_c0",
+          "bank": 1,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #3 (7.2s)",
+          "dur_sec": 7.17,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Vou vencer Freeza",
+              "line2": "em poder total!",
+              "jp": "フルパワーのフリーザと戦い、そして勝つ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Vou vingar Kuririn!",
+              "line2": "",
+              "jp": "クリリンの仇を討つんだ。"
+            }
+          ]
+        },
+        {
+          "id": "goku_s1_c1",
+          "bank": 1,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #4 (5.4s)",
+          "dur_sec": 5.38,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "O que houve, Freeza?!",
+              "line2": "",
+              "jp": "どうした、フリーザ!"
+            },
+            {
+              "id": "c01",
+              "line1": "É só isso, o número um",
+              "line2": "do universo?!",
+              "jp": "宇宙一の強さっていうのはそんな程度なんか。"
+            }
+          ]
+        },
+        {
+          "id": "goku_s3_c0",
+          "bank": 3,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #5 (6.4s)",
+          "dur_sec": 6.38,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Parece que você",
+              "line2": "chegou ao limite.",
+              "jp": "どうやらもう限界のようだな。"
+            },
+            {
+              "id": "c01",
+              "line1": "Vou acabar com isso, Freeza!",
+              "line2": "",
+              "jp": "決着をつけてやるぞ、フリーザ!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s3_c1",
+          "bank": 3,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #6 (5.0s)",
+          "dur_sec": 4.98,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Você vai morrer aqui, Freeza.",
+              "line2": "",
+              "jp": "貴様はここで死ぬんだ、フリーザ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Meça suas palavras!",
+              "line2": "",
+              "speaker": "enemy",
+              "jp": "でかい口を聞くな。"
+            }
+          ]
+        },
+        {
+          "id": "freeza_s4_c0",
+          "bank": 4,
+          "clip": 0,
+          "side": "freeza",
+          "menu_label": "Freeza #1 (5.7s)",
+          "dur_sec": 5.68,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Mesmo Super Saiyan, você",
+              "line2": "não pode me vencer!",
+              "jp": "貴様がスーパーサイヤ人であったとしても、この俺に勝てるはずがない。"
+            }
+          ]
+        },
+        {
+          "id": "freeza_s4_c1",
+          "bank": 4,
+          "clip": 1,
+          "side": "freeza",
+          "menu_label": "Freeza #2 (6.7s)",
+          "dur_sec": 6.67,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Um elogio antes",
+              "line2": "de te matar.",
+              "jp": "殺す前に一言褒めておいてやろう。"
+            },
+            {
+              "id": "c01",
+              "line1": "Que força admirável,",
+              "line2": "Super Saiyan!",
+              "jp": "素晴らしい強さだったぞ。スーパーサイヤ人。"
+            }
+          ]
+        },
+        {
+          "id": "freeza_s5_c0",
+          "bank": 5,
+          "clip": 0,
+          "side": "freeza",
+          "menu_label": "Freeza #3 (5.1s)",
+          "dur_sec": 5.13,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "O aquecimento acabou.",
+              "line2": "",
+              "jp": "準備運動は終わりだ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Eis o ataque final!",
+              "line2": "",
+              "jp": "これからが最終攻撃だぞ!"
+            }
+          ]
+        },
+        {
+          "id": "freeza_s5_c1",
+          "bank": 5,
+          "clip": 1,
+          "side": "freeza",
+          "menu_label": "Freeza #4 (8.6s)",
+          "dur_sec": 8.57,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Que humilhação!",
+              "line2": "",
+              "jp": "なんという屈辱だ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Eu, o grande Freeza,",
+              "line2": "diante de um Saiyan...",
+              "jp": "このフリーザ様がサイヤ人ごときに…"
+            },
+            {
+              "id": "c02",
+              "line1": "Não vou te perdoar!",
+              "line2": "",
+              "jp": "もう許さんぞ。"
+            }
+          ]
+        },
+        {
+          "id": "freeza_s7_c0",
+          "bank": 7,
+          "clip": 0,
+          "side": "freeza",
+          "menu_label": "Freeza #5 (6.4s)",
+          "dur_sec": 6.37,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Seu maldito! Não brinque!",
+              "line2": "",
+              "jp": "ふざけるな!"
+            },
+            {
+              "id": "c01",
+              "line1": "O mestre do universo",
+              "line2": "não pode perder!",
+              "jp": "宇宙一の俺様が負けるはずなどないんだ。"
+            }
+          ]
+        },
+        {
+          "id": "freeza_s7_c1",
+          "bank": 7,
+          "clip": 1,
+          "side": "freeza",
+          "menu_label": "Freeza #6 (6.5s)",
+          "dur_sec": 6.49,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Vou te mostrar os",
+              "line2": "meus 100 por cento!",
+              "jp": "100%の力を見せてやる。"
+            },
+            {
+              "id": "c01",
+              "line1": "Prepare-se!",
+              "line2": "",
+              "jp": "覚悟しろ!"
+            },
+            {
+              "id": "c02",
+              "line1": "Venha, Freeza!",
+              "line2": "",
+              "speaker": "player",
+              "jp": "さあ来い!フリーザ!"
+            }
+          ]
+        }
+      ]
+    },
+    "cell1": {
+      "title": "SSJ Goku vs Perfect Cell (Cell Games)",
+      "packs": {
+        "22315": {
+          "player": {
+            "anchor_x": 184,
+            "satb_y": 206,
+            "align": "right",
+            "tail": "right_up"
+          },
+          "enemy": {
+            "anchor_x": 74,
+            "satb_y": 192,
+            "align": "left",
+            "tail": "left_up"
+          },
+          "label": "DEFAULT (Split V)"
+        }
+      },
+      "modules": [
+        {
+          "abs_sec": 7883,
+          "pack": "22315",
+          "label": "Default"
+        },
+        {
+          "abs_sec": 16555,
+          "pack": "22315",
+          "label": "HP Variant 1"
+        },
+        {
+          "abs_sec": 23985,
+          "pack": "22315",
+          "label": "HP Variant 2"
+        },
+        {
+          "abs_sec": 24113,
+          "pack": "22315",
+          "label": "HP Variant 3"
+        },
+        {
+          "abs_sec": 31957,
+          "pack": "22315",
+          "label": "HP Variant 4"
+        }
+      ],
+      "clips": [
+        {
+          "id": "goku_s0_c0",
+          "bank": 0,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #1 (4.7s)",
+          "dur_sec": 4.69,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Vou te mostrar o meu",
+              "line2": "poder total!",
+              "jp": "オラのフルパワーを見せてやる。"
+            },
+            {
+              "id": "c01",
+              "line1": "Venha com tudo também!",
+              "line2": "",
+              "jp": "おめえも全力でぶつかってこい!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s0_c1",
+          "bank": 0,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #2 (5.2s)",
+          "dur_sec": 5.15,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Ele é ainda mais forte",
+              "line2": "do que eu pensava!",
+              "jp": "こいつは想像以上に強えや。"
+            },
+            {
+              "id": "c01",
+              "line1": "Não posso baixar a",
+              "line2": "guarda nem um pouco!",
+              "jp": "ほんのちょっとも気が抜けねえぞ。"
+            }
+          ]
+        },
+        {
+          "id": "goku_s1_c0",
+          "bank": 1,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #3 (5.9s)",
+          "dur_sec": 5.92,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Não é só forte,",
+              "line2": "é esperto também.",
+              "jp": "腕だけじゃなくて、頭もいい。"
+            },
+            {
+              "id": "c01",
+              "line1": "Você é mesmo incrível!",
+              "line2": "",
+              "jp": "おめえはてえしたやつだぜ!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s1_c1",
+          "bank": 1,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #4 (5.3s)",
+          "dur_sec": 5.31,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Vamos ver até onde",
+              "line2": "minha força alcança Cell!",
+              "jp": "オラの力がどこまでセルに通じるか。"
+            },
+            {
+              "id": "c01",
+              "line1": "Aposto tudo neste golpe!",
+              "line2": "",
+              "jp": "この一撃に、かける!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s3_c0",
+          "bank": 3,
+          "clip": 0,
+          "side": "goku",
+          "menu_label": "Goku #5 (5.5s)",
+          "dur_sec": 5.52,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Até o seu ki parece",
+              "line2": "estar diminuindo.",
+              "jp": "さすがのおめえも気が減ってきたようだな。"
+            },
+            {
+              "id": "c01",
+              "line1": "Vou decidir isso agora!",
+              "line2": "",
+              "jp": "勝負をつけさせてもらうぞ!"
+            }
+          ]
+        },
+        {
+          "id": "goku_s3_c1",
+          "bank": 3,
+          "clip": 1,
+          "side": "goku",
+          "menu_label": "Goku #6 (6.6s)",
+          "dur_sec": 6.57,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Vamos, não se",
+              "line2": "contenha,",
+              "speaker": "enemy",
+              "jp": "さあ、遠慮なくかかってこい。"
+            },
+            {
+              "id": "c01",
+              "line1": "Son Goku!",
+              "line2": "",
+              "speaker": "enemy",
+              "jp": "孫悟空!"
+            },
+            {
+              "id": "c02",
+              "line1": "Certo, lá vou eu!",
+              "line2": "",
+              "jp": "ああ、いくぞー!"
+            }
+          ]
+        },
+        {
+          "id": "cell_s4_c0",
+          "bank": 4,
+          "clip": 0,
+          "side": "cell",
+          "menu_label": "Cell #1 (5.1s)",
+          "dur_sec": 5.07,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Muito bem, Son Goku,",
+              "line2": "você tem experiência.",
+              "jp": "さすがは孫悟空、戦い慣れているじゃないか。"
+            },
+            {
+              "id": "c01",
+              "line1": "Mas o que acha disto?",
+              "line2": "",
+              "jp": "ならばこれはどうだ?"
+            }
+          ]
+        },
+        {
+          "id": "cell_s4_c1",
+          "bank": 4,
+          "clip": 1,
+          "side": "cell",
+          "menu_label": "Cell #2 (5.1s)",
+          "dur_sec": 5.08,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Muito bem, Son Goku.",
+              "line2": "",
+              "jp": "いいぞ、孫悟空。"
+            },
+            {
+              "id": "c01",
+              "line1": "Você realmente está",
+              "line2": "em outro nível!",
+              "jp": "やはり貴様は他の奴らと一味も二味も違う。"
+            }
+          ]
+        },
+        {
+          "id": "cell_s5_c0",
+          "bank": 5,
+          "clip": 0,
+          "side": "cell",
+          "menu_label": "Cell #3 (5.3s)",
+          "dur_sec": 5.29,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Já aviso: o mesmo",
+              "line2": "truque não funciona.",
+              "jp": "忠告しておくが、俺に同じ手は通用せぬ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Evite golpes inúteis.",
+              "line2": "",
+              "jp": "無駄な攻撃はするなよ。"
+            }
+          ]
+        },
+        {
+          "id": "cell_s5_c1",
+          "bank": 5,
+          "clip": 1,
+          "side": "cell",
+          "menu_label": "Cell #4 (4.8s)",
+          "dur_sec": 4.82,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Então? Já está",
+              "line2": "sem fôlego?",
+              "jp": "どうした?息が上がってきたか。"
+            },
+            {
+              "id": "c01",
+              "line1": "A luta está apenas",
+              "line2": "começando!",
+              "jp": "勝負はまだまだこれからだぞ。"
+            }
+          ]
+        },
+        {
+          "id": "cell_s7_c0",
+          "bank": 7,
+          "clip": 0,
+          "side": "cell",
+          "menu_label": "Cell #5 (5.9s)",
+          "dur_sec": 5.87,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Chegar tão longe...",
+              "line2": "",
+              "jp": "ここまでやるとはな。"
+            },
+            {
+              "id": "c01",
+              "line1": "Divirta-me ainda mais,",
+              "line2": "Son Goku!",
+              "jp": "さあ、もっと楽しませてもらうぞ、孫悟空。"
+            }
+          ]
+        },
+        {
+          "id": "cell_s7_c1",
+          "bank": 7,
+          "clip": 1,
+          "side": "cell",
+          "menu_label": "Cell #6 (4.8s)",
+          "dur_sec": 4.82,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Então? Já está",
+              "line2": "sem fôlego?",
+              "jp": "どうした?息が上がってきたか。"
+            },
+            {
+              "id": "c01",
+              "line1": "A luta está apenas",
+              "line2": "começando!",
+              "jp": "勝負はまだまだこれからだぞ。"
+            }
+          ]
+        }
+      ]
+    },
+    "cell2": {
+      "title": "SSJ2 Gohan vs Perfect Cell (Cell Games)",
+      "packs": {
+        "22347": {
+          "player": {
+            "anchor_x": 250,
+            "satb_y": 156,
+            "align": "right",
+            "tail": "bottom_left"
+          },
+          "enemy": {
+            "anchor_x": 6,
+            "satb_y": 72,
+            "align": "left",
+            "tail": "bottom_right"
+          },
+          "label": "DEFAULT (Split H)"
+        }
+      },
+      "modules": [
+        {
+          "abs_sec": 8395,
+          "pack": "22347",
+          "label": "Default"
+        },
+        {
+          "abs_sec": 22774,
+          "pack": "22347",
+          "label": "HP Variant 1"
+        },
+        {
+          "abs_sec": 23037,
+          "pack": "22347",
+          "label": "HP Variant 2"
+        },
+        {
+          "abs_sec": 25181,
+          "pack": "22347",
+          "label": "HP Variant 3"
+        },
+        {
+          "abs_sec": 25752,
+          "pack": "22347",
+          "label": "HP Variant 4"
+        },
+        {
+          "abs_sec": 32213,
+          "pack": "22347",
+          "label": "HP Variant 5"
+        }
+      ],
+      "clips": [
+        {
+          "id": "gohan_s0_c0",
+          "bank": 0,
+          "clip": 0,
+          "side": "gohan",
+          "menu_label": "Gohan #1 (4.4s)",
+          "dur_sec": 4.36,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Isso é lutar a sério?",
+              "line2": "",
+              "jp": "どの程度で本気なのか?"
+            },
+            {
+              "id": "c01",
+              "line1": "Hmph, ridículo.",
+              "line2": "",
+              "jp": "ふん、話にならないな。"
+            }
+          ]
+        },
+        {
+          "id": "gohan_s0_c1",
+          "bank": 0,
+          "clip": 1,
+          "side": "gohan",
+          "menu_label": "Gohan #2 (4.0s)",
+          "dur_sec": 4.04,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Vou fazer você sofrer",
+              "line2": "como meus amigos!",
+              "jp": "みんなが味わった苦しみの分、たっぷりと苦しめてやる!"
+            }
+          ]
+        },
+        {
+          "id": "gohan_s1_c0",
+          "bank": 1,
+          "clip": 0,
+          "side": "gohan",
+          "menu_label": "Gohan #3 (4.0s)",
+          "dur_sec": 3.95,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Você me tirou do sério.",
+              "line2": "",
+              "jp": "僕をここまで怒らせたんだ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Não vou mais perdoar!",
+              "line2": "",
+              "jp": "もう許さないからな。"
+            }
+          ]
+        },
+        {
+          "id": "gohan_s1_c1",
+          "bank": 1,
+          "clip": 1,
+          "side": "gohan",
+          "menu_label": "Gohan #4 (5.9s)",
+          "dur_sec": 5.92,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Você não vai me vencer!",
+              "line2": "É o seu fim!",
+              "jp": "お前に僕は倒せない!お前はもう終わりだ!"
+            },
+            {
+              "id": "c01",
+              "line1": "Não diga absurdos!",
+              "line2": "",
+              "speaker": "enemy",
+              "jp": "ふざけたことを言うな!"
+            }
+          ]
+        },
+        {
+          "id": "cell_s4_c0",
+          "bank": 4,
+          "clip": 0,
+          "side": "cell",
+          "menu_label": "Cell #1 (4.7s)",
+          "dur_sec": 4.72,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Um garoto como você",
+              "line2": "não pode me vencer!",
+              "jp": "貴様のような小僧が、この私に勝てるものか。"
+            },
+            {
+              "id": "c01",
+              "line1": "Morra!!",
+              "line2": "",
+              "jp": "死ねえ!"
+            }
+          ]
+        },
+        {
+          "id": "cell_s4_c1",
+          "bank": 4,
+          "clip": 1,
+          "side": "cell",
+          "menu_label": "Cell #2 (5.7s)",
+          "dur_sec": 5.65,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Você se saiu melhor",
+              "line2": "do que o esperado.",
+              "jp": "思った以上にやるじゃないか。"
+            },
+            {
+              "id": "c01",
+              "line1": "Mas jamais vencerá",
+              "line2": "meu poder total!",
+              "jp": "だが、フルパワーの私には絶対勝てん!"
+            }
+          ]
+        },
+        {
+          "id": "cell_s5_c0",
+          "bank": 5,
+          "clip": 0,
+          "side": "cell",
+          "menu_label": "Cell #3 (5.7s)",
+          "dur_sec": 5.66,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Maldito, sem piedade!",
+              "line2": "",
+              "jp": "おのれ、もう容赦はせんぞ。"
+            },
+            {
+              "id": "c01",
+              "line1": "Aguente este ataque!",
+              "line2": "",
+              "jp": "この攻撃を受けてみろ!"
+            }
+          ]
+        },
+        {
+          "id": "cell_s5_c1",
+          "bank": 5,
+          "clip": 1,
+          "side": "cell",
+          "menu_label": "Cell #4 (8.3s)",
+          "dur_sec": 8.28,
+          "cues": [
+            {
+              "id": "c00",
+              "line1": "Então? Minha força",
+              "line2": "quando luto a sério...",
+              "jp": "どうだ?本気になった私の力は..."
+            },
+            {
+              "id": "c01",
+              "line1": "E daí?",
+              "line2": "",
+              "speaker": "player",
+              "jp": "ふん、それがどうした?"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

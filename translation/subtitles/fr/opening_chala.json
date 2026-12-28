@@ -1,0 +1,110 @@
+{
+  "scene": "scene_37_opening",
+  "abs_sec": 4598,
+  "n_sec": 124,
+  "track": 3,
+  "title": "Cha-La Head-Cha-La (Opening Theme)",
+  "style": "karaoke",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Hikaru kumo tsukinuke Fly Away",
+      "line2": "Perce les nuages dorés, Fly Away !"
+    },
+    {
+      "id": "c01",
+      "line1": "Karadajuu ni hirogaru panorama",
+      "line2": "Le panorama emplit mon corps"
+    },
+    {
+      "id": "c02",
+      "line1": "Kao wo kerareta chikyuu ga okotte",
+      "line2": "Piétinée, la Terre gronde !"
+    },
+    {
+      "id": "c03",
+      "line1": "Kazan wo bakuhatsu saseru",
+      "line2": "Et un volcan éclate alors !"
+    },
+    {
+      "id": "c04",
+      "line1": "Toketa koori no naka ni",
+      "line2": "Dans les glaces en eau,"
+    },
+    {
+      "id": "c05",
+      "line1": "Kyouryuu ga itara",
+      "line2": "Si un dinosaure est ici,"
+    },
+    {
+      "id": "c06",
+      "line1": "Tamanori shikomitai ne",
+      "line2": "je le dresserais sur un ballon !"
+    },
+    {
+      "id": "c07",
+      "line1": "CHA-LA HEAD-CHA-LA",
+      "line2": "Pas de souci !"
+    },
+    {
+      "id": "c08",
+      "line1": "Nani ga okite mo kibun wa",
+      "line2": "Peu importe, mon humeur"
+    },
+    {
+      "id": "c09",
+      "line1": "Heno-heno kappa!",
+      "line2": "calme, sans souci !"
+    },
+    {
+      "id": "c10",
+      "line1": "CHA-LA HEAD-CHA-LA",
+      "line2": "Pas de souci !"
+    },
+    {
+      "id": "c11",
+      "line1": "Mune ga pachi-pachi suru hodo",
+      "line2": "Mon coeur crépite tant,"
+    },
+    {
+      "id": "c12",
+      "line1": "Sawagu genki-dama...",
+      "line2": "Ce Genkidama en furie..."
+    },
+    {
+      "id": "c13",
+      "line1": "CHA-LA HEAD-CHA-LA",
+      "line2": "Pas de souci !"
+    },
+    {
+      "id": "c14",
+      "line1": "Atama karappo no hou ga",
+      "line2": "La tête vide, on a la place"
+    },
+    {
+      "id": "c15",
+      "line1": "Yume tsumekomeru",
+      "line2": "Pour la remplir de rêves !"
+    },
+    {
+      "id": "c16",
+      "line1": "CHA-LA HEAD-CHA-LA",
+      "line2": "Pas de souci !"
+    },
+    {
+      "id": "c17",
+      "line1": "Egao urutora Z de",
+      "line2": "Avec un sourire ultra Z,"
+    },
+    {
+      "id": "c18",
+      "line1": "Kyou mo ai-yai-yai-yai-yai",
+      "line2": "Et encore, ai-yai-yai-yai-yai..."
+    },
+    {
+      "id": "c19",
+      "line1": "SPARKING!",
+      "line2": "Étincelant !"
+    }
+  ]
+}

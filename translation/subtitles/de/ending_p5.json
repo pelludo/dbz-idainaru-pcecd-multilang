@@ -1,0 +1,142 @@
+{
+  "scene": "ending_p5",
+  "abs_sec": 20267,
+  "n_sec": 99,
+  "adpcm_sec": 43635,
+  "title": "Final Ending (Part 5)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Ja! Genial!",
+      "line2": "Das war unglaublich!!",
+      "jp": "やったやったー!すごい、最高だわ。"
+    },
+    {
+      "id": "c01",
+      "line1": "Mit Papas Kraft konnte ich",
+      "line2": "den Sieg erringen.",
+      "jp": "父さんのパワーを借りて、僕は勝つことができたんだ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Mein Vater hat wirklich eine",
+      "line2": "riesige Lüge erzählt...",
+      "jp": "パパったら、とんでもない嘘ついて。まったく…"
+    },
+    {
+      "id": "c03",
+      "line1": "Schon gut! Mr. Satan ist der",
+      "line2": "Champion der Menschen.",
+      "jp": "別にいいよ。ミスターサタンは人間のチャンピオンなんだしね。"
+    },
+    {
+      "id": "c04",
+      "line1": "Klar, dass er nicht siegen konnte.",
+      "line2": "",
+      "jp": "勝てなくても仕方ないよ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Aber du und dein Vater habt",
+      "line2": "Cell besiegt.",
+      "jp": "でも、悟飯くんとお父さんがセルを倒したんじゃない。"
+    },
+    {
+      "id": "c06",
+      "line1": "Warum sagt ihr nicht die Wahrheit?",
+      "line2": "",
+      "jp": "なんで本当のことを言わなかったの?"
+    },
+    {
+      "id": "c07",
+      "line1": "Solange ich, die Z-Krieger",
+      "line2": "",
+      "jp": "父さんの偉大さは、僕とZ戦士のみんな。"
+    },
+    {
+      "id": "c08",
+      "line1": "und Frau Bulma wissen, was Papa",
+      "line2": "geleistet hat, reicht das.",
+      "jp": "それにブルマさんたちが分かっててくれればそれでいいんだ。"
+    },
+    {
+      "id": "c09",
+      "line1": "So ein Mann ist Papa eben.",
+      "line2": "",
+      "jp": "僕の父さん、そういう男なんだ。"
+    },
+    {
+      "id": "c10",
+      "line1": "Son Goku ist unglaublich...",
+      "line2": "",
+      "jp": "本当にすごい人なのね。孫悟空って、ただ…"
+    },
+    {
+      "id": "c11",
+      "line1": "Nicht nur stark... Er ist",
+      "line2": "wirklich der größte Mann.",
+      "jp": "ただ強いだけじゃない。本当に世界一の男ね。"
+    },
+    {
+      "id": "c12",
+      "line1": "Ja!",
+      "line2": "",
+      "jp": "そうだよ。"
+    },
+    {
+      "id": "c13",
+      "line1": "Hört auf, ich werde ja",
+      "line2": "noch ganz rot!",
+      "jp": "ほめすぎだ。オラ照れっちまうぞ。"
+    },
+    {
+      "id": "c14",
+      "line1": "D-Das ist Papa!!",
+      "line2": "",
+      "jp": "お、お父さんだー!"
+    },
+    {
+      "id": "c15",
+      "line1": "Na, geht's euch gut?",
+      "line2": "",
+      "jp": "どう?元気か?"
+    },
+    {
+      "id": "c16",
+      "line1": "Papa...",
+      "line2": "",
+      "jp": "お父さん。"
+    },
+    {
+      "id": "c17",
+      "line1": "Hört mir zu, Gohan, Goten.",
+      "line2": "",
+      "jp": "いいか、悟飯、悟天。"
+    },
+    {
+      "id": "c18",
+      "line1": "Jetzt liegt es an euch, eine",
+      "line2": "neue Legende zu schreiben.",
+      "jp": "これからはおめえたちが新しい伝説を作っていくんだ。"
+    },
+    {
+      "id": "c19",
+      "line1": "Verstanden?",
+      "line2": "",
+      "jp": "分かったな。"
+    },
+    {
+      "id": "c20",
+      "line1": "Ja!!",
+      "line2": "",
+      "jp": "はーい!"
+    },
+    {
+      "id": "c21",
+      "line1": "Also, bis bald, alle zusammen!",
+      "line2": "",
+      "jp": "じゃあみんな、また会おうな!"
+    }
+  ]
+}

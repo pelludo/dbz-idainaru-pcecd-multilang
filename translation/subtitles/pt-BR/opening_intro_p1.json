@@ -1,0 +1,33 @@
+{
+  "scene": "opening_intro_p1",
+  "abs_sec": 19883,
+  "adpcm_sec": 43097,
+  "title": "Opening: Intro (Part 1 - Goku's Farewell)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Adeus, pessoal...",
+      "line2": "",
+      "jp": "バイバイ、みんな。"
+    },
+    {
+      "id": "c01",
+      "line1": "Você lutou muito bem, Gohan.",
+      "line2": "Você foi incrível!",
+      "jp": "ここまでよくやったな、悟飯。すごかったぞ。"
+    },
+    {
+      "id": "c02",
+      "line1": "P-Papai!!",
+      "line2": "",
+      "jp": "お父さん!"
+    },
+    {
+      "id": "c03",
+      "line1": "Peça desculpas à mamãe por mim...",
+      "line2": "",
+      "jp": "母さんにすまないって言っといてくれ。"
+    }
+  ]
+}

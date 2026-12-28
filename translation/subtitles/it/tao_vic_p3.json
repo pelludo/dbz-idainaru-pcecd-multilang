@@ -1,0 +1,45 @@
+{
+  "scene": "tao_vic_p3",
+  "abs_sec": 13323,
+  "adpcm_sec": 34993,
+  "title": "RR Army: Victory Ending (Part 3)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Sì!! Papà ha vinto!!",
+      "line2": "",
+      "jp": "勝ったー!お父さんが勝ったー!"
+    },
+    {
+      "id": "c01",
+      "line1": "Annientare un intero esercito",
+      "line2": "tutto da solo...",
+      "jp": "たった一人で軍隊を全滅させるなんて"
+    },
+    {
+      "id": "c02",
+      "line1": "...Proprio da papà!",
+      "line2": "",
+      "jp": "さすが父さんだ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Goten, non vedo l'ora di vedere",
+      "line2": "il seguito della storia!",
+      "jp": "悟天、次のステージが楽しみだな。"
+    },
+    {
+      "id": "c04",
+      "line1": "Sì!",
+      "line2": "",
+      "jp": "うん!"
+    },
+    {
+      "id": "c05",
+      "line1": "Che emozione!",
+      "line2": "",
+      "jp": "ワクワクするね。"
+    }
+  ]
+}

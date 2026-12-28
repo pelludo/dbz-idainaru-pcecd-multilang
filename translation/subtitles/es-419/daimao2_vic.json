@@ -1,0 +1,69 @@
+{
+  "scene": "daimao2_vic",
+  "abs_sec": 14603,
+  "adpcm_sec": 36650,
+  "title": "Daimao: Victory Ending",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "¡Pongo todo lo que tengo",
+      "line2": "en este único golpe!",
+      "jp": "オラのすべてをこの拳にかける!"
+    },
+    {
+      "id": "c01",
+      "line1": "¡¡Te mandaré a volar!!",
+      "line2": "",
+      "jp": "弾き返してくれるわー!"
+    },
+    {
+      "id": "c02",
+      "line1": "¡¡Atraviésalo!!",
+      "line2": "",
+      "jp": "貫けー!"
+    },
+    {
+      "id": "c03",
+      "line1": "¡¡Gané!!",
+      "line2": "",
+      "jp": "勝ったぞー!"
+    },
+    {
+      "id": "c04",
+      "line1": "¡No creas que el Clan Demonio",
+      "line2": "desaparecerá tan fácilmente!",
+      "jp": "こ、このまま、魔族が消えてなくなると思うな。"
+    },
+    {
+      "id": "c05",
+      "line1": "Hijo mío... algún día, ¡venga",
+      "line2": "el rencor de tu padre!",
+      "jp": "我が子よ、いつの日か父の恨みを晴らしてくれ。"
+    },
+    {
+      "id": "c06",
+      "line1": "Nunca dejes que se extingan",
+      "line2": "las raíces del mal...",
+      "jp": "悪の根を絶やしてはならんぞ。"
+    },
+    {
+      "id": "c07",
+      "line1": "La pelea de papá contra Piccolo",
+      "line2": "Daimao fue tan terrible...",
+      "jp": "ピッコロ大魔王と父さんとの戦いはこんなにすごかったのか。"
+    },
+    {
+      "id": "c08",
+      "line1": "¡Oye, hermano! ¿Qué sigue?!",
+      "line2": "¡Vamos, rápido!",
+      "jp": "ねえねえ兄ちゃん、次は、次は?早く行こうよ!"
+    },
+    {
+      "id": "c09",
+      "line1": "S-Sí... ¡Vamos, en marcha",
+      "line2": "hacia lo que sigue!",
+      "jp": "そ、そうだな。じゃ、次のステージにゴーだ!"
+    }
+  ]
+}

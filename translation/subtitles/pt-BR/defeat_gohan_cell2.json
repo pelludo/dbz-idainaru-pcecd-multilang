@@ -1,0 +1,34 @@
+{
+  "scene": "defeat_gohan_cell2",
+  "abs_sec": 19755,
+  "n_sec": 34,
+  "adpcm_sec": 43008,
+  "title": "Defeat: Gohan vs Cell 2",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Viu o poder de Cell perfeito?",
+      "line2": "Sou o mais forte da história!",
+      "jp": "見たか?これが完全体セルの威力だ。私が史上最強なのだ。"
+    },
+    {
+      "id": "c01",
+      "line1": "Meu irmão perdeu...",
+      "line2": "",
+      "jp": "兄ちゃんが負けた。"
+    },
+    {
+      "id": "c02",
+      "line1": "Esta é a última batalha.",
+      "line2": "",
+      "jp": "これが最後の戦いだ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Força!",
+      "line2": "",
+      "jp": "がんばれ!"
+    }
+  ]
+}

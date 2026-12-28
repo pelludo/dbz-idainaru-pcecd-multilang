@@ -1,0 +1,74 @@
+{
+  "scene": "namek_super_saiyan_p2",
+  "abs_sec": 17451,
+  "n_sec": 113,
+  "adpcm_sec": 39981,
+  "title": "Namek: Super Saiyan! (Part 2)",
+  "style": "dialogue",
+  "vram_sub_spr": 31360,
+  "cues": [
+    {
+      "id": "c00",
+      "start_sec": 5.2,
+      "end_sec": 7.3,
+      "line1": "D-damn it!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "ち、しまった!"
+    },
+    {
+      "id": "c01",
+      "start_sec": 20.0,
+      "end_sec": 21.3,
+      "line1": "Awesome!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "す、すっげー!"
+    },
+    {
+      "id": "c02",
+      "start_sec": 21.4,
+      "end_sec": 24.0,
+      "line1": "We did it! We did it!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "やったー!やったー!"
+    },
+    {
+      "id": "c03",
+      "start_sec": 24.9,
+      "end_sec": 27.6,
+      "line1": "However, the battle",
+      "line2": "wasn't over yet.",
+      "vram_sub_spr": 31360,
+      "jp": "だが、勝負はついちゃいなかった。"
+    },
+    {
+      "id": "c04",
+      "start_sec": 30.5,
+      "end_sec": 35.5,
+      "line1": "Enraged by his friend's murder,",
+      "line2": "Kakarot became the Super Saiyan.",
+      "vram_sub_spr": 31360,
+      "jp": "仲間を殺されたカカロットの野郎は、ついに心底怒って伝説のスーパーサイヤ人…"
+    },
+    {
+      "id": "c05",
+      "start_sec": 36.1,
+      "end_sec": 41.0,
+      "line1": "And on a Namek about to explode,",
+      "line2": "the final great battle began.",
+      "vram_sub_spr": 31360,
+      "jp": "そして爆発寸前のナメック星を舞台に最後の大決戦が始まった。"
+    },
+    {
+      "id": "c06",
+      "start_sec": 44.5,
+      "end_sec": 46.5,
+      "line1": "Gokuuu!!",
+      "line2": "",
+      "vram_sub_spr": 31360,
+      "jp": "悟空ー!"
+    }
+  ]
+}

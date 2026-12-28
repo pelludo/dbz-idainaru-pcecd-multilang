@@ -1,0 +1,88 @@
+{
+  "scene": "cellgames_ev5_p2",
+  "abs_sec": 21547,
+  "n_sec": 77,
+  "adpcm_sec": 31043,
+  "title": "Cell Games: Gohan vs Cell 2 (Part 2)",
+  "style": "dialogue",
+  "cues": [
+    {
+      "id": "c00",
+      "line1": "Son Gohan, für das Gute zu",
+      "line2": "kämpfen ist kein Verbrechen.",
+      "jp": "孫悟飯、正しいことのために戦うのは罪ではない。"
+    },
+    {
+      "id": "c01",
+      "line1": "Mit manchen Gegnern kann man",
+      "line2": "nicht reden.",
+      "jp": "話し合いなど通用しない相手もいるのだ。"
+    },
+    {
+      "id": "c02",
+      "line1": "Lass deinen Geist frei und",
+      "line2": "gib deinem Zorn nach.",
+      "jp": "精神を怒りのままに自由に解放してやれ。"
+    },
+    {
+      "id": "c03",
+      "line1": "Ich verstehe deine Gefühle,",
+      "line2": "aber halte dich nicht zurück.",
+      "jp": "気持ちはわかるが、もう我慢することはない。"
+    },
+    {
+      "id": "c04",
+      "line1": "Beschütze die Natur und die",
+      "line2": "Tiere, die ich so liebte.",
+      "jp": "俺の好きだった自然や動物たちを守ってやってくれ。"
+    },
+    {
+      "id": "c05",
+      "line1": "Ich zähle auf dich...",
+      "line2": "",
+      "jp": "頼むぞ。"
+    },
+    {
+      "id": "c06",
+      "line1": "Misch dich nicht ein,",
+      "line2": "missratener Schrotthaufen!",
+      "jp": "余計なお世話だ。出来損ないめ。"
+    },
+    {
+      "id": "c07",
+      "line1": "Uaaah!!",
+      "line2": "",
+      "jp": "うわぁぁぁー!!"
+    },
+    {
+      "id": "c08",
+      "line1": "E-Er hat sich verändert!",
+      "line2": "",
+      "jp": "か、変わった!"
+    },
+    {
+      "id": "c09",
+      "line1": "Das verzeihe ich euch nie!",
+      "line2": "",
+      "jp": "もう許さないぞ、お前たち。"
+    },
+    {
+      "id": "c10",
+      "line1": "Bild dir bloß nichts ein,",
+      "line2": "Kleiner.",
+      "jp": "いい気になるなよ、小僧。"
+    },
+    {
+      "id": "c11",
+      "line1": "Du glaubst doch nicht im Ernst,",
+      "line2": "mich besiegen zu können?",
+      "jp": "まさか本気でこの私を倒せると思っているんじゃないだろうな。"
+    },
+    {
+      "id": "c12",
+      "line1": "Ich kann dich besiegen.",
+      "line2": "",
+      "jp": "倒せるさ。"
+    }
+  ]
+}
